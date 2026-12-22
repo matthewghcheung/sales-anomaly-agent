@@ -2,7 +2,7 @@
 
 An AI agent that investigates the latest week's beverage sales, finds what changed and why, and writes a short brief for the commercial team with actions and owners.
 
-**Live demo:** add your Streamlit link here
+**Live demo:** [add your Streamlit link here](https://matthew-sales-anomaly-agent.streamlit.app/)
 
 It mirrors weekly performance reviews I ran for FMCG clients at Kantar Worldpanel and Hypertrade, and the real-time trigger analytics I led at True Digital Group. Here, an agent does the first pass of the investigation automatically.
 
