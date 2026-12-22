@@ -2,7 +2,7 @@
 
 An AI agent that investigates the latest week's beverage sales, finds what changed and why, and writes a short brief for the commercial team with actions and owners.
 
-**Live demo:** [add your Streamlit link here](https://matthew-sales-anomaly-agent.streamlit.app/)
+**Live demo:** https://matthew-sales-anomaly-agent.streamlit.app/
 
 It mirrors weekly performance reviews I ran for FMCG clients at Kantar Worldpanel and Hypertrade, and the real-time trigger analytics I led at True Digital Group. Here, an agent does the first pass of the investigation automatically.
 
@@ -13,7 +13,7 @@ Claude (Anthropic API, tool use) is given five analysis tools and decides for it
 | Tool | What it does |
 |---|---|
 | `get_overview` | Latest week vs. 8-week average, by category |
-| `find_anomalies` | Category × region × channel cells with unusual changes (z-score) |
+| `find_anomalies` | Unusual changes (z-score) in single cells and in roll-ups across regions or channels |
 | `drill_down` | Breaks a change down by region or channel |
 | `check_drivers` | Promotion share and store availability vs. baseline |
 | `search_market_notes` | Field notes on promotions, supply and competitors |
