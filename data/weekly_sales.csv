@@ -1,0 +1,3329 @@
+week,region,category,channel,promo_flag,distribution_pct,sales_thb,units
+2025-12-29,Bangkok,RTD Tea,Convenience,0,92.4,85453.0,4273
+2025-12-29,Bangkok,RTD Tea,Hypermarket,0,91.3,36877.0,1844
+2025-12-29,Bangkok,RTD Tea,Online,1,94.0,23527.0,1176
+2025-12-29,Bangkok,RTD Tea,Traditional,0,92.7,48685.0,2434
+2025-12-29,Bangkok,Coffee,Convenience,0,90.6,68320.0,2733
+2025-12-29,Bangkok,Coffee,Hypermarket,0,90.0,29844.0,1194
+2025-12-29,Bangkok,Coffee,Online,0,90.1,14080.0,563
+2025-12-29,Bangkok,Coffee,Traditional,0,90.1,38412.0,1536
+2025-12-29,Bangkok,Energy Drinks,Convenience,1,91.7,64752.0,4317
+2025-12-29,Bangkok,Energy Drinks,Hypermarket,0,91.9,25716.0,1714
+2025-12-29,Bangkok,Energy Drinks,Online,0,91.3,12299.0,820
+2025-12-29,Bangkok,Energy Drinks,Traditional,0,93.6,30966.0,2064
+2025-12-29,Bangkok,Water,Convenience,1,93.3,52739.0,5274
+2025-12-29,Bangkok,Water,Hypermarket,0,92.2,19249.0,1925
+2025-12-29,Bangkok,Water,Online,0,92.1,10122.0,1012
+2025-12-29,Bangkok,Water,Traditional,0,93.3,24115.0,2411
+2025-12-29,Central,RTD Tea,Convenience,0,95.0,55646.0,2782
+2025-12-29,Central,RTD Tea,Hypermarket,1,92.1,30692.0,1535
+2025-12-29,Central,RTD Tea,Online,0,93.0,11968.0,598
+2025-12-29,Central,RTD Tea,Traditional,0,94.2,29189.0,1459
+2025-12-29,Central,Coffee,Convenience,0,91.3,42968.0,1719
+2025-12-29,Central,Coffee,Hypermarket,0,91.1,18851.0,754
+2025-12-29,Central,Coffee,Online,0,93.7,8997.0,360
+2025-12-29,Central,Coffee,Traditional,0,93.0,21857.0,874
+2025-12-29,Central,Energy Drinks,Convenience,0,91.9,37810.0,2521
+2025-12-29,Central,Energy Drinks,Hypermarket,0,91.5,15764.0,1051
+2025-12-29,Central,Energy Drinks,Online,0,94.3,7863.0,524
+2025-12-29,Central,Energy Drinks,Traditional,0,92.5,19903.0,1327
+2025-12-29,Central,Water,Convenience,0,90.3,26988.0,2699
+2025-12-29,Central,Water,Hypermarket,0,93.7,12313.0,1231
+2025-12-29,Central,Water,Online,0,93.0,5918.0,592
+2025-12-29,Central,Water,Traditional,0,92.0,15350.0,1535
+2025-12-29,North,RTD Tea,Convenience,0,92.5,40283.0,2014
+2025-12-29,North,RTD Tea,Hypermarket,0,91.5,18509.0,925
+2025-12-29,North,RTD Tea,Online,0,95.4,9281.0,464
+2025-12-29,North,RTD Tea,Traditional,0,92.3,24473.0,1224
+2025-12-29,North,Coffee,Convenience,0,91.7,35161.0,1406
+2025-12-29,North,Coffee,Hypermarket,0,90.4,15152.0,606
+2025-12-29,North,Coffee,Online,0,90.4,7679.0,307
+2025-12-29,North,Coffee,Traditional,0,93.5,19146.0,766
+2025-12-29,North,Energy Drinks,Convenience,0,91.1,28663.0,1911
+2025-12-29,North,Energy Drinks,Hypermarket,0,90.3,12986.0,866
+2025-12-29,North,Energy Drinks,Online,0,93.3,5953.0,397
+2025-12-29,North,Energy Drinks,Traditional,0,90.7,16499.0,1100
+2025-12-29,North,Water,Convenience,0,89.7,22679.0,2268
+2025-12-29,North,Water,Hypermarket,0,91.9,9495.0,949
+2025-12-29,North,Water,Online,0,90.5,5011.0,501
+2025-12-29,North,Water,Traditional,0,91.9,11619.0,1162
+2025-12-29,South,RTD Tea,Convenience,0,90.1,39701.0,1985
+2025-12-29,South,RTD Tea,Hypermarket,0,93.4,16809.0,840
+2025-12-29,South,RTD Tea,Online,0,91.5,8212.0,411
+2025-12-29,South,RTD Tea,Traditional,0,94.2,20685.0,1034
+2025-12-29,South,Coffee,Convenience,0,89.9,28959.0,1158
+2025-12-29,South,Coffee,Hypermarket,0,91.0,12739.0,510
+2025-12-29,South,Coffee,Online,0,90.9,7024.0,281
+2025-12-29,South,Coffee,Traditional,0,91.7,16205.0,648
+2025-12-29,South,Energy Drinks,Convenience,0,93.1,25176.0,1678
+2025-12-29,South,Energy Drinks,Hypermarket,0,90.9,11404.0,760
+2025-12-29,South,Energy Drinks,Online,0,91.8,5352.0,357
+2025-12-29,South,Energy Drinks,Traditional,0,94.0,13716.0,914
+2025-12-29,South,Water,Convenience,0,91.9,18566.0,1857
+2025-12-29,South,Water,Hypermarket,0,92.9,8299.0,830
+2025-12-29,South,Water,Online,1,92.0,5497.0,550
+2025-12-29,South,Water,Traditional,0,92.6,10263.0,1026
+2026-01-05,Bangkok,RTD Tea,Convenience,0,93.4,90605.0,4530
+2026-01-05,Bangkok,RTD Tea,Hypermarket,1,92.8,49978.0,2499
+2026-01-05,Bangkok,RTD Tea,Online,0,93.4,19032.0,952
+2026-01-05,Bangkok,RTD Tea,Traditional,0,90.1,50133.0,2507
+2026-01-05,Bangkok,Coffee,Convenience,1,93.3,92813.0,3713
+2026-01-05,Bangkok,Coffee,Hypermarket,0,90.3,28620.0,1145
+2026-01-05,Bangkok,Coffee,Online,0,90.5,15339.0,614
+2026-01-05,Bangkok,Coffee,Traditional,0,89.5,35128.0,1405
+2026-01-05,Bangkok,Energy Drinks,Convenience,0,92.1,57584.0,3839
+2026-01-05,Bangkok,Energy Drinks,Hypermarket,0,90.7,24282.0,1619
+2026-01-05,Bangkok,Energy Drinks,Online,0,90.5,12074.0,805
+2026-01-05,Bangkok,Energy Drinks,Traditional,0,91.9,32834.0,2189
+2026-01-05,Bangkok,Water,Convenience,0,91.0,41874.0,4187
+2026-01-05,Bangkok,Water,Hypermarket,0,92.3,18778.0,1878
+2026-01-05,Bangkok,Water,Online,1,92.5,13097.0,1310
+2026-01-05,Bangkok,Water,Traditional,0,93.3,24145.0,2414
+2026-01-05,Central,RTD Tea,Convenience,0,89.8,53517.0,2676
+2026-01-05,Central,RTD Tea,Hypermarket,0,91.9,24310.0,1215
+2026-01-05,Central,RTD Tea,Online,0,93.7,12105.0,605
+2026-01-05,Central,RTD Tea,Traditional,0,91.0,27904.0,1395
+2026-01-05,Central,Coffee,Convenience,0,91.0,42247.0,1690
+2026-01-05,Central,Coffee,Hypermarket,0,92.1,18283.0,731
+2026-01-05,Central,Coffee,Online,0,93.7,9652.0,386
+2026-01-05,Central,Coffee,Traditional,0,91.9,24016.0,961
+2026-01-05,Central,Energy Drinks,Convenience,0,92.8,36661.0,2444
+2026-01-05,Central,Energy Drinks,Hypermarket,0,92.8,15712.0,1047
+2026-01-05,Central,Energy Drinks,Online,0,90.1,8033.0,536
+2026-01-05,Central,Energy Drinks,Traditional,0,90.0,21584.0,1439
+2026-01-05,Central,Water,Convenience,0,91.3,28102.0,2810
+2026-01-05,Central,Water,Hypermarket,0,88.1,12237.0,1224
+2026-01-05,Central,Water,Online,0,92.1,5797.0,580
+2026-01-05,Central,Water,Traditional,0,91.7,15864.0,1586
+2026-01-05,North,RTD Tea,Convenience,0,92.0,46284.0,2314
+2026-01-05,North,RTD Tea,Hypermarket,0,91.4,17976.0,899
+2026-01-05,North,RTD Tea,Online,0,93.4,10048.0,502
+2026-01-05,North,RTD Tea,Traditional,0,92.2,24440.0,1222
+2026-01-05,North,Coffee,Convenience,0,91.7,34605.0,1384
+2026-01-05,North,Coffee,Hypermarket,0,92.8,15311.0,612
+2026-01-05,North,Coffee,Online,0,91.0,8165.0,327
+2026-01-05,North,Coffee,Traditional,0,92.1,18918.0,757
+2026-01-05,North,Energy Drinks,Convenience,0,91.9,30094.0,2006
+2026-01-05,North,Energy Drinks,Hypermarket,0,91.7,12809.0,854
+2026-01-05,North,Energy Drinks,Online,0,89.6,6401.0,427
+2026-01-05,North,Energy Drinks,Traditional,0,93.3,15656.0,1044
+2026-01-05,North,Water,Convenience,0,89.9,23138.0,2314
+2026-01-05,North,Water,Hypermarket,0,92.9,9459.0,946
+2026-01-05,North,Water,Online,0,92.0,4654.0,465
+2026-01-05,North,Water,Traditional,0,95.0,11991.0,1199
+2026-01-05,South,RTD Tea,Convenience,1,90.4,48315.0,2416
+2026-01-05,South,RTD Tea,Hypermarket,0,90.3,17830.0,892
+2026-01-05,South,RTD Tea,Online,0,93.6,8998.0,450
+2026-01-05,South,RTD Tea,Traditional,0,92.8,22858.0,1143
+2026-01-05,South,Coffee,Convenience,0,91.1,28578.0,1143
+2026-01-05,South,Coffee,Hypermarket,0,94.2,13944.0,558
+2026-01-05,South,Coffee,Online,0,90.7,6579.0,263
+2026-01-05,South,Coffee,Traditional,0,91.7,16929.0,677
+2026-01-05,South,Energy Drinks,Convenience,0,91.6,25402.0,1693
+2026-01-05,South,Energy Drinks,Hypermarket,0,91.9,11536.0,769
+2026-01-05,South,Energy Drinks,Online,0,92.9,5667.0,378
+2026-01-05,South,Energy Drinks,Traditional,0,92.6,13034.0,869
+2026-01-05,South,Water,Convenience,0,93.3,19621.0,1962
+2026-01-05,South,Water,Hypermarket,0,89.4,8355.0,836
+2026-01-05,South,Water,Online,1,93.0,5779.0,578
+2026-01-05,South,Water,Traditional,1,90.8,12631.0,1263
+2026-01-12,Bangkok,RTD Tea,Convenience,0,91.7,83998.0,4200
+2026-01-12,Bangkok,RTD Tea,Hypermarket,0,90.3,40876.0,2044
+2026-01-12,Bangkok,RTD Tea,Online,0,93.6,19197.0,960
+2026-01-12,Bangkok,RTD Tea,Traditional,0,91.8,48158.0,2408
+2026-01-12,Bangkok,Coffee,Convenience,0,90.1,65683.0,2627
+2026-01-12,Bangkok,Coffee,Hypermarket,0,91.7,31250.0,1250
+2026-01-12,Bangkok,Coffee,Online,0,89.4,15005.0,600
+2026-01-12,Bangkok,Coffee,Traditional,0,92.6,38143.0,1526
+2026-01-12,Bangkok,Energy Drinks,Convenience,0,92.3,55854.0,3724
+2026-01-12,Bangkok,Energy Drinks,Hypermarket,0,93.2,26574.0,1772
+2026-01-12,Bangkok,Energy Drinks,Online,0,94.0,13357.0,890
+2026-01-12,Bangkok,Energy Drinks,Traditional,0,91.4,32227.0,2148
+2026-01-12,Bangkok,Water,Convenience,1,95.8,54648.0,5465
+2026-01-12,Bangkok,Water,Hypermarket,0,91.0,19696.0,1970
+2026-01-12,Bangkok,Water,Online,0,91.4,10169.0,1017
+2026-01-12,Bangkok,Water,Traditional,0,93.6,24789.0,2479
+2026-01-12,Central,RTD Tea,Convenience,0,91.2,54023.0,2701
+2026-01-12,Central,RTD Tea,Hypermarket,0,91.2,23650.0,1183
+2026-01-12,Central,RTD Tea,Online,0,90.5,11599.0,580
+2026-01-12,Central,RTD Tea,Traditional,0,93.3,28704.0,1435
+2026-01-12,Central,Coffee,Convenience,0,91.0,41866.0,1675
+2026-01-12,Central,Coffee,Hypermarket,0,91.2,20524.0,821
+2026-01-12,Central,Coffee,Online,0,92.6,9594.0,384
+2026-01-12,Central,Coffee,Traditional,0,92.9,24055.0,962
+2026-01-12,Central,Energy Drinks,Convenience,0,91.9,35096.0,2340
+2026-01-12,Central,Energy Drinks,Hypermarket,0,92.1,16931.0,1129
+2026-01-12,Central,Energy Drinks,Online,0,91.9,7592.0,506
+2026-01-12,Central,Energy Drinks,Traditional,0,90.4,18910.0,1261
+2026-01-12,Central,Water,Convenience,1,92.1,35917.0,3592
+2026-01-12,Central,Water,Hypermarket,0,90.4,11866.0,1187
+2026-01-12,Central,Water,Online,0,92.6,5917.0,592
+2026-01-12,Central,Water,Traditional,0,92.9,14825.0,1483
+2026-01-12,North,RTD Tea,Convenience,0,90.5,41892.0,2095
+2026-01-12,North,RTD Tea,Hypermarket,0,94.8,19317.0,966
+2026-01-12,North,RTD Tea,Online,0,92.0,9846.0,492
+2026-01-12,North,RTD Tea,Traditional,0,94.9,23443.0,1172
+2026-01-12,North,Coffee,Convenience,1,90.5,41242.0,1650
+2026-01-12,North,Coffee,Hypermarket,0,93.2,14895.0,596
+2026-01-12,North,Coffee,Online,0,91.5,8177.0,327
+2026-01-12,North,Coffee,Traditional,0,92.8,18531.0,741
+2026-01-12,North,Energy Drinks,Convenience,0,90.4,29016.0,1934
+2026-01-12,North,Energy Drinks,Hypermarket,1,90.5,17210.0,1147
+2026-01-12,North,Energy Drinks,Online,0,91.4,6296.0,420
+2026-01-12,North,Energy Drinks,Traditional,0,91.4,16286.0,1086
+2026-01-12,North,Water,Convenience,0,91.9,21026.0,2103
+2026-01-12,North,Water,Hypermarket,0,91.9,10289.0,1029
+2026-01-12,North,Water,Online,0,91.8,4742.0,474
+2026-01-12,North,Water,Traditional,0,91.1,11867.0,1187
+2026-01-12,South,RTD Tea,Convenience,0,90.4,39458.0,1973
+2026-01-12,South,RTD Tea,Hypermarket,0,92.4,16996.0,850
+2026-01-12,South,RTD Tea,Online,0,90.6,8480.0,424
+2026-01-12,South,RTD Tea,Traditional,0,92.4,21398.0,1070
+2026-01-12,South,Coffee,Convenience,0,92.1,28860.0,1154
+2026-01-12,South,Coffee,Hypermarket,0,91.6,12429.0,497
+2026-01-12,South,Coffee,Online,0,92.2,6734.0,269
+2026-01-12,South,Coffee,Traditional,0,91.4,16281.0,651
+2026-01-12,South,Energy Drinks,Convenience,1,91.2,32221.0,2148
+2026-01-12,South,Energy Drinks,Hypermarket,0,92.4,11480.0,765
+2026-01-12,South,Energy Drinks,Online,0,91.3,5833.0,389
+2026-01-12,South,Energy Drinks,Traditional,0,92.7,14407.0,960
+2026-01-12,South,Water,Convenience,0,92.6,18758.0,1876
+2026-01-12,South,Water,Hypermarket,0,93.0,8708.0,871
+2026-01-12,South,Water,Online,0,89.7,4373.0,437
+2026-01-12,South,Water,Traditional,0,93.5,10801.0,1080
+2026-01-19,Bangkok,RTD Tea,Convenience,0,93.4,88328.0,4416
+2026-01-19,Bangkok,RTD Tea,Hypermarket,0,92.6,37132.0,1857
+2026-01-19,Bangkok,RTD Tea,Online,0,91.0,20750.0,1037
+2026-01-19,Bangkok,RTD Tea,Traditional,0,92.4,52813.0,2641
+2026-01-19,Bangkok,Coffee,Convenience,0,91.8,69661.0,2786
+2026-01-19,Bangkok,Coffee,Hypermarket,0,91.0,31794.0,1272
+2026-01-19,Bangkok,Coffee,Online,0,92.2,16253.0,650
+2026-01-19,Bangkok,Coffee,Traditional,1,91.9,50276.0,2011
+2026-01-19,Bangkok,Energy Drinks,Convenience,0,93.6,60175.0,4012
+2026-01-19,Bangkok,Energy Drinks,Hypermarket,0,92.5,25270.0,1685
+2026-01-19,Bangkok,Energy Drinks,Online,0,92.9,13134.0,876
+2026-01-19,Bangkok,Energy Drinks,Traditional,0,89.5,32427.0,2162
+2026-01-19,Bangkok,Water,Convenience,0,90.7,40418.0,4042
+2026-01-19,Bangkok,Water,Hypermarket,0,93.3,20046.0,2005
+2026-01-19,Bangkok,Water,Online,0,92.0,10171.0,1017
+2026-01-19,Bangkok,Water,Traditional,0,91.8,25217.0,2522
+2026-01-19,Central,RTD Tea,Convenience,0,94.6,58053.0,2903
+2026-01-19,Central,RTD Tea,Hypermarket,0,92.5,25458.0,1273
+2026-01-19,Central,RTD Tea,Online,0,91.9,12788.0,639
+2026-01-19,Central,RTD Tea,Traditional,0,91.8,30791.0,1540
+2026-01-19,Central,Coffee,Convenience,0,94.0,43909.0,1756
+2026-01-19,Central,Coffee,Hypermarket,0,90.6,19394.0,776
+2026-01-19,Central,Coffee,Online,1,93.2,12722.0,509
+2026-01-19,Central,Coffee,Traditional,0,90.6,24753.0,990
+2026-01-19,Central,Energy Drinks,Convenience,0,89.7,38559.0,2571
+2026-01-19,Central,Energy Drinks,Hypermarket,0,92.7,16141.0,1076
+2026-01-19,Central,Energy Drinks,Online,0,91.6,8588.0,573
+2026-01-19,Central,Energy Drinks,Traditional,1,90.7,25920.0,1728
+2026-01-19,Central,Water,Convenience,0,93.0,28055.0,2805
+2026-01-19,Central,Water,Hypermarket,0,92.1,12167.0,1217
+2026-01-19,Central,Water,Online,0,92.3,6396.0,640
+2026-01-19,Central,Water,Traditional,0,91.3,16173.0,1617
+2026-01-19,North,RTD Tea,Convenience,0,95.0,44538.0,2227
+2026-01-19,North,RTD Tea,Hypermarket,0,94.3,19646.0,982
+2026-01-19,North,RTD Tea,Online,1,92.2,12563.0,628
+2026-01-19,North,RTD Tea,Traditional,0,89.5,23262.0,1163
+2026-01-19,North,Coffee,Convenience,0,90.9,34971.0,1399
+2026-01-19,North,Coffee,Hypermarket,0,92.9,15422.0,617
+2026-01-19,North,Coffee,Online,0,90.7,7703.0,308
+2026-01-19,North,Coffee,Traditional,0,93.7,19518.0,781
+2026-01-19,North,Energy Drinks,Convenience,0,91.5,29354.0,1957
+2026-01-19,North,Energy Drinks,Hypermarket,0,89.6,12617.0,841
+2026-01-19,North,Energy Drinks,Online,0,95.8,6833.0,456
+2026-01-19,North,Energy Drinks,Traditional,0,93.1,17808.0,1187
+2026-01-19,North,Water,Convenience,0,91.5,23290.0,2329
+2026-01-19,North,Water,Hypermarket,0,93.0,9672.0,967
+2026-01-19,North,Water,Online,0,94.6,5048.0,505
+2026-01-19,North,Water,Traditional,0,89.0,12655.0,1266
+2026-01-19,South,RTD Tea,Convenience,0,92.7,39933.0,1997
+2026-01-19,South,RTD Tea,Hypermarket,0,89.5,17531.0,877
+2026-01-19,South,RTD Tea,Online,1,91.5,10537.0,527
+2026-01-19,South,RTD Tea,Traditional,0,88.5,22647.0,1132
+2026-01-19,South,Coffee,Convenience,0,93.7,33211.0,1328
+2026-01-19,South,Coffee,Hypermarket,0,89.3,13188.0,528
+2026-01-19,South,Coffee,Online,0,91.2,6860.0,274
+2026-01-19,South,Coffee,Traditional,0,92.5,16064.0,643
+2026-01-19,South,Energy Drinks,Convenience,0,91.8,25590.0,1706
+2026-01-19,South,Energy Drinks,Hypermarket,0,91.2,11236.0,749
+2026-01-19,South,Energy Drinks,Online,0,92.0,6184.0,412
+2026-01-19,South,Energy Drinks,Traditional,0,94.0,14804.0,987
+2026-01-19,South,Water,Convenience,1,94.2,24241.0,2424
+2026-01-19,South,Water,Hypermarket,0,91.6,8670.0,867
+2026-01-19,South,Water,Online,0,91.9,4132.0,413
+2026-01-19,South,Water,Traditional,0,95.4,10768.0,1077
+2026-01-26,Bangkok,RTD Tea,Convenience,0,92.8,92150.0,4608
+2026-01-26,Bangkok,RTD Tea,Hypermarket,0,91.7,41291.0,2065
+2026-01-26,Bangkok,RTD Tea,Online,0,92.2,21152.0,1058
+2026-01-26,Bangkok,RTD Tea,Traditional,0,92.1,48749.0,2437
+2026-01-26,Bangkok,Coffee,Convenience,0,89.1,69041.0,2762
+2026-01-26,Bangkok,Coffee,Hypermarket,0,93.0,32295.0,1292
+2026-01-26,Bangkok,Coffee,Online,0,89.6,16238.0,650
+2026-01-26,Bangkok,Coffee,Traditional,0,91.0,40263.0,1611
+2026-01-26,Bangkok,Energy Drinks,Convenience,0,88.9,58857.0,3924
+2026-01-26,Bangkok,Energy Drinks,Hypermarket,0,91.0,26946.0,1796
+2026-01-26,Bangkok,Energy Drinks,Online,0,94.4,13170.0,878
+2026-01-26,Bangkok,Energy Drinks,Traditional,0,90.9,31969.0,2131
+2026-01-26,Bangkok,Water,Convenience,0,92.7,43650.0,4365
+2026-01-26,Bangkok,Water,Hypermarket,0,91.9,18339.0,1834
+2026-01-26,Bangkok,Water,Online,0,91.8,10099.0,1010
+2026-01-26,Bangkok,Water,Traditional,0,92.9,24930.0,2493
+2026-01-26,Central,RTD Tea,Convenience,0,92.6,56886.0,2844
+2026-01-26,Central,RTD Tea,Hypermarket,0,89.8,24728.0,1236
+2026-01-26,Central,RTD Tea,Online,0,92.3,11770.0,588
+2026-01-26,Central,RTD Tea,Traditional,0,92.2,29608.0,1480
+2026-01-26,Central,Coffee,Convenience,0,91.6,44180.0,1767
+2026-01-26,Central,Coffee,Hypermarket,0,92.1,19201.0,768
+2026-01-26,Central,Coffee,Online,0,90.9,9838.0,394
+2026-01-26,Central,Coffee,Traditional,0,95.9,23640.0,946
+2026-01-26,Central,Energy Drinks,Convenience,0,90.7,38510.0,2567
+2026-01-26,Central,Energy Drinks,Hypermarket,0,91.3,16575.0,1105
+2026-01-26,Central,Energy Drinks,Online,0,90.6,8140.0,543
+2026-01-26,Central,Energy Drinks,Traditional,0,89.8,20401.0,1360
+2026-01-26,Central,Water,Convenience,1,91.7,32521.0,3252
+2026-01-26,Central,Water,Hypermarket,0,93.2,12723.0,1272
+2026-01-26,Central,Water,Online,1,90.7,7975.0,798
+2026-01-26,Central,Water,Traditional,1,90.2,18823.0,1882
+2026-01-26,North,RTD Tea,Convenience,1,92.3,58605.0,2930
+2026-01-26,North,RTD Tea,Hypermarket,0,93.4,19435.0,972
+2026-01-26,North,RTD Tea,Online,1,95.7,12828.0,641
+2026-01-26,North,RTD Tea,Traditional,0,91.9,25217.0,1261
+2026-01-26,North,Coffee,Convenience,0,91.3,33001.0,1320
+2026-01-26,North,Coffee,Hypermarket,1,92.0,19793.0,792
+2026-01-26,North,Coffee,Online,0,92.5,8139.0,326
+2026-01-26,North,Coffee,Traditional,0,93.3,21359.0,854
+2026-01-26,North,Energy Drinks,Convenience,0,92.4,30055.0,2004
+2026-01-26,North,Energy Drinks,Hypermarket,0,90.6,13217.0,881
+2026-01-26,North,Energy Drinks,Online,0,93.1,6522.0,435
+2026-01-26,North,Energy Drinks,Traditional,0,91.6,16675.0,1112
+2026-01-26,North,Water,Convenience,0,90.3,22384.0,2238
+2026-01-26,North,Water,Hypermarket,0,90.5,9861.0,986
+2026-01-26,North,Water,Online,0,90.4,5015.0,501
+2026-01-26,North,Water,Traditional,0,93.7,13598.0,1360
+2026-01-26,South,RTD Tea,Convenience,0,91.7,40366.0,2018
+2026-01-26,South,RTD Tea,Hypermarket,0,92.2,18503.0,925
+2026-01-26,South,RTD Tea,Online,0,93.6,8695.0,435
+2026-01-26,South,RTD Tea,Traditional,0,92.3,21195.0,1060
+2026-01-26,South,Coffee,Convenience,0,93.1,31082.0,1243
+2026-01-26,South,Coffee,Hypermarket,0,91.2,12617.0,505
+2026-01-26,South,Coffee,Online,0,93.0,6938.0,278
+2026-01-26,South,Coffee,Traditional,0,93.6,16928.0,677
+2026-01-26,South,Energy Drinks,Convenience,0,91.7,27380.0,1825
+2026-01-26,South,Energy Drinks,Hypermarket,0,93.8,11319.0,755
+2026-01-26,South,Energy Drinks,Online,0,93.9,5786.0,386
+2026-01-26,South,Energy Drinks,Traditional,0,91.5,15061.0,1004
+2026-01-26,South,Water,Convenience,0,91.4,19921.0,1992
+2026-01-26,South,Water,Hypermarket,0,91.0,8836.0,884
+2026-01-26,South,Water,Online,0,91.2,4270.0,427
+2026-01-26,South,Water,Traditional,0,92.0,10644.0,1064
+2026-02-02,Bangkok,RTD Tea,Convenience,0,93.7,91099.0,4555
+2026-02-02,Bangkok,RTD Tea,Hypermarket,0,93.8,41091.0,2055
+2026-02-02,Bangkok,RTD Tea,Online,0,90.8,20722.0,1036
+2026-02-02,Bangkok,RTD Tea,Traditional,0,94.8,53595.0,2680
+2026-02-02,Bangkok,Coffee,Convenience,0,90.5,73409.0,2936
+2026-02-02,Bangkok,Coffee,Hypermarket,0,93.1,31691.0,1268
+2026-02-02,Bangkok,Coffee,Online,0,93.0,15841.0,634
+2026-02-02,Bangkok,Coffee,Traditional,0,88.6,40734.0,1629
+2026-02-02,Bangkok,Energy Drinks,Convenience,0,93.4,59667.0,3978
+2026-02-02,Bangkok,Energy Drinks,Hypermarket,0,92.6,25788.0,1719
+2026-02-02,Bangkok,Energy Drinks,Online,0,89.6,13367.0,891
+2026-02-02,Bangkok,Energy Drinks,Traditional,0,91.8,34823.0,2322
+2026-02-02,Bangkok,Water,Convenience,0,93.6,45196.0,4520
+2026-02-02,Bangkok,Water,Hypermarket,0,92.9,20922.0,2092
+2026-02-02,Bangkok,Water,Online,0,91.6,9972.0,997
+2026-02-02,Bangkok,Water,Traditional,0,90.6,26122.0,2612
+2026-02-02,Central,RTD Tea,Convenience,0,92.7,54590.0,2729
+2026-02-02,Central,RTD Tea,Hypermarket,0,92.6,24668.0,1233
+2026-02-02,Central,RTD Tea,Online,0,92.6,13437.0,672
+2026-02-02,Central,RTD Tea,Traditional,0,91.0,30884.0,1544
+2026-02-02,Central,Coffee,Convenience,0,92.1,44781.0,1791
+2026-02-02,Central,Coffee,Hypermarket,0,89.3,19684.0,787
+2026-02-02,Central,Coffee,Online,0,92.6,9643.0,386
+2026-02-02,Central,Coffee,Traditional,0,91.7,25100.0,1004
+2026-02-02,Central,Energy Drinks,Convenience,0,89.4,36031.0,2402
+2026-02-02,Central,Energy Drinks,Hypermarket,0,90.5,17792.0,1186
+2026-02-02,Central,Energy Drinks,Online,0,93.0,7905.0,527
+2026-02-02,Central,Energy Drinks,Traditional,0,91.5,20859.0,1391
+2026-02-02,Central,Water,Convenience,0,94.6,28447.0,2845
+2026-02-02,Central,Water,Hypermarket,0,90.5,12838.0,1284
+2026-02-02,Central,Water,Online,0,93.2,6262.0,626
+2026-02-02,Central,Water,Traditional,0,89.0,15496.0,1550
+2026-02-02,North,RTD Tea,Convenience,0,91.5,43732.0,2187
+2026-02-02,North,RTD Tea,Hypermarket,0,89.9,20168.0,1008
+2026-02-02,North,RTD Tea,Online,0,93.7,9591.0,480
+2026-02-02,North,RTD Tea,Traditional,0,91.4,26099.0,1305
+2026-02-02,North,Coffee,Convenience,0,91.0,37020.0,1481
+2026-02-02,North,Coffee,Hypermarket,0,91.4,15180.0,607
+2026-02-02,North,Coffee,Online,0,91.0,7236.0,289
+2026-02-02,North,Coffee,Traditional,1,91.1,25307.0,1012
+2026-02-02,North,Energy Drinks,Convenience,0,93.8,28722.0,1915
+2026-02-02,North,Energy Drinks,Hypermarket,0,93.7,12982.0,865
+2026-02-02,North,Energy Drinks,Online,0,91.8,6262.0,417
+2026-02-02,North,Energy Drinks,Traditional,0,88.4,15987.0,1066
+2026-02-02,North,Water,Convenience,0,91.7,22732.0,2273
+2026-02-02,North,Water,Hypermarket,0,91.7,10493.0,1049
+2026-02-02,North,Water,Online,0,92.0,4875.0,487
+2026-02-02,North,Water,Traditional,0,92.3,12088.0,1209
+2026-02-02,South,RTD Tea,Convenience,0,93.2,40070.0,2003
+2026-02-02,South,RTD Tea,Hypermarket,1,95.1,23982.0,1199
+2026-02-02,South,RTD Tea,Online,0,92.5,9663.0,483
+2026-02-02,South,RTD Tea,Traditional,0,90.2,22148.0,1107
+2026-02-02,South,Coffee,Convenience,0,91.2,31019.0,1241
+2026-02-02,South,Coffee,Hypermarket,0,93.1,13683.0,547
+2026-02-02,South,Coffee,Online,0,90.2,6938.0,278
+2026-02-02,South,Coffee,Traditional,0,91.7,18105.0,724
+2026-02-02,South,Energy Drinks,Convenience,0,92.8,26720.0,1781
+2026-02-02,South,Energy Drinks,Hypermarket,0,91.8,11565.0,771
+2026-02-02,South,Energy Drinks,Online,0,90.4,6168.0,411
+2026-02-02,South,Energy Drinks,Traditional,0,90.9,14350.0,957
+2026-02-02,South,Water,Convenience,0,92.2,19192.0,1919
+2026-02-02,South,Water,Hypermarket,0,90.8,7983.0,798
+2026-02-02,South,Water,Online,0,89.0,4384.0,438
+2026-02-02,South,Water,Traditional,0,93.0,10390.0,1039
+2026-02-09,Bangkok,RTD Tea,Convenience,0,94.7,92143.0,4607
+2026-02-09,Bangkok,RTD Tea,Hypermarket,0,91.2,42145.0,2107
+2026-02-09,Bangkok,RTD Tea,Online,0,93.9,20331.0,1017
+2026-02-09,Bangkok,RTD Tea,Traditional,0,92.9,49308.0,2465
+2026-02-09,Bangkok,Coffee,Convenience,0,92.1,69300.0,2772
+2026-02-09,Bangkok,Coffee,Hypermarket,0,92.1,35010.0,1400
+2026-02-09,Bangkok,Coffee,Online,0,89.8,15461.0,618
+2026-02-09,Bangkok,Coffee,Traditional,0,91.8,40716.0,1629
+2026-02-09,Bangkok,Energy Drinks,Convenience,0,91.3,58663.0,3911
+2026-02-09,Bangkok,Energy Drinks,Hypermarket,0,90.6,27537.0,1836
+2026-02-09,Bangkok,Energy Drinks,Online,0,90.5,13278.0,885
+2026-02-09,Bangkok,Energy Drinks,Traditional,0,92.8,32898.0,2193
+2026-02-09,Bangkok,Water,Convenience,0,89.3,43397.0,4340
+2026-02-09,Bangkok,Water,Hypermarket,0,88.7,19945.0,1995
+2026-02-09,Bangkok,Water,Online,0,91.4,9782.0,978
+2026-02-09,Bangkok,Water,Traditional,0,92.0,25190.0,2519
+2026-02-09,Central,RTD Tea,Convenience,0,91.8,54920.0,2746
+2026-02-09,Central,RTD Tea,Hypermarket,0,92.3,25921.0,1296
+2026-02-09,Central,RTD Tea,Online,0,91.3,13104.0,655
+2026-02-09,Central,RTD Tea,Traditional,0,93.7,33348.0,1667
+2026-02-09,Central,Coffee,Convenience,0,91.7,46504.0,1860
+2026-02-09,Central,Coffee,Hypermarket,0,92.3,19583.0,783
+2026-02-09,Central,Coffee,Online,0,89.4,9648.0,386
+2026-02-09,Central,Coffee,Traditional,0,93.3,26000.0,1040
+2026-02-09,Central,Energy Drinks,Convenience,1,91.7,45813.0,3054
+2026-02-09,Central,Energy Drinks,Hypermarket,0,91.6,17257.0,1150
+2026-02-09,Central,Energy Drinks,Online,0,91.7,8413.0,561
+2026-02-09,Central,Energy Drinks,Traditional,0,90.7,19833.0,1322
+2026-02-09,Central,Water,Convenience,1,94.0,35863.0,3586
+2026-02-09,Central,Water,Hypermarket,0,93.0,13274.0,1327
+2026-02-09,Central,Water,Online,0,91.0,6233.0,623
+2026-02-09,Central,Water,Traditional,0,93.0,16543.0,1654
+2026-02-09,North,RTD Tea,Convenience,0,93.8,47970.0,2398
+2026-02-09,North,RTD Tea,Hypermarket,0,89.7,20113.0,1006
+2026-02-09,North,RTD Tea,Online,0,91.4,10478.0,524
+2026-02-09,North,RTD Tea,Traditional,0,90.6,26733.0,1337
+2026-02-09,North,Coffee,Convenience,0,92.3,37349.0,1494
+2026-02-09,North,Coffee,Hypermarket,0,92.5,14433.0,577
+2026-02-09,North,Coffee,Online,0,91.3,7688.0,308
+2026-02-09,North,Coffee,Traditional,0,93.8,19620.0,785
+2026-02-09,North,Energy Drinks,Convenience,0,95.0,29780.0,1985
+2026-02-09,North,Energy Drinks,Hypermarket,0,92.4,13709.0,914
+2026-02-09,North,Energy Drinks,Online,0,93.2,6608.0,441
+2026-02-09,North,Energy Drinks,Traditional,0,92.3,17368.0,1158
+2026-02-09,North,Water,Convenience,0,92.5,22661.0,2266
+2026-02-09,North,Water,Hypermarket,0,90.9,10669.0,1067
+2026-02-09,North,Water,Online,0,91.8,5201.0,520
+2026-02-09,North,Water,Traditional,0,93.9,12803.0,1280
+2026-02-09,South,RTD Tea,Convenience,0,91.2,40617.0,2031
+2026-02-09,South,RTD Tea,Hypermarket,0,94.1,17987.0,899
+2026-02-09,South,RTD Tea,Online,0,94.3,8904.0,445
+2026-02-09,South,RTD Tea,Traditional,0,90.2,20842.0,1042
+2026-02-09,South,Coffee,Convenience,0,90.7,33065.0,1323
+2026-02-09,South,Coffee,Hypermarket,0,94.6,14568.0,583
+2026-02-09,South,Coffee,Online,0,91.7,7027.0,281
+2026-02-09,South,Coffee,Traditional,0,91.2,17484.0,699
+2026-02-09,South,Energy Drinks,Convenience,0,89.4,26811.0,1787
+2026-02-09,South,Energy Drinks,Hypermarket,0,92.3,12190.0,813
+2026-02-09,South,Energy Drinks,Online,0,93.2,5522.0,368
+2026-02-09,South,Energy Drinks,Traditional,0,91.1,15110.0,1007
+2026-02-09,South,Water,Convenience,1,88.1,24126.0,2413
+2026-02-09,South,Water,Hypermarket,0,94.3,8947.0,895
+2026-02-09,South,Water,Online,0,89.9,4676.0,468
+2026-02-09,South,Water,Traditional,0,92.0,10960.0,1096
+2026-02-16,Bangkok,RTD Tea,Convenience,0,93.3,101472.0,5074
+2026-02-16,Bangkok,RTD Tea,Hypermarket,0,93.9,41582.0,2079
+2026-02-16,Bangkok,RTD Tea,Online,0,94.0,19345.0,967
+2026-02-16,Bangkok,RTD Tea,Traditional,0,92.4,52671.0,2634
+2026-02-16,Bangkok,Coffee,Convenience,0,92.6,70288.0,2812
+2026-02-16,Bangkok,Coffee,Hypermarket,0,92.1,31305.0,1252
+2026-02-16,Bangkok,Coffee,Online,0,90.1,15794.0,632
+2026-02-16,Bangkok,Coffee,Traditional,0,90.0,37641.0,1506
+2026-02-16,Bangkok,Energy Drinks,Convenience,0,92.6,65951.0,4397
+2026-02-16,Bangkok,Energy Drinks,Hypermarket,0,91.0,28123.0,1875
+2026-02-16,Bangkok,Energy Drinks,Online,0,91.5,14494.0,966
+2026-02-16,Bangkok,Energy Drinks,Traditional,0,90.3,32130.0,2142
+2026-02-16,Bangkok,Water,Convenience,0,92.5,43275.0,4327
+2026-02-16,Bangkok,Water,Hypermarket,0,92.8,20820.0,2082
+2026-02-16,Bangkok,Water,Online,0,92.9,10408.0,1041
+2026-02-16,Bangkok,Water,Traditional,0,91.5,25860.0,2586
+2026-02-16,Central,RTD Tea,Convenience,0,88.8,56586.0,2829
+2026-02-16,Central,RTD Tea,Hypermarket,0,94.4,23208.0,1160
+2026-02-16,Central,RTD Tea,Online,0,90.3,13205.0,660
+2026-02-16,Central,RTD Tea,Traditional,0,93.5,31987.0,1599
+2026-02-16,Central,Coffee,Convenience,0,92.9,44014.0,1761
+2026-02-16,Central,Coffee,Hypermarket,0,96.2,20708.0,828
+2026-02-16,Central,Coffee,Online,0,90.6,10660.0,426
+2026-02-16,Central,Coffee,Traditional,0,94.3,25151.0,1006
+2026-02-16,Central,Energy Drinks,Convenience,0,91.7,34794.0,2320
+2026-02-16,Central,Energy Drinks,Hypermarket,0,92.1,16286.0,1086
+2026-02-16,Central,Energy Drinks,Online,0,91.8,9134.0,609
+2026-02-16,Central,Energy Drinks,Traditional,0,91.9,22223.0,1482
+2026-02-16,Central,Water,Convenience,0,91.5,29659.0,2966
+2026-02-16,Central,Water,Hypermarket,0,91.6,12047.0,1205
+2026-02-16,Central,Water,Online,0,94.4,6168.0,617
+2026-02-16,Central,Water,Traditional,0,90.7,15167.0,1517
+2026-02-16,North,RTD Tea,Convenience,0,94.2,50114.0,2506
+2026-02-16,North,RTD Tea,Hypermarket,0,90.9,20923.0,1046
+2026-02-16,North,RTD Tea,Online,0,93.2,10293.0,515
+2026-02-16,North,RTD Tea,Traditional,1,92.9,31059.0,1553
+2026-02-16,North,Coffee,Convenience,0,89.4,35607.0,1424
+2026-02-16,North,Coffee,Hypermarket,0,91.8,15493.0,620
+2026-02-16,North,Coffee,Online,0,92.7,7598.0,304
+2026-02-16,North,Coffee,Traditional,0,90.6,20739.0,830
+2026-02-16,North,Energy Drinks,Convenience,0,93.3,30098.0,2007
+2026-02-16,North,Energy Drinks,Hypermarket,0,89.7,14380.0,959
+2026-02-16,North,Energy Drinks,Online,0,87.8,7502.0,500
+2026-02-16,North,Energy Drinks,Traditional,0,90.5,17073.0,1138
+2026-02-16,North,Water,Convenience,0,92.2,21535.0,2154
+2026-02-16,North,Water,Hypermarket,0,92.7,10265.0,1027
+2026-02-16,North,Water,Online,1,92.1,6957.0,696
+2026-02-16,North,Water,Traditional,0,92.4,11744.0,1174
+2026-02-16,South,RTD Tea,Convenience,0,94.0,38553.0,1928
+2026-02-16,South,RTD Tea,Hypermarket,0,91.9,17062.0,853
+2026-02-16,South,RTD Tea,Online,0,91.2,8729.0,436
+2026-02-16,South,RTD Tea,Traditional,0,93.0,21743.0,1087
+2026-02-16,South,Coffee,Convenience,0,92.4,31590.0,1264
+2026-02-16,South,Coffee,Hypermarket,0,96.0,14572.0,583
+2026-02-16,South,Coffee,Online,1,91.7,8508.0,340
+2026-02-16,South,Coffee,Traditional,0,94.3,16981.0,679
+2026-02-16,South,Energy Drinks,Convenience,0,91.4,26253.0,1750
+2026-02-16,South,Energy Drinks,Hypermarket,1,91.4,14721.0,981
+2026-02-16,South,Energy Drinks,Online,0,94.5,6056.0,404
+2026-02-16,South,Energy Drinks,Traditional,0,93.2,15722.0,1048
+2026-02-16,South,Water,Convenience,0,93.1,22200.0,2220
+2026-02-16,South,Water,Hypermarket,1,93.8,11885.0,1188
+2026-02-16,South,Water,Online,0,93.1,4679.0,468
+2026-02-16,South,Water,Traditional,0,92.6,10733.0,1073
+2026-02-23,Bangkok,RTD Tea,Convenience,0,91.1,91550.0,4577
+2026-02-23,Bangkok,RTD Tea,Hypermarket,0,92.7,38553.0,1928
+2026-02-23,Bangkok,RTD Tea,Online,0,93.8,21073.0,1054
+2026-02-23,Bangkok,RTD Tea,Traditional,1,91.9,65386.0,3269
+2026-02-23,Bangkok,Coffee,Convenience,0,89.4,75118.0,3005
+2026-02-23,Bangkok,Coffee,Hypermarket,0,89.2,33723.0,1349
+2026-02-23,Bangkok,Coffee,Online,0,91.8,17113.0,685
+2026-02-23,Bangkok,Coffee,Traditional,0,92.3,42935.0,1717
+2026-02-23,Bangkok,Energy Drinks,Convenience,0,91.4,61682.0,4112
+2026-02-23,Bangkok,Energy Drinks,Hypermarket,0,94.4,26268.0,1751
+2026-02-23,Bangkok,Energy Drinks,Online,0,90.1,14018.0,935
+2026-02-23,Bangkok,Energy Drinks,Traditional,0,88.0,34098.0,2273
+2026-02-23,Bangkok,Water,Convenience,0,91.3,48957.0,4896
+2026-02-23,Bangkok,Water,Hypermarket,0,90.4,21676.0,2168
+2026-02-23,Bangkok,Water,Online,1,94.4,12960.0,1296
+2026-02-23,Bangkok,Water,Traditional,0,91.9,26874.0,2687
+2026-02-23,Central,RTD Tea,Convenience,0,92.0,57671.0,2884
+2026-02-23,Central,RTD Tea,Hypermarket,0,91.1,27612.0,1381
+2026-02-23,Central,RTD Tea,Online,0,94.8,12195.0,610
+2026-02-23,Central,RTD Tea,Traditional,0,93.1,32819.0,1641
+2026-02-23,Central,Coffee,Convenience,0,91.0,45609.0,1824
+2026-02-23,Central,Coffee,Hypermarket,0,90.0,20916.0,837
+2026-02-23,Central,Coffee,Online,0,92.6,10633.0,425
+2026-02-23,Central,Coffee,Traditional,0,92.0,27529.0,1101
+2026-02-23,Central,Energy Drinks,Convenience,0,91.5,39525.0,2635
+2026-02-23,Central,Energy Drinks,Hypermarket,0,90.7,17105.0,1140
+2026-02-23,Central,Energy Drinks,Online,0,89.0,8466.0,564
+2026-02-23,Central,Energy Drinks,Traditional,1,91.3,24844.0,1656
+2026-02-23,Central,Water,Convenience,0,91.9,28898.0,2890
+2026-02-23,Central,Water,Hypermarket,0,93.0,12151.0,1215
+2026-02-23,Central,Water,Online,0,94.0,6213.0,621
+2026-02-23,Central,Water,Traditional,0,93.7,15735.0,1574
+2026-02-23,North,RTD Tea,Convenience,0,92.3,48030.0,2402
+2026-02-23,North,RTD Tea,Hypermarket,0,90.7,19617.0,981
+2026-02-23,North,RTD Tea,Online,1,90.7,12349.0,617
+2026-02-23,North,RTD Tea,Traditional,0,90.6,25709.0,1285
+2026-02-23,North,Coffee,Convenience,0,90.9,36647.0,1466
+2026-02-23,North,Coffee,Hypermarket,0,92.5,15778.0,631
+2026-02-23,North,Coffee,Online,1,90.6,9746.0,390
+2026-02-23,North,Coffee,Traditional,1,93.3,24465.0,979
+2026-02-23,North,Energy Drinks,Convenience,0,93.7,30072.0,2005
+2026-02-23,North,Energy Drinks,Hypermarket,0,90.4,13186.0,879
+2026-02-23,North,Energy Drinks,Online,0,95.3,6710.0,447
+2026-02-23,North,Energy Drinks,Traditional,0,91.2,16940.0,1129
+2026-02-23,North,Water,Convenience,0,92.3,24917.0,2492
+2026-02-23,North,Water,Hypermarket,0,94.2,10345.0,1035
+2026-02-23,North,Water,Online,0,89.8,5090.0,509
+2026-02-23,North,Water,Traditional,0,91.6,11689.0,1169
+2026-02-23,South,RTD Tea,Convenience,0,91.4,39583.0,1979
+2026-02-23,South,RTD Tea,Hypermarket,0,91.7,18198.0,910
+2026-02-23,South,RTD Tea,Online,0,90.6,9057.0,453
+2026-02-23,South,RTD Tea,Traditional,0,91.4,21869.0,1093
+2026-02-23,South,Coffee,Convenience,0,91.9,33402.0,1336
+2026-02-23,South,Coffee,Hypermarket,0,94.3,14654.0,586
+2026-02-23,South,Coffee,Online,0,93.2,6672.0,267
+2026-02-23,South,Coffee,Traditional,0,90.1,17429.0,697
+2026-02-23,South,Energy Drinks,Convenience,0,91.2,26966.0,1798
+2026-02-23,South,Energy Drinks,Hypermarket,0,92.7,11260.0,751
+2026-02-23,South,Energy Drinks,Online,0,91.4,5693.0,380
+2026-02-23,South,Energy Drinks,Traditional,0,90.5,14915.0,994
+2026-02-23,South,Water,Convenience,0,92.8,19343.0,1934
+2026-02-23,South,Water,Hypermarket,0,90.6,9114.0,911
+2026-02-23,South,Water,Online,0,93.9,4390.0,439
+2026-02-23,South,Water,Traditional,0,92.5,11654.0,1165
+2026-03-02,Bangkok,RTD Tea,Convenience,0,93.6,93018.0,4651
+2026-03-02,Bangkok,RTD Tea,Hypermarket,0,93.9,40956.0,2048
+2026-03-02,Bangkok,RTD Tea,Online,0,92.2,20632.0,1032
+2026-03-02,Bangkok,RTD Tea,Traditional,0,91.6,52999.0,2650
+2026-03-02,Bangkok,Coffee,Convenience,0,93.0,74267.0,2971
+2026-03-02,Bangkok,Coffee,Hypermarket,1,88.7,40524.0,1621
+2026-03-02,Bangkok,Coffee,Online,0,90.9,16336.0,653
+2026-03-02,Bangkok,Coffee,Traditional,0,93.0,39614.0,1585
+2026-03-02,Bangkok,Energy Drinks,Convenience,0,89.2,63388.0,4226
+2026-03-02,Bangkok,Energy Drinks,Hypermarket,0,93.2,26398.0,1760
+2026-03-02,Bangkok,Energy Drinks,Online,0,95.4,13252.0,883
+2026-03-02,Bangkok,Energy Drinks,Traditional,0,91.6,32865.0,2191
+2026-03-02,Bangkok,Water,Convenience,0,94.6,44957.0,4496
+2026-03-02,Bangkok,Water,Hypermarket,0,93.8,21472.0,2147
+2026-03-02,Bangkok,Water,Online,0,93.7,9923.0,992
+2026-03-02,Bangkok,Water,Traditional,1,89.9,30303.0,3030
+2026-03-02,Central,RTD Tea,Convenience,0,91.0,63098.0,3155
+2026-03-02,Central,RTD Tea,Hypermarket,1,91.0,33150.0,1658
+2026-03-02,Central,RTD Tea,Online,0,92.7,12224.0,611
+2026-03-02,Central,RTD Tea,Traditional,0,94.1,31491.0,1575
+2026-03-02,Central,Coffee,Convenience,0,93.5,46035.0,1841
+2026-03-02,Central,Coffee,Hypermarket,0,91.4,19731.0,789
+2026-03-02,Central,Coffee,Online,0,92.2,10641.0,426
+2026-03-02,Central,Coffee,Traditional,0,89.7,25846.0,1034
+2026-03-02,Central,Energy Drinks,Convenience,0,92.7,40138.0,2676
+2026-03-02,Central,Energy Drinks,Hypermarket,0,90.6,17771.0,1185
+2026-03-02,Central,Energy Drinks,Online,0,88.8,8918.0,595
+2026-03-02,Central,Energy Drinks,Traditional,0,91.5,20219.0,1348
+2026-03-02,Central,Water,Convenience,0,90.3,28495.0,2850
+2026-03-02,Central,Water,Hypermarket,0,88.6,13237.0,1324
+2026-03-02,Central,Water,Online,0,90.4,6599.0,660
+2026-03-02,Central,Water,Traditional,1,89.7,21560.0,2156
+2026-03-02,North,RTD Tea,Convenience,0,92.4,46630.0,2332
+2026-03-02,North,RTD Tea,Hypermarket,0,91.3,21389.0,1069
+2026-03-02,North,RTD Tea,Online,0,93.7,9966.0,498
+2026-03-02,North,RTD Tea,Traditional,0,94.8,26026.0,1301
+2026-03-02,North,Coffee,Convenience,0,95.4,37152.0,1486
+2026-03-02,North,Coffee,Hypermarket,0,93.1,15507.0,620
+2026-03-02,North,Coffee,Online,0,93.8,7952.0,318
+2026-03-02,North,Coffee,Traditional,0,92.3,20357.0,814
+2026-03-02,North,Energy Drinks,Convenience,0,92.9,28321.0,1888
+2026-03-02,North,Energy Drinks,Hypermarket,0,91.4,13557.0,904
+2026-03-02,North,Energy Drinks,Online,0,90.2,7015.0,468
+2026-03-02,North,Energy Drinks,Traditional,0,91.0,16197.0,1080
+2026-03-02,North,Water,Convenience,0,92.5,22238.0,2224
+2026-03-02,North,Water,Hypermarket,1,93.6,13381.0,1338
+2026-03-02,North,Water,Online,0,91.6,4917.0,492
+2026-03-02,North,Water,Traditional,0,92.5,13428.0,1343
+2026-03-02,South,RTD Tea,Convenience,0,93.8,41848.0,2092
+2026-03-02,South,RTD Tea,Hypermarket,0,92.8,18276.0,914
+2026-03-02,South,RTD Tea,Online,0,92.3,9351.0,468
+2026-03-02,South,RTD Tea,Traditional,0,94.6,22392.0,1120
+2026-03-02,South,Coffee,Convenience,0,91.9,31729.0,1269
+2026-03-02,South,Coffee,Hypermarket,0,91.5,13515.0,541
+2026-03-02,South,Coffee,Online,0,91.5,7735.0,309
+2026-03-02,South,Coffee,Traditional,0,93.4,17089.0,684
+2026-03-02,South,Energy Drinks,Convenience,0,93.0,28930.0,1929
+2026-03-02,South,Energy Drinks,Hypermarket,0,92.9,12139.0,809
+2026-03-02,South,Energy Drinks,Online,0,92.0,5933.0,396
+2026-03-02,South,Energy Drinks,Traditional,0,92.9,15316.0,1021
+2026-03-02,South,Water,Convenience,0,90.0,21437.0,2144
+2026-03-02,South,Water,Hypermarket,0,93.5,9502.0,950
+2026-03-02,South,Water,Online,0,93.2,4454.0,445
+2026-03-02,South,Water,Traditional,0,91.9,11243.0,1124
+2026-03-09,Bangkok,RTD Tea,Convenience,0,92.2,92292.0,4615
+2026-03-09,Bangkok,RTD Tea,Hypermarket,0,92.5,39795.0,1990
+2026-03-09,Bangkok,RTD Tea,Online,0,91.9,20169.0,1008
+2026-03-09,Bangkok,RTD Tea,Traditional,0,91.1,55726.0,2786
+2026-03-09,Bangkok,Coffee,Convenience,0,92.7,73359.0,2934
+2026-03-09,Bangkok,Coffee,Hypermarket,0,92.5,32560.0,1302
+2026-03-09,Bangkok,Coffee,Online,0,92.5,17259.0,690
+2026-03-09,Bangkok,Coffee,Traditional,0,95.1,39401.0,1576
+2026-03-09,Bangkok,Energy Drinks,Convenience,0,90.5,66408.0,4427
+2026-03-09,Bangkok,Energy Drinks,Hypermarket,0,91.9,28532.0,1902
+2026-03-09,Bangkok,Energy Drinks,Online,0,90.3,13567.0,904
+2026-03-09,Bangkok,Energy Drinks,Traditional,0,92.2,34254.0,2284
+2026-03-09,Bangkok,Water,Convenience,0,91.0,45715.0,4571
+2026-03-09,Bangkok,Water,Hypermarket,0,92.8,21888.0,2189
+2026-03-09,Bangkok,Water,Online,0,91.8,10146.0,1015
+2026-03-09,Bangkok,Water,Traditional,0,90.6,25644.0,2564
+2026-03-09,Central,RTD Tea,Convenience,0,93.0,58270.0,2913
+2026-03-09,Central,RTD Tea,Hypermarket,0,92.6,25541.0,1277
+2026-03-09,Central,RTD Tea,Online,0,92.9,13046.0,652
+2026-03-09,Central,RTD Tea,Traditional,0,93.5,33816.0,1691
+2026-03-09,Central,Coffee,Convenience,0,90.8,48792.0,1952
+2026-03-09,Central,Coffee,Hypermarket,0,90.9,19457.0,778
+2026-03-09,Central,Coffee,Online,0,91.3,9564.0,383
+2026-03-09,Central,Coffee,Traditional,0,90.1,24291.0,972
+2026-03-09,Central,Energy Drinks,Convenience,0,91.0,38582.0,2572
+2026-03-09,Central,Energy Drinks,Hypermarket,0,93.2,16965.0,1131
+2026-03-09,Central,Energy Drinks,Online,0,90.8,9199.0,613
+2026-03-09,Central,Energy Drinks,Traditional,0,90.3,21500.0,1433
+2026-03-09,Central,Water,Convenience,0,92.7,31143.0,3114
+2026-03-09,Central,Water,Hypermarket,0,91.2,12852.0,1285
+2026-03-09,Central,Water,Online,0,92.4,6488.0,649
+2026-03-09,Central,Water,Traditional,0,92.1,14772.0,1477
+2026-03-09,North,RTD Tea,Convenience,0,92.2,44099.0,2205
+2026-03-09,North,RTD Tea,Hypermarket,0,91.5,20918.0,1046
+2026-03-09,North,RTD Tea,Online,1,90.7,13304.0,665
+2026-03-09,North,RTD Tea,Traditional,0,91.3,24372.0,1219
+2026-03-09,North,Coffee,Convenience,0,93.0,34380.0,1375
+2026-03-09,North,Coffee,Hypermarket,1,93.1,20113.0,805
+2026-03-09,North,Coffee,Online,1,90.3,10746.0,430
+2026-03-09,North,Coffee,Traditional,0,92.4,18988.0,760
+2026-03-09,North,Energy Drinks,Convenience,0,93.5,33075.0,2205
+2026-03-09,North,Energy Drinks,Hypermarket,0,93.9,13423.0,895
+2026-03-09,North,Energy Drinks,Online,0,92.0,6995.0,466
+2026-03-09,North,Energy Drinks,Traditional,0,93.4,18107.0,1207
+2026-03-09,North,Water,Convenience,0,90.0,23541.0,2354
+2026-03-09,North,Water,Hypermarket,0,88.4,10652.0,1065
+2026-03-09,North,Water,Online,0,91.3,5595.0,560
+2026-03-09,North,Water,Traditional,0,90.9,12950.0,1295
+2026-03-09,South,RTD Tea,Convenience,0,90.9,41255.0,2063
+2026-03-09,South,RTD Tea,Hypermarket,0,91.3,19262.0,963
+2026-03-09,South,RTD Tea,Online,0,93.2,9219.0,461
+2026-03-09,South,RTD Tea,Traditional,0,94.2,22553.0,1128
+2026-03-09,South,Coffee,Convenience,0,90.6,31835.0,1273
+2026-03-09,South,Coffee,Hypermarket,0,91.5,14591.0,584
+2026-03-09,South,Coffee,Online,0,91.0,7149.0,286
+2026-03-09,South,Coffee,Traditional,0,90.9,17018.0,681
+2026-03-09,South,Energy Drinks,Convenience,0,89.4,27205.0,1814
+2026-03-09,South,Energy Drinks,Hypermarket,0,91.0,11551.0,770
+2026-03-09,South,Energy Drinks,Online,0,94.8,5696.0,380
+2026-03-09,South,Energy Drinks,Traditional,0,92.9,14828.0,989
+2026-03-09,South,Water,Convenience,0,93.6,21719.0,2172
+2026-03-09,South,Water,Hypermarket,0,91.6,9408.0,941
+2026-03-09,South,Water,Online,1,95.0,5514.0,551
+2026-03-09,South,Water,Traditional,0,90.1,12232.0,1223
+2026-03-16,Bangkok,RTD Tea,Convenience,0,88.7,92643.0,4632
+2026-03-16,Bangkok,RTD Tea,Hypermarket,0,94.9,40822.0,2041
+2026-03-16,Bangkok,RTD Tea,Online,0,92.9,22004.0,1100
+2026-03-16,Bangkok,RTD Tea,Traditional,0,93.6,52800.0,2640
+2026-03-16,Bangkok,Coffee,Convenience,0,92.1,73798.0,2952
+2026-03-16,Bangkok,Coffee,Hypermarket,0,90.4,31561.0,1262
+2026-03-16,Bangkok,Coffee,Online,0,89.9,17148.0,686
+2026-03-16,Bangkok,Coffee,Traditional,0,91.9,39698.0,1588
+2026-03-16,Bangkok,Energy Drinks,Convenience,0,92.7,63919.0,4261
+2026-03-16,Bangkok,Energy Drinks,Hypermarket,0,93.5,26973.0,1798
+2026-03-16,Bangkok,Energy Drinks,Online,0,89.6,14216.0,948
+2026-03-16,Bangkok,Energy Drinks,Traditional,0,91.4,36088.0,2406
+2026-03-16,Bangkok,Water,Convenience,0,87.8,46630.0,4663
+2026-03-16,Bangkok,Water,Hypermarket,0,93.6,22751.0,2275
+2026-03-16,Bangkok,Water,Online,0,92.1,10242.0,1024
+2026-03-16,Bangkok,Water,Traditional,0,93.0,27196.0,2720
+2026-03-16,Central,RTD Tea,Convenience,0,94.4,56026.0,2801
+2026-03-16,Central,RTD Tea,Hypermarket,0,93.7,26602.0,1330
+2026-03-16,Central,RTD Tea,Online,0,90.9,12693.0,635
+2026-03-16,Central,RTD Tea,Traditional,0,93.7,30660.0,1533
+2026-03-16,Central,Coffee,Convenience,0,92.9,47099.0,1884
+2026-03-16,Central,Coffee,Hypermarket,0,94.3,20875.0,835
+2026-03-16,Central,Coffee,Online,0,92.8,10972.0,439
+2026-03-16,Central,Coffee,Traditional,0,93.9,25328.0,1013
+2026-03-16,Central,Energy Drinks,Convenience,1,90.5,44870.0,2991
+2026-03-16,Central,Energy Drinks,Hypermarket,1,91.0,21980.0,1465
+2026-03-16,Central,Energy Drinks,Online,0,94.1,8715.0,581
+2026-03-16,Central,Energy Drinks,Traditional,0,90.9,20875.0,1392
+2026-03-16,Central,Water,Convenience,0,91.2,29104.0,2910
+2026-03-16,Central,Water,Hypermarket,0,89.9,12795.0,1279
+2026-03-16,Central,Water,Online,0,92.2,6948.0,695
+2026-03-16,Central,Water,Traditional,0,91.5,15114.0,1511
+2026-03-16,North,RTD Tea,Convenience,0,89.5,47907.0,2395
+2026-03-16,North,RTD Tea,Hypermarket,1,92.1,25221.0,1261
+2026-03-16,North,RTD Tea,Online,1,94.1,12578.0,629
+2026-03-16,North,RTD Tea,Traditional,0,90.8,26769.0,1338
+2026-03-16,North,Coffee,Convenience,0,90.3,34811.0,1392
+2026-03-16,North,Coffee,Hypermarket,0,92.7,18064.0,723
+2026-03-16,North,Coffee,Online,0,93.4,8273.0,331
+2026-03-16,North,Coffee,Traditional,0,91.6,20285.0,811
+2026-03-16,North,Energy Drinks,Convenience,0,94.9,28671.0,1911
+2026-03-16,North,Energy Drinks,Hypermarket,0,92.5,13474.0,898
+2026-03-16,North,Energy Drinks,Online,0,93.3,6939.0,463
+2026-03-16,North,Energy Drinks,Traditional,0,93.0,15841.0,1056
+2026-03-16,North,Water,Convenience,0,95.4,24191.0,2419
+2026-03-16,North,Water,Hypermarket,0,89.9,10297.0,1030
+2026-03-16,North,Water,Online,0,91.1,5373.0,537
+2026-03-16,North,Water,Traditional,0,91.8,11945.0,1194
+2026-03-16,South,RTD Tea,Convenience,0,92.1,39588.0,1979
+2026-03-16,South,RTD Tea,Hypermarket,0,94.8,17229.0,861
+2026-03-16,South,RTD Tea,Online,0,90.8,9487.0,474
+2026-03-16,South,RTD Tea,Traditional,0,92.5,21982.0,1099
+2026-03-16,South,Coffee,Convenience,0,93.6,31074.0,1243
+2026-03-16,South,Coffee,Hypermarket,0,94.1,14373.0,575
+2026-03-16,South,Coffee,Online,0,93.1,7612.0,304
+2026-03-16,South,Coffee,Traditional,1,93.8,22059.0,882
+2026-03-16,South,Energy Drinks,Convenience,0,92.2,26925.0,1795
+2026-03-16,South,Energy Drinks,Hypermarket,0,89.6,11615.0,774
+2026-03-16,South,Energy Drinks,Online,0,94.9,6192.0,413
+2026-03-16,South,Energy Drinks,Traditional,0,91.2,15041.0,1003
+2026-03-16,South,Water,Convenience,0,90.4,19562.0,1956
+2026-03-16,South,Water,Hypermarket,0,91.5,8667.0,867
+2026-03-16,South,Water,Online,0,91.6,4711.0,471
+2026-03-16,South,Water,Traditional,0,91.5,11373.0,1137
+2026-03-23,Bangkok,RTD Tea,Convenience,0,91.0,91762.0,4588
+2026-03-23,Bangkok,RTD Tea,Hypermarket,0,93.0,43582.0,2179
+2026-03-23,Bangkok,RTD Tea,Online,0,91.4,20381.0,1019
+2026-03-23,Bangkok,RTD Tea,Traditional,0,91.3,50748.0,2537
+2026-03-23,Bangkok,Coffee,Convenience,1,92.3,87984.0,3519
+2026-03-23,Bangkok,Coffee,Hypermarket,0,93.5,32061.0,1282
+2026-03-23,Bangkok,Coffee,Online,0,90.9,17146.0,686
+2026-03-23,Bangkok,Coffee,Traditional,0,90.8,40406.0,1616
+2026-03-23,Bangkok,Energy Drinks,Convenience,1,92.3,78262.0,5217
+2026-03-23,Bangkok,Energy Drinks,Hypermarket,0,91.2,23586.0,1572
+2026-03-23,Bangkok,Energy Drinks,Online,0,89.2,13951.0,930
+2026-03-23,Bangkok,Energy Drinks,Traditional,0,92.4,34003.0,2267
+2026-03-23,Bangkok,Water,Convenience,0,91.8,45606.0,4561
+2026-03-23,Bangkok,Water,Hypermarket,0,90.6,21710.0,2171
+2026-03-23,Bangkok,Water,Online,0,93.4,10259.0,1026
+2026-03-23,Bangkok,Water,Traditional,0,91.7,26386.0,2639
+2026-03-23,Central,RTD Tea,Convenience,0,92.4,56717.0,2836
+2026-03-23,Central,RTD Tea,Hypermarket,0,94.5,25616.0,1281
+2026-03-23,Central,RTD Tea,Online,0,94.2,13517.0,676
+2026-03-23,Central,RTD Tea,Traditional,0,91.4,35431.0,1772
+2026-03-23,Central,Coffee,Convenience,0,92.8,45829.0,1833
+2026-03-23,Central,Coffee,Hypermarket,0,90.0,20843.0,834
+2026-03-23,Central,Coffee,Online,1,91.6,12217.0,489
+2026-03-23,Central,Coffee,Traditional,0,91.5,24143.0,966
+2026-03-23,Central,Energy Drinks,Convenience,0,93.7,43256.0,2884
+2026-03-23,Central,Energy Drinks,Hypermarket,0,91.1,16668.0,1111
+2026-03-23,Central,Energy Drinks,Online,0,91.4,8430.0,562
+2026-03-23,Central,Energy Drinks,Traditional,0,93.5,22116.0,1474
+2026-03-23,Central,Water,Convenience,0,92.3,29915.0,2991
+2026-03-23,Central,Water,Hypermarket,0,90.4,12716.0,1272
+2026-03-23,Central,Water,Online,0,94.4,6812.0,681
+2026-03-23,Central,Water,Traditional,0,90.2,16303.0,1630
+2026-03-23,North,RTD Tea,Convenience,0,92.1,46280.0,2314
+2026-03-23,North,RTD Tea,Hypermarket,0,91.4,21433.0,1072
+2026-03-23,North,RTD Tea,Online,0,91.6,10316.0,516
+2026-03-23,North,RTD Tea,Traditional,0,93.2,25625.0,1281
+2026-03-23,North,Coffee,Convenience,0,91.4,34723.0,1389
+2026-03-23,North,Coffee,Hypermarket,0,90.4,16853.0,674
+2026-03-23,North,Coffee,Online,0,89.5,7894.0,316
+2026-03-23,North,Coffee,Traditional,0,90.8,19539.0,782
+2026-03-23,North,Energy Drinks,Convenience,0,91.6,31567.0,2104
+2026-03-23,North,Energy Drinks,Hypermarket,0,92.5,13401.0,893
+2026-03-23,North,Energy Drinks,Online,0,92.9,6921.0,461
+2026-03-23,North,Energy Drinks,Traditional,0,90.4,17386.0,1159
+2026-03-23,North,Water,Convenience,0,91.6,22598.0,2260
+2026-03-23,North,Water,Hypermarket,0,95.7,10237.0,1024
+2026-03-23,North,Water,Online,1,92.6,5812.0,581
+2026-03-23,North,Water,Traditional,0,90.9,13670.0,1367
+2026-03-23,South,RTD Tea,Convenience,0,90.8,40445.0,2022
+2026-03-23,South,RTD Tea,Hypermarket,0,92.0,17728.0,886
+2026-03-23,South,RTD Tea,Online,0,90.0,8985.0,449
+2026-03-23,South,RTD Tea,Traditional,0,95.0,23308.0,1165
+2026-03-23,South,Coffee,Convenience,0,93.8,33618.0,1345
+2026-03-23,South,Coffee,Hypermarket,0,93.6,14289.0,572
+2026-03-23,South,Coffee,Online,1,92.3,9081.0,363
+2026-03-23,South,Coffee,Traditional,0,90.8,16435.0,657
+2026-03-23,South,Energy Drinks,Convenience,0,89.0,27275.0,1818
+2026-03-23,South,Energy Drinks,Hypermarket,0,89.5,12422.0,828
+2026-03-23,South,Energy Drinks,Online,0,92.1,6448.0,430
+2026-03-23,South,Energy Drinks,Traditional,0,90.2,15738.0,1049
+2026-03-23,South,Water,Convenience,0,92.6,21164.0,2116
+2026-03-23,South,Water,Hypermarket,0,91.1,8767.0,877
+2026-03-23,South,Water,Online,0,91.9,4270.0,427
+2026-03-23,South,Water,Traditional,0,92.9,11302.0,1130
+2026-03-30,Bangkok,RTD Tea,Convenience,1,89.2,112983.0,5649
+2026-03-30,Bangkok,RTD Tea,Hypermarket,0,92.0,40499.0,2025
+2026-03-30,Bangkok,RTD Tea,Online,1,91.9,25938.0,1297
+2026-03-30,Bangkok,RTD Tea,Traditional,0,93.1,50862.0,2543
+2026-03-30,Bangkok,Coffee,Convenience,0,92.7,77189.0,3088
+2026-03-30,Bangkok,Coffee,Hypermarket,0,92.2,32887.0,1315
+2026-03-30,Bangkok,Coffee,Online,0,93.5,17037.0,681
+2026-03-30,Bangkok,Coffee,Traditional,1,93.3,51543.0,2062
+2026-03-30,Bangkok,Energy Drinks,Convenience,0,92.0,57044.0,3803
+2026-03-30,Bangkok,Energy Drinks,Hypermarket,0,92.2,26353.0,1757
+2026-03-30,Bangkok,Energy Drinks,Online,0,90.7,14985.0,999
+2026-03-30,Bangkok,Energy Drinks,Traditional,0,92.2,32391.0,2159
+2026-03-30,Bangkok,Water,Convenience,0,91.4,50233.0,5023
+2026-03-30,Bangkok,Water,Hypermarket,0,88.6,20791.0,2079
+2026-03-30,Bangkok,Water,Online,0,91.4,9480.0,948
+2026-03-30,Bangkok,Water,Traditional,0,94.5,23941.0,2394
+2026-03-30,Central,RTD Tea,Convenience,0,91.1,63800.0,3190
+2026-03-30,Central,RTD Tea,Hypermarket,0,91.7,27066.0,1353
+2026-03-30,Central,RTD Tea,Online,0,91.1,13328.0,666
+2026-03-30,Central,RTD Tea,Traditional,0,89.3,35033.0,1752
+2026-03-30,Central,Coffee,Convenience,0,91.1,46796.0,1872
+2026-03-30,Central,Coffee,Hypermarket,0,90.0,20110.0,804
+2026-03-30,Central,Coffee,Online,0,92.1,10721.0,429
+2026-03-30,Central,Coffee,Traditional,0,92.7,26267.0,1051
+2026-03-30,Central,Energy Drinks,Convenience,1,92.3,46767.0,3118
+2026-03-30,Central,Energy Drinks,Hypermarket,0,92.7,17291.0,1153
+2026-03-30,Central,Energy Drinks,Online,0,92.2,8375.0,558
+2026-03-30,Central,Energy Drinks,Traditional,1,91.8,26123.0,1742
+2026-03-30,Central,Water,Convenience,0,93.1,28468.0,2847
+2026-03-30,Central,Water,Hypermarket,1,91.6,16000.0,1600
+2026-03-30,Central,Water,Online,0,90.9,6366.0,637
+2026-03-30,Central,Water,Traditional,0,91.6,17192.0,1719
+2026-03-30,North,RTD Tea,Convenience,0,91.6,49661.0,2483
+2026-03-30,North,RTD Tea,Hypermarket,0,92.6,21469.0,1073
+2026-03-30,North,RTD Tea,Online,0,95.6,10469.0,523
+2026-03-30,North,RTD Tea,Traditional,0,94.0,25493.0,1275
+2026-03-30,North,Coffee,Convenience,1,87.5,48019.0,1921
+2026-03-30,North,Coffee,Hypermarket,0,93.2,17058.0,682
+2026-03-30,North,Coffee,Online,0,91.9,8516.0,341
+2026-03-30,North,Coffee,Traditional,0,91.5,21387.0,855
+2026-03-30,North,Energy Drinks,Convenience,0,90.0,31554.0,2104
+2026-03-30,North,Energy Drinks,Hypermarket,0,90.8,14064.0,938
+2026-03-30,North,Energy Drinks,Online,0,89.6,6605.0,440
+2026-03-30,North,Energy Drinks,Traditional,0,89.7,17434.0,1162
+2026-03-30,North,Water,Convenience,0,93.0,22184.0,2218
+2026-03-30,North,Water,Hypermarket,1,92.2,13375.0,1337
+2026-03-30,North,Water,Online,0,90.3,5392.0,539
+2026-03-30,North,Water,Traditional,0,92.6,12644.0,1264
+2026-03-30,South,RTD Tea,Convenience,0,92.2,42192.0,2110
+2026-03-30,South,RTD Tea,Hypermarket,0,92.2,18029.0,901
+2026-03-30,South,RTD Tea,Online,0,92.3,9085.0,454
+2026-03-30,South,RTD Tea,Traditional,0,92.6,21393.0,1070
+2026-03-30,South,Coffee,Convenience,0,92.6,32686.0,1307
+2026-03-30,South,Coffee,Hypermarket,0,90.2,13498.0,540
+2026-03-30,South,Coffee,Online,0,92.7,7791.0,312
+2026-03-30,South,Coffee,Traditional,0,90.7,18534.0,741
+2026-03-30,South,Energy Drinks,Convenience,0,89.8,30056.0,2004
+2026-03-30,South,Energy Drinks,Hypermarket,0,93.1,12369.0,825
+2026-03-30,South,Energy Drinks,Online,0,92.4,6343.0,423
+2026-03-30,South,Energy Drinks,Traditional,0,89.9,15983.0,1066
+2026-03-30,South,Water,Convenience,0,92.8,20597.0,2060
+2026-03-30,South,Water,Hypermarket,0,91.0,9630.0,963
+2026-03-30,South,Water,Online,0,92.8,4604.0,460
+2026-03-30,South,Water,Traditional,0,92.8,11678.0,1168
+2026-04-06,Bangkok,RTD Tea,Convenience,0,92.8,101421.0,5071
+2026-04-06,Bangkok,RTD Tea,Hypermarket,0,91.8,42928.0,2146
+2026-04-06,Bangkok,RTD Tea,Online,0,92.9,19384.0,969
+2026-04-06,Bangkok,RTD Tea,Traditional,0,90.2,50103.0,2505
+2026-04-06,Bangkok,Coffee,Convenience,0,91.6,76223.0,3049
+2026-04-06,Bangkok,Coffee,Hypermarket,0,91.0,33834.0,1353
+2026-04-06,Bangkok,Coffee,Online,0,90.7,15985.0,639
+2026-04-06,Bangkok,Coffee,Traditional,0,91.2,39227.0,1569
+2026-04-06,Bangkok,Energy Drinks,Convenience,0,91.7,59686.0,3979
+2026-04-06,Bangkok,Energy Drinks,Hypermarket,0,90.0,28135.0,1876
+2026-04-06,Bangkok,Energy Drinks,Online,1,93.5,17992.0,1199
+2026-04-06,Bangkok,Energy Drinks,Traditional,0,93.0,32551.0,2170
+2026-04-06,Bangkok,Water,Convenience,0,93.8,46230.0,4623
+2026-04-06,Bangkok,Water,Hypermarket,0,92.6,19175.0,1917
+2026-04-06,Bangkok,Water,Online,0,93.1,10394.0,1039
+2026-04-06,Bangkok,Water,Traditional,0,93.4,24830.0,2483
+2026-04-06,Central,RTD Tea,Convenience,0,91.3,56313.0,2816
+2026-04-06,Central,RTD Tea,Hypermarket,0,90.5,27877.0,1394
+2026-04-06,Central,RTD Tea,Online,0,95.0,12386.0,619
+2026-04-06,Central,RTD Tea,Traditional,0,90.2,30645.0,1532
+2026-04-06,Central,Coffee,Convenience,0,93.0,43793.0,1752
+2026-04-06,Central,Coffee,Hypermarket,0,90.8,20617.0,825
+2026-04-06,Central,Coffee,Online,0,92.9,9517.0,381
+2026-04-06,Central,Coffee,Traditional,0,92.8,25200.0,1008
+2026-04-06,Central,Energy Drinks,Convenience,0,89.5,36743.0,2450
+2026-04-06,Central,Energy Drinks,Hypermarket,0,91.5,16489.0,1099
+2026-04-06,Central,Energy Drinks,Online,0,94.3,8521.0,568
+2026-04-06,Central,Energy Drinks,Traditional,0,94.0,21987.0,1466
+2026-04-06,Central,Water,Convenience,1,91.1,34168.0,3417
+2026-04-06,Central,Water,Hypermarket,0,91.3,12839.0,1284
+2026-04-06,Central,Water,Online,0,92.8,6534.0,653
+2026-04-06,Central,Water,Traditional,0,90.5,14796.0,1480
+2026-04-06,North,RTD Tea,Convenience,0,90.6,45414.0,2271
+2026-04-06,North,RTD Tea,Hypermarket,0,90.1,19804.0,990
+2026-04-06,North,RTD Tea,Online,0,92.2,10090.0,505
+2026-04-06,North,RTD Tea,Traditional,0,91.7,24849.0,1242
+2026-04-06,North,Coffee,Convenience,0,94.8,35919.0,1437
+2026-04-06,North,Coffee,Hypermarket,0,94.1,17390.0,696
+2026-04-06,North,Coffee,Online,0,95.0,8242.0,330
+2026-04-06,North,Coffee,Traditional,0,91.7,21002.0,840
+2026-04-06,North,Energy Drinks,Convenience,0,91.7,32683.0,2179
+2026-04-06,North,Energy Drinks,Hypermarket,0,90.4,14255.0,950
+2026-04-06,North,Energy Drinks,Online,0,93.6,6612.0,441
+2026-04-06,North,Energy Drinks,Traditional,0,92.7,18488.0,1233
+2026-04-06,North,Water,Convenience,0,92.3,23057.0,2306
+2026-04-06,North,Water,Hypermarket,0,90.9,10830.0,1083
+2026-04-06,North,Water,Online,0,90.9,5361.0,536
+2026-04-06,North,Water,Traditional,0,93.5,12544.0,1254
+2026-04-06,South,RTD Tea,Convenience,0,93.5,39731.0,1987
+2026-04-06,South,RTD Tea,Hypermarket,1,93.2,24084.0,1204
+2026-04-06,South,RTD Tea,Online,0,88.1,8541.0,427
+2026-04-06,South,RTD Tea,Traditional,0,91.8,23226.0,1161
+2026-04-06,South,Coffee,Convenience,0,90.9,32500.0,1300
+2026-04-06,South,Coffee,Hypermarket,0,91.9,13988.0,560
+2026-04-06,South,Coffee,Online,0,93.2,6938.0,278
+2026-04-06,South,Coffee,Traditional,0,91.3,16765.0,671
+2026-04-06,South,Energy Drinks,Convenience,0,90.9,28163.0,1878
+2026-04-06,South,Energy Drinks,Hypermarket,0,90.8,11441.0,763
+2026-04-06,South,Energy Drinks,Online,0,91.9,5993.0,400
+2026-04-06,South,Energy Drinks,Traditional,0,91.1,15752.0,1050
+2026-04-06,South,Water,Convenience,0,92.0,18762.0,1876
+2026-04-06,South,Water,Hypermarket,0,93.1,9574.0,957
+2026-04-06,South,Water,Online,0,93.1,4460.0,446
+2026-04-06,South,Water,Traditional,0,91.0,11776.0,1178
+2026-04-13,Bangkok,RTD Tea,Convenience,0,91.6,91888.0,4594
+2026-04-13,Bangkok,RTD Tea,Hypermarket,1,92.5,50007.0,2500
+2026-04-13,Bangkok,RTD Tea,Online,0,92.4,20700.0,1035
+2026-04-13,Bangkok,RTD Tea,Traditional,0,93.5,51546.0,2577
+2026-04-13,Bangkok,Coffee,Convenience,0,90.4,71823.0,2873
+2026-04-13,Bangkok,Coffee,Hypermarket,0,93.8,30274.0,1211
+2026-04-13,Bangkok,Coffee,Online,0,90.8,15739.0,630
+2026-04-13,Bangkok,Coffee,Traditional,0,92.4,41954.0,1678
+2026-04-13,Bangkok,Energy Drinks,Convenience,0,92.5,64262.0,4284
+2026-04-13,Bangkok,Energy Drinks,Hypermarket,0,93.1,27758.0,1851
+2026-04-13,Bangkok,Energy Drinks,Online,0,91.9,13760.0,917
+2026-04-13,Bangkok,Energy Drinks,Traditional,0,92.6,33784.0,2252
+2026-04-13,Bangkok,Water,Convenience,0,93.1,43396.0,4340
+2026-04-13,Bangkok,Water,Hypermarket,0,94.3,18451.0,1845
+2026-04-13,Bangkok,Water,Online,0,93.0,9663.0,966
+2026-04-13,Bangkok,Water,Traditional,0,88.1,27350.0,2735
+2026-04-13,Central,RTD Tea,Convenience,0,93.4,57679.0,2884
+2026-04-13,Central,RTD Tea,Hypermarket,0,90.7,26702.0,1335
+2026-04-13,Central,RTD Tea,Online,0,91.6,13447.0,672
+2026-04-13,Central,RTD Tea,Traditional,0,91.5,32543.0,1627
+2026-04-13,Central,Coffee,Convenience,0,93.7,46699.0,1868
+2026-04-13,Central,Coffee,Hypermarket,0,91.9,19841.0,794
+2026-04-13,Central,Coffee,Online,0,92.1,9947.0,398
+2026-04-13,Central,Coffee,Traditional,0,90.9,26600.0,1064
+2026-04-13,Central,Energy Drinks,Convenience,0,93.3,37956.0,2530
+2026-04-13,Central,Energy Drinks,Hypermarket,0,90.3,17641.0,1176
+2026-04-13,Central,Energy Drinks,Online,0,95.2,9066.0,604
+2026-04-13,Central,Energy Drinks,Traditional,0,91.7,21889.0,1459
+2026-04-13,Central,Water,Convenience,0,94.2,30196.0,3020
+2026-04-13,Central,Water,Hypermarket,0,91.0,13639.0,1364
+2026-04-13,Central,Water,Online,0,91.7,6773.0,677
+2026-04-13,Central,Water,Traditional,0,91.6,15867.0,1587
+2026-04-13,North,RTD Tea,Convenience,0,93.3,44304.0,2215
+2026-04-13,North,RTD Tea,Hypermarket,1,90.9,26616.0,1331
+2026-04-13,North,RTD Tea,Online,0,92.0,9651.0,483
+2026-04-13,North,RTD Tea,Traditional,0,89.8,26182.0,1309
+2026-04-13,North,Coffee,Convenience,0,92.0,39869.0,1595
+2026-04-13,North,Coffee,Hypermarket,0,92.9,16474.0,659
+2026-04-13,North,Coffee,Online,0,93.4,8551.0,342
+2026-04-13,North,Coffee,Traditional,0,93.6,20897.0,836
+2026-04-13,North,Energy Drinks,Convenience,0,92.7,29492.0,1966
+2026-04-13,North,Energy Drinks,Hypermarket,0,94.7,13934.0,929
+2026-04-13,North,Energy Drinks,Online,0,92.5,6797.0,453
+2026-04-13,North,Energy Drinks,Traditional,0,88.6,16137.0,1076
+2026-04-13,North,Water,Convenience,1,91.9,28807.0,2881
+2026-04-13,North,Water,Hypermarket,0,92.9,9476.0,948
+2026-04-13,North,Water,Online,0,90.8,4918.0,492
+2026-04-13,North,Water,Traditional,0,91.8,12794.0,1279
+2026-04-13,South,RTD Tea,Convenience,0,91.3,44021.0,2201
+2026-04-13,South,RTD Tea,Hypermarket,0,89.5,18304.0,915
+2026-04-13,South,RTD Tea,Online,0,92.7,8647.0,432
+2026-04-13,South,RTD Tea,Traditional,0,90.8,21604.0,1080
+2026-04-13,South,Coffee,Convenience,0,91.8,33171.0,1327
+2026-04-13,South,Coffee,Hypermarket,0,92.0,14868.0,595
+2026-04-13,South,Coffee,Online,0,93.3,6764.0,271
+2026-04-13,South,Coffee,Traditional,0,93.2,16920.0,677
+2026-04-13,South,Energy Drinks,Convenience,0,91.9,26627.0,1775
+2026-04-13,South,Energy Drinks,Hypermarket,0,94.1,10849.0,723
+2026-04-13,South,Energy Drinks,Online,0,95.4,6041.0,403
+2026-04-13,South,Energy Drinks,Traditional,0,93.1,16191.0,1079
+2026-04-13,South,Water,Convenience,0,92.1,20216.0,2022
+2026-04-13,South,Water,Hypermarket,0,92.2,9291.0,929
+2026-04-13,South,Water,Online,0,92.1,4405.0,440
+2026-04-13,South,Water,Traditional,0,91.8,11251.0,1125
+2026-04-20,Bangkok,RTD Tea,Convenience,0,94.4,92361.0,4618
+2026-04-20,Bangkok,RTD Tea,Hypermarket,0,93.7,40037.0,2002
+2026-04-20,Bangkok,RTD Tea,Online,0,92.0,20843.0,1042
+2026-04-20,Bangkok,RTD Tea,Traditional,0,91.1,51675.0,2584
+2026-04-20,Bangkok,Coffee,Convenience,0,88.6,73710.0,2948
+2026-04-20,Bangkok,Coffee,Hypermarket,0,90.4,30883.0,1235
+2026-04-20,Bangkok,Coffee,Online,0,91.4,17696.0,708
+2026-04-20,Bangkok,Coffee,Traditional,0,92.1,41620.0,1665
+2026-04-20,Bangkok,Energy Drinks,Convenience,1,93.8,78735.0,5249
+2026-04-20,Bangkok,Energy Drinks,Hypermarket,0,92.3,29003.0,1934
+2026-04-20,Bangkok,Energy Drinks,Online,0,90.5,13408.0,894
+2026-04-20,Bangkok,Energy Drinks,Traditional,1,91.1,42345.0,2823
+2026-04-20,Bangkok,Water,Convenience,0,91.6,47218.0,4722
+2026-04-20,Bangkok,Water,Hypermarket,0,92.0,22349.0,2235
+2026-04-20,Bangkok,Water,Online,0,96.8,10731.0,1073
+2026-04-20,Bangkok,Water,Traditional,0,91.3,22881.0,2288
+2026-04-20,Central,RTD Tea,Convenience,0,92.3,62502.0,3125
+2026-04-20,Central,RTD Tea,Hypermarket,0,94.9,25536.0,1277
+2026-04-20,Central,RTD Tea,Online,0,88.2,12969.0,648
+2026-04-20,Central,RTD Tea,Traditional,0,93.0,32362.0,1618
+2026-04-20,Central,Coffee,Convenience,0,93.4,47224.0,1889
+2026-04-20,Central,Coffee,Hypermarket,0,93.5,21321.0,853
+2026-04-20,Central,Coffee,Online,0,90.0,9645.0,386
+2026-04-20,Central,Coffee,Traditional,0,93.1,25631.0,1025
+2026-04-20,Central,Energy Drinks,Convenience,0,92.0,38731.0,2582
+2026-04-20,Central,Energy Drinks,Hypermarket,1,91.0,23357.0,1557
+2026-04-20,Central,Energy Drinks,Online,0,91.1,8151.0,543
+2026-04-20,Central,Energy Drinks,Traditional,0,91.6,20872.0,1391
+2026-04-20,Central,Water,Convenience,0,93.1,28766.0,2877
+2026-04-20,Central,Water,Hypermarket,0,91.5,12326.0,1233
+2026-04-20,Central,Water,Online,0,92.6,7088.0,709
+2026-04-20,Central,Water,Traditional,0,91.8,16691.0,1669
+2026-04-20,North,RTD Tea,Convenience,0,89.9,44669.0,2233
+2026-04-20,North,RTD Tea,Hypermarket,0,92.5,20558.0,1028
+2026-04-20,North,RTD Tea,Online,0,93.5,10451.0,523
+2026-04-20,North,RTD Tea,Traditional,0,91.4,25534.0,1277
+2026-04-20,North,Coffee,Convenience,1,93.4,46059.0,1842
+2026-04-20,North,Coffee,Hypermarket,0,91.5,15415.0,617
+2026-04-20,North,Coffee,Online,1,93.1,10393.0,416
+2026-04-20,North,Coffee,Traditional,0,92.1,21128.0,845
+2026-04-20,North,Energy Drinks,Convenience,0,93.5,30201.0,2013
+2026-04-20,North,Energy Drinks,Hypermarket,1,92.2,16519.0,1101
+2026-04-20,North,Energy Drinks,Online,0,93.5,6746.0,450
+2026-04-20,North,Energy Drinks,Traditional,0,91.6,17057.0,1137
+2026-04-20,North,Water,Convenience,0,90.9,23604.0,2360
+2026-04-20,North,Water,Hypermarket,1,94.5,13211.0,1321
+2026-04-20,North,Water,Online,0,91.7,4867.0,487
+2026-04-20,North,Water,Traditional,0,90.7,13389.0,1339
+2026-04-20,South,RTD Tea,Convenience,0,94.5,41822.0,2091
+2026-04-20,South,RTD Tea,Hypermarket,1,92.3,22759.0,1138
+2026-04-20,South,RTD Tea,Online,0,93.4,8772.0,439
+2026-04-20,South,RTD Tea,Traditional,0,95.9,22490.0,1124
+2026-04-20,South,Coffee,Convenience,0,91.0,30300.0,1212
+2026-04-20,South,Coffee,Hypermarket,0,92.1,14466.0,579
+2026-04-20,South,Coffee,Online,0,95.8,6893.0,276
+2026-04-20,South,Coffee,Traditional,0,92.9,18154.0,726
+2026-04-20,South,Energy Drinks,Convenience,1,92.0,36011.0,2401
+2026-04-20,South,Energy Drinks,Hypermarket,0,92.5,12639.0,843
+2026-04-20,South,Energy Drinks,Online,0,92.7,6098.0,407
+2026-04-20,South,Energy Drinks,Traditional,0,92.8,14995.0,1000
+2026-04-20,South,Water,Convenience,0,91.5,19463.0,1946
+2026-04-20,South,Water,Hypermarket,1,92.4,10361.0,1036
+2026-04-20,South,Water,Online,0,89.7,4632.0,463
+2026-04-20,South,Water,Traditional,0,90.6,11859.0,1186
+2026-04-27,Bangkok,RTD Tea,Convenience,0,90.2,88530.0,4427
+2026-04-27,Bangkok,RTD Tea,Hypermarket,0,92.4,42741.0,2137
+2026-04-27,Bangkok,RTD Tea,Online,0,92.3,19580.0,979
+2026-04-27,Bangkok,RTD Tea,Traditional,0,90.7,51037.0,2552
+2026-04-27,Bangkok,Coffee,Convenience,0,92.2,75139.0,3006
+2026-04-27,Bangkok,Coffee,Hypermarket,0,92.7,31333.0,1253
+2026-04-27,Bangkok,Coffee,Online,0,91.0,17031.0,681
+2026-04-27,Bangkok,Coffee,Traditional,0,91.3,42653.0,1706
+2026-04-27,Bangkok,Energy Drinks,Convenience,0,94.3,62873.0,4192
+2026-04-27,Bangkok,Energy Drinks,Hypermarket,0,93.2,26565.0,1771
+2026-04-27,Bangkok,Energy Drinks,Online,0,89.8,13848.0,923
+2026-04-27,Bangkok,Energy Drinks,Traditional,0,91.9,33705.0,2247
+2026-04-27,Bangkok,Water,Convenience,0,91.4,44922.0,4492
+2026-04-27,Bangkok,Water,Hypermarket,0,94.1,20839.0,2084
+2026-04-27,Bangkok,Water,Online,0,91.1,10532.0,1053
+2026-04-27,Bangkok,Water,Traditional,0,94.3,24295.0,2429
+2026-04-27,Central,RTD Tea,Convenience,0,91.1,60885.0,3044
+2026-04-27,Central,RTD Tea,Hypermarket,0,93.5,25034.0,1252
+2026-04-27,Central,RTD Tea,Online,0,90.3,12538.0,627
+2026-04-27,Central,RTD Tea,Traditional,0,93.8,33846.0,1692
+2026-04-27,Central,Coffee,Convenience,0,90.4,45562.0,1822
+2026-04-27,Central,Coffee,Hypermarket,0,94.2,20603.0,824
+2026-04-27,Central,Coffee,Online,0,91.4,9355.0,374
+2026-04-27,Central,Coffee,Traditional,0,90.3,25809.0,1032
+2026-04-27,Central,Energy Drinks,Convenience,0,90.8,37951.0,2530
+2026-04-27,Central,Energy Drinks,Hypermarket,0,90.6,16504.0,1100
+2026-04-27,Central,Energy Drinks,Online,0,91.0,8420.0,561
+2026-04-27,Central,Energy Drinks,Traditional,0,94.6,19892.0,1326
+2026-04-27,Central,Water,Convenience,0,92.1,28816.0,2882
+2026-04-27,Central,Water,Hypermarket,1,91.5,16708.0,1671
+2026-04-27,Central,Water,Online,0,91.8,6425.0,642
+2026-04-27,Central,Water,Traditional,0,91.7,16705.0,1670
+2026-04-27,North,RTD Tea,Convenience,1,92.3,57706.0,2885
+2026-04-27,North,RTD Tea,Hypermarket,0,90.8,19697.0,985
+2026-04-27,North,RTD Tea,Online,0,90.9,9844.0,492
+2026-04-27,North,RTD Tea,Traditional,0,92.8,23890.0,1194
+2026-04-27,North,Coffee,Convenience,0,92.0,36469.0,1459
+2026-04-27,North,Coffee,Hypermarket,0,92.1,15884.0,635
+2026-04-27,North,Coffee,Online,0,90.4,8107.0,324
+2026-04-27,North,Coffee,Traditional,1,90.4,25329.0,1013
+2026-04-27,North,Energy Drinks,Convenience,0,95.6,29739.0,1983
+2026-04-27,North,Energy Drinks,Hypermarket,1,93.0,17189.0,1146
+2026-04-27,North,Energy Drinks,Online,0,92.6,6883.0,459
+2026-04-27,North,Energy Drinks,Traditional,0,92.4,17439.0,1163
+2026-04-27,North,Water,Convenience,0,93.5,23507.0,2351
+2026-04-27,North,Water,Hypermarket,0,90.4,10225.0,1022
+2026-04-27,North,Water,Online,0,91.4,5160.0,516
+2026-04-27,North,Water,Traditional,0,94.3,13956.0,1396
+2026-04-27,South,RTD Tea,Convenience,0,92.6,40098.0,2005
+2026-04-27,South,RTD Tea,Hypermarket,0,92.7,18046.0,902
+2026-04-27,South,RTD Tea,Online,1,92.2,10794.0,540
+2026-04-27,South,RTD Tea,Traditional,0,90.9,22969.0,1148
+2026-04-27,South,Coffee,Convenience,0,93.6,32023.0,1281
+2026-04-27,South,Coffee,Hypermarket,0,90.6,14589.0,584
+2026-04-27,South,Coffee,Online,0,92.3,7141.0,286
+2026-04-27,South,Coffee,Traditional,1,89.0,22541.0,902
+2026-04-27,South,Energy Drinks,Convenience,0,93.8,24856.0,1657
+2026-04-27,South,Energy Drinks,Hypermarket,0,89.5,12780.0,852
+2026-04-27,South,Energy Drinks,Online,0,92.2,5868.0,391
+2026-04-27,South,Energy Drinks,Traditional,0,91.5,15389.0,1026
+2026-04-27,South,Water,Convenience,0,93.4,19946.0,1995
+2026-04-27,South,Water,Hypermarket,0,91.4,9119.0,912
+2026-04-27,South,Water,Online,0,92.5,4532.0,453
+2026-04-27,South,Water,Traditional,0,90.9,11902.0,1190
+2026-05-04,Bangkok,RTD Tea,Convenience,0,90.6,91729.0,4586
+2026-05-04,Bangkok,RTD Tea,Hypermarket,1,94.9,46318.0,2316
+2026-05-04,Bangkok,RTD Tea,Online,0,93.1,19547.0,977
+2026-05-04,Bangkok,RTD Tea,Traditional,0,92.6,54495.0,2725
+2026-05-04,Bangkok,Coffee,Convenience,0,89.6,75739.0,3030
+2026-05-04,Bangkok,Coffee,Hypermarket,0,91.5,29532.0,1181
+2026-05-04,Bangkok,Coffee,Online,0,91.7,16929.0,677
+2026-05-04,Bangkok,Coffee,Traditional,0,91.4,39770.0,1591
+2026-05-04,Bangkok,Energy Drinks,Convenience,0,94.2,56142.0,3743
+2026-05-04,Bangkok,Energy Drinks,Hypermarket,0,94.7,26885.0,1792
+2026-05-04,Bangkok,Energy Drinks,Online,0,92.0,13584.0,906
+2026-05-04,Bangkok,Energy Drinks,Traditional,0,91.3,33684.0,2246
+2026-05-04,Bangkok,Water,Convenience,1,92.5,55684.0,5568
+2026-05-04,Bangkok,Water,Hypermarket,0,91.8,21533.0,2153
+2026-05-04,Bangkok,Water,Online,0,90.8,10385.0,1038
+2026-05-04,Bangkok,Water,Traditional,0,92.8,25996.0,2600
+2026-05-04,Central,RTD Tea,Convenience,0,92.8,61685.0,3084
+2026-05-04,Central,RTD Tea,Hypermarket,0,91.9,25156.0,1258
+2026-05-04,Central,RTD Tea,Online,0,92.8,12742.0,637
+2026-05-04,Central,RTD Tea,Traditional,0,89.3,32421.0,1621
+2026-05-04,Central,Coffee,Convenience,0,93.2,43219.0,1729
+2026-05-04,Central,Coffee,Hypermarket,0,91.2,20566.0,823
+2026-05-04,Central,Coffee,Online,0,90.8,9886.0,395
+2026-05-04,Central,Coffee,Traditional,0,90.6,23489.0,940
+2026-05-04,Central,Energy Drinks,Convenience,0,92.1,39773.0,2652
+2026-05-04,Central,Energy Drinks,Hypermarket,0,91.0,17290.0,1153
+2026-05-04,Central,Energy Drinks,Online,0,92.9,8634.0,576
+2026-05-04,Central,Energy Drinks,Traditional,0,92.0,21364.0,1424
+2026-05-04,Central,Water,Convenience,1,93.3,38437.0,3844
+2026-05-04,Central,Water,Hypermarket,0,91.5,11640.0,1164
+2026-05-04,Central,Water,Online,0,91.3,5842.0,584
+2026-05-04,Central,Water,Traditional,0,92.9,15518.0,1552
+2026-05-04,North,RTD Tea,Convenience,0,90.6,47449.0,2372
+2026-05-04,North,RTD Tea,Hypermarket,0,91.5,22061.0,1103
+2026-05-04,North,RTD Tea,Online,0,92.7,10172.0,509
+2026-05-04,North,RTD Tea,Traditional,0,92.0,25996.0,1300
+2026-05-04,North,Coffee,Convenience,0,92.5,38267.0,1531
+2026-05-04,North,Coffee,Hypermarket,0,89.6,15569.0,623
+2026-05-04,North,Coffee,Online,0,93.6,8298.0,332
+2026-05-04,North,Coffee,Traditional,0,90.7,19306.0,772
+2026-05-04,North,Energy Drinks,Convenience,0,92.2,29647.0,1976
+2026-05-04,North,Energy Drinks,Hypermarket,0,93.0,13767.0,918
+2026-05-04,North,Energy Drinks,Online,0,88.8,6751.0,450
+2026-05-04,North,Energy Drinks,Traditional,0,91.6,16761.0,1117
+2026-05-04,North,Water,Convenience,0,93.1,22974.0,2297
+2026-05-04,North,Water,Hypermarket,0,90.5,9978.0,998
+2026-05-04,North,Water,Online,0,90.5,4858.0,486
+2026-05-04,North,Water,Traditional,0,93.8,12888.0,1289
+2026-05-04,South,RTD Tea,Convenience,0,91.8,39789.0,1989
+2026-05-04,South,RTD Tea,Hypermarket,0,91.1,18934.0,947
+2026-05-04,South,RTD Tea,Online,0,93.1,9206.0,460
+2026-05-04,South,RTD Tea,Traditional,0,90.3,22199.0,1110
+2026-05-04,South,Coffee,Convenience,0,93.0,32479.0,1299
+2026-05-04,South,Coffee,Hypermarket,0,92.2,13739.0,550
+2026-05-04,South,Coffee,Online,1,90.6,9216.0,369
+2026-05-04,South,Coffee,Traditional,0,91.7,19412.0,776
+2026-05-04,South,Energy Drinks,Convenience,0,90.3,26840.0,1789
+2026-05-04,South,Energy Drinks,Hypermarket,0,91.8,12230.0,815
+2026-05-04,South,Energy Drinks,Online,0,91.4,6721.0,448
+2026-05-04,South,Energy Drinks,Traditional,0,91.2,14629.0,975
+2026-05-04,South,Water,Convenience,0,92.6,20766.0,2077
+2026-05-04,South,Water,Hypermarket,0,89.9,9144.0,914
+2026-05-04,South,Water,Online,0,91.6,4211.0,421
+2026-05-04,South,Water,Traditional,0,90.9,11175.0,1117
+2026-05-11,Bangkok,RTD Tea,Convenience,0,92.1,92029.0,4601
+2026-05-11,Bangkok,RTD Tea,Hypermarket,0,91.1,39303.0,1965
+2026-05-11,Bangkok,RTD Tea,Online,0,88.2,20070.0,1004
+2026-05-11,Bangkok,RTD Tea,Traditional,0,91.4,52597.0,2630
+2026-05-11,Bangkok,Coffee,Convenience,0,92.2,70046.0,2802
+2026-05-11,Bangkok,Coffee,Hypermarket,0,93.4,33673.0,1347
+2026-05-11,Bangkok,Coffee,Online,0,90.3,16806.0,672
+2026-05-11,Bangkok,Coffee,Traditional,0,91.6,40813.0,1633
+2026-05-11,Bangkok,Energy Drinks,Convenience,1,93.2,76367.0,5091
+2026-05-11,Bangkok,Energy Drinks,Hypermarket,0,91.0,27690.0,1846
+2026-05-11,Bangkok,Energy Drinks,Online,0,93.4,14179.0,945
+2026-05-11,Bangkok,Energy Drinks,Traditional,0,92.8,34776.0,2318
+2026-05-11,Bangkok,Water,Convenience,0,93.3,45285.0,4528
+2026-05-11,Bangkok,Water,Hypermarket,1,91.6,24022.0,2402
+2026-05-11,Bangkok,Water,Online,0,93.0,10752.0,1075
+2026-05-11,Bangkok,Water,Traditional,0,90.6,26914.0,2691
+2026-05-11,Central,RTD Tea,Convenience,0,95.1,57350.0,2867
+2026-05-11,Central,RTD Tea,Hypermarket,0,93.5,27160.0,1358
+2026-05-11,Central,RTD Tea,Online,0,94.3,12575.0,629
+2026-05-11,Central,RTD Tea,Traditional,0,91.4,29790.0,1490
+2026-05-11,Central,Coffee,Convenience,0,93.4,49109.0,1964
+2026-05-11,Central,Coffee,Hypermarket,0,93.0,19946.0,798
+2026-05-11,Central,Coffee,Online,0,91.6,9734.0,389
+2026-05-11,Central,Coffee,Traditional,1,88.2,31690.0,1268
+2026-05-11,Central,Energy Drinks,Convenience,0,95.8,39314.0,2621
+2026-05-11,Central,Energy Drinks,Hypermarket,0,92.8,16127.0,1075
+2026-05-11,Central,Energy Drinks,Online,0,89.2,8966.0,598
+2026-05-11,Central,Energy Drinks,Traditional,0,90.2,21146.0,1410
+2026-05-11,Central,Water,Convenience,0,92.7,29054.0,2905
+2026-05-11,Central,Water,Hypermarket,0,91.0,12767.0,1277
+2026-05-11,Central,Water,Online,0,90.8,6074.0,607
+2026-05-11,Central,Water,Traditional,0,90.6,16583.0,1658
+2026-05-11,North,RTD Tea,Convenience,0,93.3,48982.0,2449
+2026-05-11,North,RTD Tea,Hypermarket,1,93.2,24503.0,1225
+2026-05-11,North,RTD Tea,Online,0,93.0,10799.0,540
+2026-05-11,North,RTD Tea,Traditional,0,95.5,25753.0,1288
+2026-05-11,North,Coffee,Convenience,0,93.5,36275.0,1451
+2026-05-11,North,Coffee,Hypermarket,0,90.4,16749.0,670
+2026-05-11,North,Coffee,Online,0,92.8,7598.0,304
+2026-05-11,North,Coffee,Traditional,0,90.5,20817.0,833
+2026-05-11,North,Energy Drinks,Convenience,0,91.3,31963.0,2131
+2026-05-11,North,Energy Drinks,Hypermarket,0,92.1,13307.0,887
+2026-05-11,North,Energy Drinks,Online,0,92.5,6901.0,460
+2026-05-11,North,Energy Drinks,Traditional,0,92.9,16418.0,1095
+2026-05-11,North,Water,Convenience,0,92.0,22269.0,2227
+2026-05-11,North,Water,Hypermarket,0,89.7,10475.0,1048
+2026-05-11,North,Water,Online,0,89.0,4735.0,473
+2026-05-11,North,Water,Traditional,0,91.3,12914.0,1291
+2026-05-11,South,RTD Tea,Convenience,0,91.4,38358.0,1918
+2026-05-11,South,RTD Tea,Hypermarket,0,92.3,17145.0,857
+2026-05-11,South,RTD Tea,Online,0,92.3,8410.0,420
+2026-05-11,South,RTD Tea,Traditional,0,93.6,23013.0,1151
+2026-05-11,South,Coffee,Convenience,0,91.4,31023.0,1241
+2026-05-11,South,Coffee,Hypermarket,0,90.3,14341.0,574
+2026-05-11,South,Coffee,Online,0,92.5,6906.0,276
+2026-05-11,South,Coffee,Traditional,0,92.3,15691.0,628
+2026-05-11,South,Energy Drinks,Convenience,0,91.9,27740.0,1849
+2026-05-11,South,Energy Drinks,Hypermarket,0,91.6,11556.0,770
+2026-05-11,South,Energy Drinks,Online,0,91.3,5792.0,386
+2026-05-11,South,Energy Drinks,Traditional,0,92.8,14522.0,968
+2026-05-11,South,Water,Convenience,0,92.9,19470.0,1947
+2026-05-11,South,Water,Hypermarket,0,92.6,9332.0,933
+2026-05-11,South,Water,Online,1,91.1,5527.0,553
+2026-05-11,South,Water,Traditional,0,94.5,11325.0,1133
+2026-05-18,Bangkok,RTD Tea,Convenience,0,91.5,83526.0,4176
+2026-05-18,Bangkok,RTD Tea,Hypermarket,0,92.1,40653.0,2033
+2026-05-18,Bangkok,RTD Tea,Online,1,93.0,25812.0,1291
+2026-05-18,Bangkok,RTD Tea,Traditional,0,93.6,49477.0,2474
+2026-05-18,Bangkok,Coffee,Convenience,0,94.6,74681.0,2987
+2026-05-18,Bangkok,Coffee,Hypermarket,0,89.2,32220.0,1289
+2026-05-18,Bangkok,Coffee,Online,0,91.9,15209.0,608
+2026-05-18,Bangkok,Coffee,Traditional,0,90.1,40361.0,1614
+2026-05-18,Bangkok,Energy Drinks,Convenience,1,93.5,73599.0,4907
+2026-05-18,Bangkok,Energy Drinks,Hypermarket,0,92.8,26407.0,1760
+2026-05-18,Bangkok,Energy Drinks,Online,1,95.2,16987.0,1132
+2026-05-18,Bangkok,Energy Drinks,Traditional,0,91.3,33754.0,2250
+2026-05-18,Bangkok,Water,Convenience,0,92.0,47661.0,4766
+2026-05-18,Bangkok,Water,Hypermarket,0,93.8,20774.0,2077
+2026-05-18,Bangkok,Water,Online,1,91.1,12556.0,1256
+2026-05-18,Bangkok,Water,Traditional,0,90.8,26217.0,2622
+2026-05-18,Central,RTD Tea,Convenience,0,89.3,54563.0,2728
+2026-05-18,Central,RTD Tea,Hypermarket,0,89.9,26418.0,1321
+2026-05-18,Central,RTD Tea,Online,1,92.3,16527.0,826
+2026-05-18,Central,RTD Tea,Traditional,0,91.2,33270.0,1664
+2026-05-18,Central,Coffee,Convenience,0,92.0,45814.0,1833
+2026-05-18,Central,Coffee,Hypermarket,0,90.8,19921.0,797
+2026-05-18,Central,Coffee,Online,0,91.4,9953.0,398
+2026-05-18,Central,Coffee,Traditional,0,94.1,25777.0,1031
+2026-05-18,Central,Energy Drinks,Convenience,0,91.4,37445.0,2496
+2026-05-18,Central,Energy Drinks,Hypermarket,0,91.5,16507.0,1100
+2026-05-18,Central,Energy Drinks,Online,0,91.7,8099.0,540
+2026-05-18,Central,Energy Drinks,Traditional,0,94.8,21129.0,1409
+2026-05-18,Central,Water,Convenience,0,91.3,27874.0,2787
+2026-05-18,Central,Water,Hypermarket,0,91.8,13565.0,1356
+2026-05-18,Central,Water,Online,0,94.5,6063.0,606
+2026-05-18,Central,Water,Traditional,0,93.3,16194.0,1619
+2026-05-18,North,RTD Tea,Convenience,0,89.5,46151.0,2308
+2026-05-18,North,RTD Tea,Hypermarket,0,95.9,20046.0,1002
+2026-05-18,North,RTD Tea,Online,0,90.3,9916.0,496
+2026-05-18,North,RTD Tea,Traditional,0,93.5,25008.0,1250
+2026-05-18,North,Coffee,Convenience,0,91.0,35292.0,1412
+2026-05-18,North,Coffee,Hypermarket,0,90.5,14853.0,594
+2026-05-18,North,Coffee,Online,0,90.3,7862.0,314
+2026-05-18,North,Coffee,Traditional,0,90.8,20711.0,828
+2026-05-18,North,Energy Drinks,Convenience,0,94.2,31935.0,2129
+2026-05-18,North,Energy Drinks,Hypermarket,0,91.7,13030.0,869
+2026-05-18,North,Energy Drinks,Online,0,93.7,6350.0,423
+2026-05-18,North,Energy Drinks,Traditional,0,90.0,16269.0,1085
+2026-05-18,North,Water,Convenience,0,95.2,22799.0,2280
+2026-05-18,North,Water,Hypermarket,0,91.0,10541.0,1054
+2026-05-18,North,Water,Online,0,92.0,5501.0,550
+2026-05-18,North,Water,Traditional,0,92.0,12976.0,1298
+2026-05-18,South,RTD Tea,Convenience,0,92.0,41335.0,2067
+2026-05-18,South,RTD Tea,Hypermarket,0,92.6,17444.0,872
+2026-05-18,South,RTD Tea,Online,1,92.1,11701.0,585
+2026-05-18,South,RTD Tea,Traditional,0,91.6,19950.0,997
+2026-05-18,South,Coffee,Convenience,0,93.1,30357.0,1214
+2026-05-18,South,Coffee,Hypermarket,0,90.3,14524.0,581
+2026-05-18,South,Coffee,Online,0,91.3,7065.0,283
+2026-05-18,South,Coffee,Traditional,0,92.0,17437.0,697
+2026-05-18,South,Energy Drinks,Convenience,0,94.4,27668.0,1845
+2026-05-18,South,Energy Drinks,Hypermarket,0,89.9,11421.0,761
+2026-05-18,South,Energy Drinks,Online,0,90.9,6108.0,407
+2026-05-18,South,Energy Drinks,Traditional,0,92.4,15128.0,1009
+2026-05-18,South,Water,Convenience,0,90.7,19643.0,1964
+2026-05-18,South,Water,Hypermarket,0,90.2,8678.0,868
+2026-05-18,South,Water,Online,0,91.8,4279.0,428
+2026-05-18,South,Water,Traditional,0,92.8,11508.0,1151
+2026-05-25,Bangkok,RTD Tea,Convenience,0,92.1,94102.0,4705
+2026-05-25,Bangkok,RTD Tea,Hypermarket,0,92.3,39057.0,1953
+2026-05-25,Bangkok,RTD Tea,Online,0,91.8,20675.0,1034
+2026-05-25,Bangkok,RTD Tea,Traditional,0,90.5,52726.0,2636
+2026-05-25,Bangkok,Coffee,Convenience,0,90.5,71020.0,2841
+2026-05-25,Bangkok,Coffee,Hypermarket,0,91.1,31787.0,1271
+2026-05-25,Bangkok,Coffee,Online,1,91.7,20289.0,812
+2026-05-25,Bangkok,Coffee,Traditional,0,92.0,37438.0,1498
+2026-05-25,Bangkok,Energy Drinks,Convenience,0,90.7,59134.0,3942
+2026-05-25,Bangkok,Energy Drinks,Hypermarket,1,92.3,31251.0,2083
+2026-05-25,Bangkok,Energy Drinks,Online,0,91.5,13636.0,909
+2026-05-25,Bangkok,Energy Drinks,Traditional,0,93.3,35195.0,2346
+2026-05-25,Bangkok,Water,Convenience,0,92.0,43300.0,4330
+2026-05-25,Bangkok,Water,Hypermarket,0,91.3,20287.0,2029
+2026-05-25,Bangkok,Water,Online,0,92.0,9975.0,997
+2026-05-25,Bangkok,Water,Traditional,1,92.3,31737.0,3174
+2026-05-25,Central,RTD Tea,Convenience,1,91.2,67658.0,3383
+2026-05-25,Central,RTD Tea,Hypermarket,0,92.6,24870.0,1243
+2026-05-25,Central,RTD Tea,Online,0,95.4,12164.0,608
+2026-05-25,Central,RTD Tea,Traditional,0,92.4,29915.0,1496
+2026-05-25,Central,Coffee,Convenience,0,94.7,46362.0,1854
+2026-05-25,Central,Coffee,Hypermarket,0,92.9,19952.0,798
+2026-05-25,Central,Coffee,Online,0,91.8,9764.0,391
+2026-05-25,Central,Coffee,Traditional,1,93.4,31447.0,1258
+2026-05-25,Central,Energy Drinks,Convenience,0,89.0,39432.0,2629
+2026-05-25,Central,Energy Drinks,Hypermarket,0,94.0,16515.0,1101
+2026-05-25,Central,Energy Drinks,Online,0,92.4,8033.0,536
+2026-05-25,Central,Energy Drinks,Traditional,0,91.2,21712.0,1447
+2026-05-25,Central,Water,Convenience,0,89.0,28558.0,2856
+2026-05-25,Central,Water,Hypermarket,0,89.9,12236.0,1224
+2026-05-25,Central,Water,Online,0,93.6,5891.0,589
+2026-05-25,Central,Water,Traditional,0,95.0,16056.0,1606
+2026-05-25,North,RTD Tea,Convenience,0,92.0,43040.0,2152
+2026-05-25,North,RTD Tea,Hypermarket,0,92.6,20660.0,1033
+2026-05-25,North,RTD Tea,Online,0,93.1,10207.0,510
+2026-05-25,North,RTD Tea,Traditional,0,90.0,23944.0,1197
+2026-05-25,North,Coffee,Convenience,0,91.0,36747.0,1470
+2026-05-25,North,Coffee,Hypermarket,1,94.6,21072.0,843
+2026-05-25,North,Coffee,Online,0,91.4,8141.0,326
+2026-05-25,North,Coffee,Traditional,0,90.4,20141.0,806
+2026-05-25,North,Energy Drinks,Convenience,0,92.3,32001.0,2133
+2026-05-25,North,Energy Drinks,Hypermarket,0,90.8,13448.0,897
+2026-05-25,North,Energy Drinks,Online,0,92.9,6459.0,431
+2026-05-25,North,Energy Drinks,Traditional,0,92.6,17377.0,1158
+2026-05-25,North,Water,Convenience,0,89.8,24177.0,2418
+2026-05-25,North,Water,Hypermarket,1,94.1,12761.0,1276
+2026-05-25,North,Water,Online,1,94.7,6358.0,636
+2026-05-25,North,Water,Traditional,0,89.8,12982.0,1298
+2026-05-25,South,RTD Tea,Convenience,0,91.8,39532.0,1977
+2026-05-25,South,RTD Tea,Hypermarket,0,94.5,16261.0,813
+2026-05-25,South,RTD Tea,Online,1,90.9,11489.0,574
+2026-05-25,South,RTD Tea,Traditional,0,92.7,21605.0,1080
+2026-05-25,South,Coffee,Convenience,1,93.5,38485.0,1539
+2026-05-25,South,Coffee,Hypermarket,1,89.9,17593.0,704
+2026-05-25,South,Coffee,Online,1,91.2,9080.0,363
+2026-05-25,South,Coffee,Traditional,0,89.2,16415.0,657
+2026-05-25,South,Energy Drinks,Convenience,0,92.0,26262.0,1751
+2026-05-25,South,Energy Drinks,Hypermarket,0,93.1,11488.0,766
+2026-05-25,South,Energy Drinks,Online,1,90.1,7937.0,529
+2026-05-25,South,Energy Drinks,Traditional,0,91.7,15490.0,1033
+2026-05-25,South,Water,Convenience,0,90.8,19761.0,1976
+2026-05-25,South,Water,Hypermarket,0,93.8,8466.0,847
+2026-05-25,South,Water,Online,0,92.4,4585.0,458
+2026-05-25,South,Water,Traditional,0,91.5,10341.0,1034
+2026-06-01,Bangkok,RTD Tea,Convenience,0,94.7,92070.0,4603
+2026-06-01,Bangkok,RTD Tea,Hypermarket,0,95.6,38171.0,1909
+2026-06-01,Bangkok,RTD Tea,Online,0,91.1,19953.0,998
+2026-06-01,Bangkok,RTD Tea,Traditional,0,94.3,47921.0,2396
+2026-06-01,Bangkok,Coffee,Convenience,1,89.6,90407.0,3616
+2026-06-01,Bangkok,Coffee,Hypermarket,0,92.6,30177.0,1207
+2026-06-01,Bangkok,Coffee,Online,0,93.6,15655.0,626
+2026-06-01,Bangkok,Coffee,Traditional,0,92.8,38856.0,1554
+2026-06-01,Bangkok,Energy Drinks,Convenience,0,93.5,60149.0,4010
+2026-06-01,Bangkok,Energy Drinks,Hypermarket,0,89.0,24794.0,1653
+2026-06-01,Bangkok,Energy Drinks,Online,0,90.7,13829.0,922
+2026-06-01,Bangkok,Energy Drinks,Traditional,0,91.9,33364.0,2224
+2026-06-01,Bangkok,Water,Convenience,0,91.5,45516.0,4552
+2026-06-01,Bangkok,Water,Hypermarket,0,88.7,19607.0,1961
+2026-06-01,Bangkok,Water,Online,0,91.4,9900.0,990
+2026-06-01,Bangkok,Water,Traditional,0,91.3,26011.0,2601
+2026-06-01,Central,RTD Tea,Convenience,0,90.5,49037.0,2452
+2026-06-01,Central,RTD Tea,Hypermarket,0,89.0,23076.0,1154
+2026-06-01,Central,RTD Tea,Online,0,93.1,11492.0,575
+2026-06-01,Central,RTD Tea,Traditional,0,92.7,30140.0,1507
+2026-06-01,Central,Coffee,Convenience,0,89.6,42203.0,1688
+2026-06-01,Central,Coffee,Hypermarket,0,90.3,20399.0,816
+2026-06-01,Central,Coffee,Online,0,90.3,9478.0,379
+2026-06-01,Central,Coffee,Traditional,0,91.5,25483.0,1019
+2026-06-01,Central,Energy Drinks,Convenience,0,90.1,36585.0,2439
+2026-06-01,Central,Energy Drinks,Hypermarket,1,90.6,20971.0,1398
+2026-06-01,Central,Energy Drinks,Online,0,91.1,8309.0,554
+2026-06-01,Central,Energy Drinks,Traditional,0,91.0,20032.0,1335
+2026-06-01,Central,Water,Convenience,1,92.6,35706.0,3571
+2026-06-01,Central,Water,Hypermarket,0,92.0,13072.0,1307
+2026-06-01,Central,Water,Online,0,89.9,6216.0,622
+2026-06-01,Central,Water,Traditional,0,93.0,15404.0,1540
+2026-06-01,North,RTD Tea,Convenience,1,91.3,51966.0,2598
+2026-06-01,North,RTD Tea,Hypermarket,0,91.1,20263.0,1013
+2026-06-01,North,RTD Tea,Online,0,91.3,9555.0,478
+2026-06-01,North,RTD Tea,Traditional,0,93.0,24396.0,1220
+2026-06-01,North,Coffee,Convenience,0,90.3,35559.0,1422
+2026-06-01,North,Coffee,Hypermarket,0,91.2,15424.0,617
+2026-06-01,North,Coffee,Online,0,92.2,7815.0,313
+2026-06-01,North,Coffee,Traditional,0,92.2,20097.0,804
+2026-06-01,North,Energy Drinks,Convenience,0,91.8,29469.0,1965
+2026-06-01,North,Energy Drinks,Hypermarket,1,91.3,16823.0,1122
+2026-06-01,North,Energy Drinks,Online,0,93.2,6525.0,435
+2026-06-01,North,Energy Drinks,Traditional,0,91.8,16481.0,1099
+2026-06-01,North,Water,Convenience,0,91.4,23352.0,2335
+2026-06-01,North,Water,Hypermarket,0,91.6,10231.0,1023
+2026-06-01,North,Water,Online,0,91.7,5310.0,531
+2026-06-01,North,Water,Traditional,0,92.9,12556.0,1256
+2026-06-01,South,RTD Tea,Convenience,0,92.8,39222.0,1961
+2026-06-01,South,RTD Tea,Hypermarket,0,91.2,17383.0,869
+2026-06-01,South,RTD Tea,Online,0,92.4,9192.0,460
+2026-06-01,South,RTD Tea,Traditional,0,89.4,20896.0,1045
+2026-06-01,South,Coffee,Convenience,0,90.7,31671.0,1267
+2026-06-01,South,Coffee,Hypermarket,0,91.0,13915.0,557
+2026-06-01,South,Coffee,Online,0,89.8,6497.0,260
+2026-06-01,South,Coffee,Traditional,0,94.1,16287.0,651
+2026-06-01,South,Energy Drinks,Convenience,0,93.9,25896.0,1726
+2026-06-01,South,Energy Drinks,Hypermarket,0,91.0,11582.0,772
+2026-06-01,South,Energy Drinks,Online,0,91.9,6028.0,402
+2026-06-01,South,Energy Drinks,Traditional,0,92.4,14681.0,979
+2026-06-01,South,Water,Convenience,0,92.4,18691.0,1869
+2026-06-01,South,Water,Hypermarket,0,92.2,8394.0,839
+2026-06-01,South,Water,Online,0,90.5,4196.0,420
+2026-06-01,South,Water,Traditional,1,89.0,13154.0,1315
+2026-06-08,Bangkok,RTD Tea,Convenience,1,90.5,110241.0,5512
+2026-06-08,Bangkok,RTD Tea,Hypermarket,0,93.6,40676.0,2034
+2026-06-08,Bangkok,RTD Tea,Online,0,92.8,19333.0,967
+2026-06-08,Bangkok,RTD Tea,Traditional,0,91.2,48045.0,2402
+2026-06-08,Bangkok,Coffee,Convenience,0,93.1,70804.0,2832
+2026-06-08,Bangkok,Coffee,Hypermarket,0,93.2,29493.0,1180
+2026-06-08,Bangkok,Coffee,Online,0,90.2,15673.0,627
+2026-06-08,Bangkok,Coffee,Traditional,1,94.0,49752.0,1990
+2026-06-08,Bangkok,Energy Drinks,Convenience,0,91.9,56236.0,3749
+2026-06-08,Bangkok,Energy Drinks,Hypermarket,0,92.7,26545.0,1770
+2026-06-08,Bangkok,Energy Drinks,Online,0,91.4,13401.0,893
+2026-06-08,Bangkok,Energy Drinks,Traditional,0,93.7,31143.0,2076
+2026-06-08,Bangkok,Water,Convenience,0,90.9,44671.0,4467
+2026-06-08,Bangkok,Water,Hypermarket,0,92.9,19244.0,1924
+2026-06-08,Bangkok,Water,Online,0,90.2,9293.0,929
+2026-06-08,Bangkok,Water,Traditional,0,91.8,23027.0,2303
+2026-06-08,Central,RTD Tea,Convenience,0,91.9,58857.0,2943
+2026-06-08,Central,RTD Tea,Hypermarket,0,93.1,22862.0,1143
+2026-06-08,Central,RTD Tea,Online,0,92.6,12506.0,625
+2026-06-08,Central,RTD Tea,Traditional,0,91.6,32948.0,1647
+2026-06-08,Central,Coffee,Convenience,0,91.8,42138.0,1686
+2026-06-08,Central,Coffee,Hypermarket,0,91.1,20428.0,817
+2026-06-08,Central,Coffee,Online,0,90.5,9860.0,394
+2026-06-08,Central,Coffee,Traditional,0,92.7,24680.0,987
+2026-06-08,Central,Energy Drinks,Convenience,0,92.8,36922.0,2461
+2026-06-08,Central,Energy Drinks,Hypermarket,0,91.5,16175.0,1078
+2026-06-08,Central,Energy Drinks,Online,0,90.7,8047.0,536
+2026-06-08,Central,Energy Drinks,Traditional,0,90.3,18784.0,1252
+2026-06-08,Central,Water,Convenience,0,90.7,27100.0,2710
+2026-06-08,Central,Water,Hypermarket,0,90.4,11781.0,1178
+2026-06-08,Central,Water,Online,0,95.5,6337.0,634
+2026-06-08,Central,Water,Traditional,0,89.7,15374.0,1537
+2026-06-08,North,RTD Tea,Convenience,0,93.1,43916.0,2196
+2026-06-08,North,RTD Tea,Hypermarket,0,91.8,19237.0,962
+2026-06-08,North,RTD Tea,Online,0,92.8,9303.0,465
+2026-06-08,North,RTD Tea,Traditional,0,91.5,23926.0,1196
+2026-06-08,North,Coffee,Convenience,0,93.4,35437.0,1417
+2026-06-08,North,Coffee,Hypermarket,1,91.9,20163.0,807
+2026-06-08,North,Coffee,Online,0,92.5,7506.0,300
+2026-06-08,North,Coffee,Traditional,0,91.9,19190.0,768
+2026-06-08,North,Energy Drinks,Convenience,0,93.6,26792.0,1786
+2026-06-08,North,Energy Drinks,Hypermarket,0,94.8,13589.0,906
+2026-06-08,North,Energy Drinks,Online,0,92.1,6188.0,413
+2026-06-08,North,Energy Drinks,Traditional,0,93.0,17046.0,1136
+2026-06-08,North,Water,Convenience,0,91.5,22393.0,2239
+2026-06-08,North,Water,Hypermarket,0,91.4,10488.0,1049
+2026-06-08,North,Water,Online,0,91.7,5286.0,529
+2026-06-08,North,Water,Traditional,0,90.7,11207.0,1121
+2026-06-08,South,RTD Tea,Convenience,0,91.4,42419.0,2121
+2026-06-08,South,RTD Tea,Hypermarket,0,92.2,15988.0,799
+2026-06-08,South,RTD Tea,Online,0,91.4,8563.0,428
+2026-06-08,South,RTD Tea,Traditional,0,93.3,22400.0,1120
+2026-06-08,South,Coffee,Convenience,0,92.1,31187.0,1247
+2026-06-08,South,Coffee,Hypermarket,0,92.1,14589.0,584
+2026-06-08,South,Coffee,Online,0,91.0,6695.0,268
+2026-06-08,South,Coffee,Traditional,0,90.7,17747.0,710
+2026-06-08,South,Energy Drinks,Convenience,0,90.7,26220.0,1748
+2026-06-08,South,Energy Drinks,Hypermarket,0,91.5,11734.0,782
+2026-06-08,South,Energy Drinks,Online,1,90.8,7446.0,496
+2026-06-08,South,Energy Drinks,Traditional,0,91.3,14793.0,986
+2026-06-08,South,Water,Convenience,0,89.0,19871.0,1987
+2026-06-08,South,Water,Hypermarket,0,92.2,8418.0,842
+2026-06-08,South,Water,Online,0,93.1,4607.0,461
+2026-06-08,South,Water,Traditional,0,89.4,11326.0,1133
+2026-06-15,Bangkok,RTD Tea,Convenience,0,92.9,88514.0,4426
+2026-06-15,Bangkok,RTD Tea,Hypermarket,0,92.0,39860.0,1993
+2026-06-15,Bangkok,RTD Tea,Online,0,91.1,18990.0,949
+2026-06-15,Bangkok,RTD Tea,Traditional,0,92.4,47352.0,2368
+2026-06-15,Bangkok,Coffee,Convenience,0,90.3,68310.0,2732
+2026-06-15,Bangkok,Coffee,Hypermarket,0,90.0,31626.0,1265
+2026-06-15,Bangkok,Coffee,Online,0,91.5,16643.0,666
+2026-06-15,Bangkok,Coffee,Traditional,0,92.3,37160.0,1486
+2026-06-15,Bangkok,Energy Drinks,Convenience,0,91.0,57827.0,3855
+2026-06-15,Bangkok,Energy Drinks,Hypermarket,0,93.1,23545.0,1570
+2026-06-15,Bangkok,Energy Drinks,Online,0,89.2,13719.0,915
+2026-06-15,Bangkok,Energy Drinks,Traditional,1,91.2,38885.0,2592
+2026-06-15,Bangkok,Water,Convenience,1,91.3,55411.0,5541
+2026-06-15,Bangkok,Water,Hypermarket,0,93.7,19837.0,1984
+2026-06-15,Bangkok,Water,Online,0,93.8,9688.0,969
+2026-06-15,Bangkok,Water,Traditional,0,93.0,24829.0,2483
+2026-06-15,Central,RTD Tea,Convenience,0,92.0,53813.0,2691
+2026-06-15,Central,RTD Tea,Hypermarket,1,93.3,30521.0,1526
+2026-06-15,Central,RTD Tea,Online,0,89.6,12092.0,605
+2026-06-15,Central,RTD Tea,Traditional,0,91.3,28555.0,1428
+2026-06-15,Central,Coffee,Convenience,0,92.7,41399.0,1656
+2026-06-15,Central,Coffee,Hypermarket,1,90.4,22858.0,914
+2026-06-15,Central,Coffee,Online,0,91.2,9237.0,369
+2026-06-15,Central,Coffee,Traditional,1,90.4,30271.0,1211
+2026-06-15,Central,Energy Drinks,Convenience,0,93.0,35950.0,2397
+2026-06-15,Central,Energy Drinks,Hypermarket,0,89.9,16115.0,1074
+2026-06-15,Central,Energy Drinks,Online,0,93.2,7928.0,529
+2026-06-15,Central,Energy Drinks,Traditional,0,90.2,21173.0,1412
+2026-06-15,Central,Water,Convenience,0,93.1,28152.0,2815
+2026-06-15,Central,Water,Hypermarket,0,92.4,11683.0,1168
+2026-06-15,Central,Water,Online,0,93.6,7108.0,711
+2026-06-15,Central,Water,Traditional,0,92.1,14638.0,1464
+2026-06-15,North,RTD Tea,Convenience,0,89.4,42528.0,2126
+2026-06-15,North,RTD Tea,Hypermarket,0,90.1,20740.0,1037
+2026-06-15,North,RTD Tea,Online,0,91.1,9548.0,477
+2026-06-15,North,RTD Tea,Traditional,0,89.8,24849.0,1242
+2026-06-15,North,Coffee,Convenience,0,92.5,35162.0,1406
+2026-06-15,North,Coffee,Hypermarket,0,92.5,14547.0,582
+2026-06-15,North,Coffee,Online,0,94.1,8142.0,326
+2026-06-15,North,Coffee,Traditional,0,91.4,20399.0,816
+2026-06-15,North,Energy Drinks,Convenience,0,89.7,28795.0,1920
+2026-06-15,North,Energy Drinks,Hypermarket,0,93.8,12582.0,839
+2026-06-15,North,Energy Drinks,Online,0,91.5,7133.0,476
+2026-06-15,North,Energy Drinks,Traditional,1,91.7,20072.0,1338
+2026-06-15,North,Water,Convenience,0,93.0,21016.0,2102
+2026-06-15,North,Water,Hypermarket,0,89.9,9469.0,947
+2026-06-15,North,Water,Online,0,89.9,4748.0,475
+2026-06-15,North,Water,Traditional,0,92.7,12599.0,1260
+2026-06-15,South,RTD Tea,Convenience,0,90.2,39699.0,1985
+2026-06-15,South,RTD Tea,Hypermarket,0,89.0,17591.0,880
+2026-06-15,South,RTD Tea,Online,0,93.4,8471.0,424
+2026-06-15,South,RTD Tea,Traditional,0,91.2,21851.0,1093
+2026-06-15,South,Coffee,Convenience,0,90.9,28735.0,1149
+2026-06-15,South,Coffee,Hypermarket,0,93.2,13778.0,551
+2026-06-15,South,Coffee,Online,1,90.3,8265.0,331
+2026-06-15,South,Coffee,Traditional,0,90.2,16798.0,672
+2026-06-15,South,Energy Drinks,Convenience,0,90.0,26071.0,1738
+2026-06-15,South,Energy Drinks,Hypermarket,0,90.2,11039.0,736
+2026-06-15,South,Energy Drinks,Online,0,91.3,5573.0,372
+2026-06-15,South,Energy Drinks,Traditional,0,92.2,14880.0,992
+2026-06-15,South,Water,Convenience,0,91.1,19136.0,1914
+2026-06-15,South,Water,Hypermarket,1,89.9,10264.0,1026
+2026-06-15,South,Water,Online,0,89.5,4444.0,444
+2026-06-15,South,Water,Traditional,0,91.7,10914.0,1091
+2026-06-22,Bangkok,RTD Tea,Convenience,0,93.8,85681.0,4284
+2026-06-22,Bangkok,RTD Tea,Hypermarket,0,91.6,41634.0,2082
+2026-06-22,Bangkok,RTD Tea,Online,0,90.5,19093.0,955
+2026-06-22,Bangkok,RTD Tea,Traditional,0,92.0,48799.0,2440
+2026-06-22,Bangkok,Coffee,Convenience,0,89.2,71797.0,2872
+2026-06-22,Bangkok,Coffee,Hypermarket,1,90.9,38074.0,1523
+2026-06-22,Bangkok,Coffee,Online,0,92.0,15942.0,638
+2026-06-22,Bangkok,Coffee,Traditional,0,93.9,37732.0,1509
+2026-06-22,Bangkok,Energy Drinks,Convenience,0,92.6,60945.0,4063
+2026-06-22,Bangkok,Energy Drinks,Hypermarket,0,93.6,25867.0,1724
+2026-06-22,Bangkok,Energy Drinks,Online,0,93.0,13273.0,885
+2026-06-22,Bangkok,Energy Drinks,Traditional,0,88.9,32007.0,2134
+2026-06-22,Bangkok,Water,Convenience,0,90.1,43158.0,4316
+2026-06-22,Bangkok,Water,Hypermarket,0,94.1,18675.0,1868
+2026-06-22,Bangkok,Water,Online,0,93.7,9982.0,998
+2026-06-22,Bangkok,Water,Traditional,0,92.5,24570.0,2457
+2026-06-22,Central,RTD Tea,Convenience,1,90.6,66654.0,3333
+2026-06-22,Central,RTD Tea,Hypermarket,0,92.2,25998.0,1300
+2026-06-22,Central,RTD Tea,Online,0,88.3,11939.0,597
+2026-06-22,Central,RTD Tea,Traditional,0,92.5,30336.0,1517
+2026-06-22,Central,Coffee,Convenience,1,94.2,52455.0,2098
+2026-06-22,Central,Coffee,Hypermarket,0,91.5,18242.0,730
+2026-06-22,Central,Coffee,Online,0,88.2,9254.0,370
+2026-06-22,Central,Coffee,Traditional,0,91.4,24675.0,987
+2026-06-22,Central,Energy Drinks,Convenience,0,91.3,39456.0,2630
+2026-06-22,Central,Energy Drinks,Hypermarket,0,91.7,15439.0,1029
+2026-06-22,Central,Energy Drinks,Online,0,92.9,8252.0,550
+2026-06-22,Central,Energy Drinks,Traditional,0,90.9,20730.0,1382
+2026-06-22,Central,Water,Convenience,0,91.5,26963.0,2696
+2026-06-22,Central,Water,Hypermarket,0,92.2,11783.0,1178
+2026-06-22,Central,Water,Online,0,94.7,6233.0,623
+2026-06-22,Central,Water,Traditional,1,92.1,19650.0,1965
+2026-06-22,North,RTD Tea,Convenience,0,93.8,47727.0,2386
+2026-06-22,North,RTD Tea,Hypermarket,0,92.4,19337.0,967
+2026-06-22,North,RTD Tea,Online,0,89.9,9696.0,485
+2026-06-22,North,RTD Tea,Traditional,0,91.1,25324.0,1266
+2026-06-22,North,Coffee,Convenience,0,91.4,36488.0,1460
+2026-06-22,North,Coffee,Hypermarket,0,92.7,14741.0,590
+2026-06-22,North,Coffee,Online,0,91.7,7556.0,302
+2026-06-22,North,Coffee,Traditional,0,91.2,20005.0,800
+2026-06-22,North,Energy Drinks,Convenience,0,93.8,29753.0,1984
+2026-06-22,North,Energy Drinks,Hypermarket,0,91.8,13376.0,892
+2026-06-22,North,Energy Drinks,Online,1,96.4,7999.0,533
+2026-06-22,North,Energy Drinks,Traditional,0,93.7,16637.0,1109
+2026-06-22,North,Water,Convenience,0,91.7,22180.0,2218
+2026-06-22,North,Water,Hypermarket,0,93.1,9576.0,958
+2026-06-22,North,Water,Online,0,93.3,4995.0,499
+2026-06-22,North,Water,Traditional,0,90.7,11740.0,1174
+2026-06-22,South,RTD Tea,Convenience,0,92.3,39571.0,1979
+2026-06-22,South,RTD Tea,Hypermarket,0,91.8,16978.0,849
+2026-06-22,South,RTD Tea,Online,0,91.1,8584.0,429
+2026-06-22,South,RTD Tea,Traditional,0,92.5,19469.0,973
+2026-06-22,South,Coffee,Convenience,0,91.4,30077.0,1203
+2026-06-22,South,Coffee,Hypermarket,0,92.7,13286.0,531
+2026-06-22,South,Coffee,Online,0,92.7,6742.0,270
+2026-06-22,South,Coffee,Traditional,0,92.4,16557.0,662
+2026-06-22,South,Energy Drinks,Convenience,0,92.0,24472.0,1631
+2026-06-22,South,Energy Drinks,Hypermarket,0,94.0,11200.0,747
+2026-06-22,South,Energy Drinks,Online,0,91.8,5659.0,377
+2026-06-22,South,Energy Drinks,Traditional,0,92.1,13680.0,912
+2026-06-22,South,Water,Convenience,1,91.0,24840.0,2484
+2026-06-22,South,Water,Hypermarket,0,90.4,8818.0,882
+2026-06-22,South,Water,Online,0,91.0,4304.0,430
+2026-06-22,South,Water,Traditional,0,92.1,9662.0,966
+2026-06-29,Bangkok,RTD Tea,Convenience,0,91.0,88265.0,4413
+2026-06-29,Bangkok,RTD Tea,Hypermarket,0,90.7,40871.0,2044
+2026-06-29,Bangkok,RTD Tea,Online,0,88.9,17372.0,869
+2026-06-29,Bangkok,RTD Tea,Traditional,0,91.9,46757.0,2338
+2026-06-29,Bangkok,Coffee,Convenience,0,90.4,72100.0,2884
+2026-06-29,Bangkok,Coffee,Hypermarket,0,94.7,30158.0,1206
+2026-06-29,Bangkok,Coffee,Online,0,93.3,14976.0,599
+2026-06-29,Bangkok,Coffee,Traditional,0,94.4,37600.0,1504
+2026-06-29,Bangkok,Energy Drinks,Convenience,0,92.0,55867.0,3724
+2026-06-29,Bangkok,Energy Drinks,Hypermarket,0,90.3,26119.0,1741
+2026-06-29,Bangkok,Energy Drinks,Online,0,93.8,13291.0,886
+2026-06-29,Bangkok,Energy Drinks,Traditional,1,92.9,40903.0,2727
+2026-06-29,Bangkok,Water,Convenience,0,93.3,42807.0,4281
+2026-06-29,Bangkok,Water,Hypermarket,0,90.6,19278.0,1928
+2026-06-29,Bangkok,Water,Online,0,90.8,9441.0,944
+2026-06-29,Bangkok,Water,Traditional,0,90.6,24701.0,2470
+2026-06-29,Central,RTD Tea,Convenience,0,92.7,57302.0,2865
+2026-06-29,Central,RTD Tea,Hypermarket,0,89.6,24126.0,1206
+2026-06-29,Central,RTD Tea,Online,0,91.6,12536.0,627
+2026-06-29,Central,RTD Tea,Traditional,0,92.6,29695.0,1485
+2026-06-29,Central,Coffee,Convenience,0,91.6,42872.0,1715
+2026-06-29,Central,Coffee,Hypermarket,0,92.6,18779.0,751
+2026-06-29,Central,Coffee,Online,0,92.6,8887.0,355
+2026-06-29,Central,Coffee,Traditional,0,90.8,23568.0,943
+2026-06-29,Central,Energy Drinks,Convenience,0,91.6,34762.0,2317
+2026-06-29,Central,Energy Drinks,Hypermarket,0,92.4,14958.0,997
+2026-06-29,Central,Energy Drinks,Online,0,90.3,8549.0,570
+2026-06-29,Central,Energy Drinks,Traditional,0,91.4,20079.0,1339
+2026-06-29,Central,Water,Convenience,0,91.9,28688.0,2869
+2026-06-29,Central,Water,Hypermarket,0,93.3,12549.0,1255
+2026-06-29,Central,Water,Online,1,94.6,7712.0,771
+2026-06-29,Central,Water,Traditional,0,90.7,15501.0,1550
+2026-06-29,North,RTD Tea,Convenience,1,91.2,58970.0,2948
+2026-06-29,North,RTD Tea,Hypermarket,1,91.7,24204.0,1210
+2026-06-29,North,RTD Tea,Online,0,93.7,9831.0,492
+2026-06-29,North,RTD Tea,Traditional,0,94.2,22833.0,1142
+2026-06-29,North,Coffee,Convenience,0,90.6,34360.0,1374
+2026-06-29,North,Coffee,Hypermarket,0,93.0,14576.0,583
+2026-06-29,North,Coffee,Online,0,93.6,7445.0,298
+2026-06-29,North,Coffee,Traditional,1,92.5,22039.0,882
+2026-06-29,North,Energy Drinks,Convenience,0,92.5,29478.0,1965
+2026-06-29,North,Energy Drinks,Hypermarket,0,90.9,12505.0,834
+2026-06-29,North,Energy Drinks,Online,1,92.1,8047.0,536
+2026-06-29,North,Energy Drinks,Traditional,0,94.0,15553.0,1037
+2026-06-29,North,Water,Convenience,0,94.6,21343.0,2134
+2026-06-29,North,Water,Hypermarket,0,94.4,9399.0,940
+2026-06-29,North,Water,Online,0,92.2,4638.0,464
+2026-06-29,North,Water,Traditional,0,91.4,12419.0,1242
+2026-06-29,South,RTD Tea,Convenience,0,91.7,37127.0,1856
+2026-06-29,South,RTD Tea,Hypermarket,1,94.3,19049.0,952
+2026-06-29,South,RTD Tea,Online,0,92.9,7938.0,397
+2026-06-29,South,RTD Tea,Traditional,0,93.9,20295.0,1015
+2026-06-29,South,Coffee,Convenience,0,90.4,30555.0,1222
+2026-06-29,South,Coffee,Hypermarket,0,92.4,14037.0,561
+2026-06-29,South,Coffee,Online,0,94.0,6824.0,273
+2026-06-29,South,Coffee,Traditional,0,92.4,16963.0,679
+2026-06-29,South,Energy Drinks,Convenience,0,94.0,25288.0,1686
+2026-06-29,South,Energy Drinks,Hypermarket,1,90.7,14051.0,937
+2026-06-29,South,Energy Drinks,Online,0,91.5,5622.0,375
+2026-06-29,South,Energy Drinks,Traditional,0,94.1,13387.0,892
+2026-06-29,South,Water,Convenience,0,90.6,18283.0,1828
+2026-06-29,South,Water,Hypermarket,0,90.7,8502.0,850
+2026-06-29,South,Water,Online,0,95.3,4295.0,429
+2026-06-29,South,Water,Traditional,0,90.5,10786.0,1079
+2026-07-06,Bangkok,RTD Tea,Convenience,0,92.9,87948.0,4397
+2026-07-06,Bangkok,RTD Tea,Hypermarket,0,90.3,36281.0,1814
+2026-07-06,Bangkok,RTD Tea,Online,0,90.9,18297.0,915
+2026-07-06,Bangkok,RTD Tea,Traditional,0,92.2,48604.0,2430
+2026-07-06,Bangkok,Coffee,Convenience,0,91.2,67801.0,2712
+2026-07-06,Bangkok,Coffee,Hypermarket,0,91.0,31099.0,1244
+2026-07-06,Bangkok,Coffee,Online,1,93.0,18669.0,747
+2026-07-06,Bangkok,Coffee,Traditional,0,94.6,37047.0,1482
+2026-07-06,Bangkok,Energy Drinks,Convenience,0,93.6,56797.0,3786
+2026-07-06,Bangkok,Energy Drinks,Hypermarket,0,90.8,25769.0,1718
+2026-07-06,Bangkok,Energy Drinks,Online,0,91.0,12565.0,838
+2026-07-06,Bangkok,Energy Drinks,Traditional,0,91.2,29175.0,1945
+2026-07-06,Bangkok,Water,Convenience,0,94.3,44902.0,4490
+2026-07-06,Bangkok,Water,Hypermarket,0,93.5,19989.0,1999
+2026-07-06,Bangkok,Water,Online,0,93.4,9163.0,916
+2026-07-06,Bangkok,Water,Traditional,0,91.2,22652.0,2265
+2026-07-06,Central,RTD Tea,Convenience,1,92.7,69680.0,3484
+2026-07-06,Central,RTD Tea,Hypermarket,0,94.6,25170.0,1259
+2026-07-06,Central,RTD Tea,Online,0,91.3,11851.0,593
+2026-07-06,Central,RTD Tea,Traditional,0,91.4,28400.0,1420
+2026-07-06,Central,Coffee,Convenience,0,88.9,42580.0,1703
+2026-07-06,Central,Coffee,Hypermarket,0,92.5,19405.0,776
+2026-07-06,Central,Coffee,Online,0,93.1,9463.0,379
+2026-07-06,Central,Coffee,Traditional,0,91.7,23452.0,938
+2026-07-06,Central,Energy Drinks,Convenience,0,94.4,36253.0,2417
+2026-07-06,Central,Energy Drinks,Hypermarket,0,90.9,15727.0,1048
+2026-07-06,Central,Energy Drinks,Online,0,92.5,7905.0,527
+2026-07-06,Central,Energy Drinks,Traditional,0,93.3,20036.0,1336
+2026-07-06,Central,Water,Convenience,0,92.2,28544.0,2854
+2026-07-06,Central,Water,Hypermarket,0,94.5,12475.0,1247
+2026-07-06,Central,Water,Online,0,93.3,5913.0,591
+2026-07-06,Central,Water,Traditional,0,91.6,14316.0,1432
+2026-07-06,North,RTD Tea,Convenience,1,92.0,54694.0,2735
+2026-07-06,North,RTD Tea,Hypermarket,0,87.3,19252.0,963
+2026-07-06,North,RTD Tea,Online,0,92.2,9174.0,459
+2026-07-06,North,RTD Tea,Traditional,0,94.0,22145.0,1107
+2026-07-06,North,Coffee,Convenience,0,91.9,31307.0,1252
+2026-07-06,North,Coffee,Hypermarket,0,92.1,14747.0,590
+2026-07-06,North,Coffee,Online,0,96.8,7408.0,296
+2026-07-06,North,Coffee,Traditional,0,90.6,18541.0,742
+2026-07-06,North,Energy Drinks,Convenience,0,91.9,27328.0,1822
+2026-07-06,North,Energy Drinks,Hypermarket,0,91.3,11987.0,799
+2026-07-06,North,Energy Drinks,Online,0,91.4,6553.0,437
+2026-07-06,North,Energy Drinks,Traditional,0,91.5,15858.0,1057
+2026-07-06,North,Water,Convenience,0,95.1,20863.0,2086
+2026-07-06,North,Water,Hypermarket,1,93.1,11431.0,1143
+2026-07-06,North,Water,Online,0,92.2,4664.0,466
+2026-07-06,North,Water,Traditional,0,93.5,12422.0,1242
+2026-07-06,South,RTD Tea,Convenience,0,92.3,40955.0,2048
+2026-07-06,South,RTD Tea,Hypermarket,1,92.3,21538.0,1077
+2026-07-06,South,RTD Tea,Online,0,93.0,8376.0,419
+2026-07-06,South,RTD Tea,Traditional,0,93.9,20613.0,1031
+2026-07-06,South,Coffee,Convenience,0,91.9,29158.0,1166
+2026-07-06,South,Coffee,Hypermarket,0,90.3,13564.0,543
+2026-07-06,South,Coffee,Online,1,94.6,8652.0,346
+2026-07-06,South,Coffee,Traditional,0,94.3,15994.0,640
+2026-07-06,South,Energy Drinks,Convenience,0,94.8,23887.0,1592
+2026-07-06,South,Energy Drinks,Hypermarket,0,92.4,11025.0,735
+2026-07-06,South,Energy Drinks,Online,0,92.6,5443.0,363
+2026-07-06,South,Energy Drinks,Traditional,0,93.8,13100.0,873
+2026-07-06,South,Water,Convenience,0,91.5,17833.0,1783
+2026-07-06,South,Water,Hypermarket,0,92.1,8250.0,825
+2026-07-06,South,Water,Online,0,91.2,4246.0,425
+2026-07-06,South,Water,Traditional,0,90.6,11059.0,1106
+2026-07-13,Bangkok,RTD Tea,Convenience,0,89.6,80166.0,4008
+2026-07-13,Bangkok,RTD Tea,Hypermarket,0,90.2,37284.0,1864
+2026-07-13,Bangkok,RTD Tea,Online,0,92.8,16928.0,846
+2026-07-13,Bangkok,RTD Tea,Traditional,0,90.2,48990.0,2450
+2026-07-13,Bangkok,Coffee,Convenience,0,89.4,68413.0,2737
+2026-07-13,Bangkok,Coffee,Hypermarket,0,91.6,29424.0,1177
+2026-07-13,Bangkok,Coffee,Online,0,93.8,15000.0,600
+2026-07-13,Bangkok,Coffee,Traditional,0,91.9,36704.0,1468
+2026-07-13,Bangkok,Energy Drinks,Convenience,1,92.4,69774.0,4652
+2026-07-13,Bangkok,Energy Drinks,Hypermarket,0,93.4,25600.0,1707
+2026-07-13,Bangkok,Energy Drinks,Online,0,89.6,12835.0,856
+2026-07-13,Bangkok,Energy Drinks,Traditional,0,90.8,30317.0,2021
+2026-07-13,Bangkok,Water,Convenience,0,93.2,41158.0,4116
+2026-07-13,Bangkok,Water,Hypermarket,0,92.0,18486.0,1849
+2026-07-13,Bangkok,Water,Online,0,89.8,8727.0,873
+2026-07-13,Bangkok,Water,Traditional,1,92.0,29582.0,2958
+2026-07-13,Central,RTD Tea,Convenience,0,95.1,52241.0,2612
+2026-07-13,Central,RTD Tea,Hypermarket,0,89.4,23770.0,1188
+2026-07-13,Central,RTD Tea,Online,0,91.6,12326.0,616
+2026-07-13,Central,RTD Tea,Traditional,0,94.3,29818.0,1491
+2026-07-13,Central,Coffee,Convenience,0,91.0,39359.0,1574
+2026-07-13,Central,Coffee,Hypermarket,0,92.4,19284.0,771
+2026-07-13,Central,Coffee,Online,0,91.9,9230.0,369
+2026-07-13,Central,Coffee,Traditional,0,93.5,23658.0,946
+2026-07-13,Central,Energy Drinks,Convenience,0,93.0,36104.0,2407
+2026-07-13,Central,Energy Drinks,Hypermarket,0,93.1,15779.0,1052
+2026-07-13,Central,Energy Drinks,Online,0,91.4,8396.0,560
+2026-07-13,Central,Energy Drinks,Traditional,0,91.8,20822.0,1388
+2026-07-13,Central,Water,Convenience,0,90.3,25790.0,2579
+2026-07-13,Central,Water,Hypermarket,0,90.2,11431.0,1143
+2026-07-13,Central,Water,Online,0,94.8,6135.0,614
+2026-07-13,Central,Water,Traditional,0,92.3,14467.0,1447
+2026-07-13,North,RTD Tea,Convenience,0,92.9,41167.0,2058
+2026-07-13,North,RTD Tea,Hypermarket,0,91.3,18174.0,909
+2026-07-13,North,RTD Tea,Online,0,91.8,9625.0,481
+2026-07-13,North,RTD Tea,Traditional,0,88.6,24056.0,1203
+2026-07-13,North,Coffee,Convenience,0,93.6,31464.0,1259
+2026-07-13,North,Coffee,Hypermarket,0,92.5,15163.0,607
+2026-07-13,North,Coffee,Online,0,90.2,7719.0,309
+2026-07-13,North,Coffee,Traditional,0,91.3,18049.0,722
+2026-07-13,North,Energy Drinks,Convenience,0,93.3,27532.0,1835
+2026-07-13,North,Energy Drinks,Hypermarket,0,93.0,11696.0,780
+2026-07-13,North,Energy Drinks,Online,0,91.4,6129.0,409
+2026-07-13,North,Energy Drinks,Traditional,0,89.1,16146.0,1076
+2026-07-13,North,Water,Convenience,0,91.7,20014.0,2001
+2026-07-13,North,Water,Hypermarket,0,91.2,9630.0,963
+2026-07-13,North,Water,Online,1,93.1,5783.0,578
+2026-07-13,North,Water,Traditional,0,88.5,11292.0,1129
+2026-07-13,South,RTD Tea,Convenience,0,89.7,38168.0,1908
+2026-07-13,South,RTD Tea,Hypermarket,0,92.1,15875.0,794
+2026-07-13,South,RTD Tea,Online,0,92.3,8205.0,410
+2026-07-13,South,RTD Tea,Traditional,0,95.2,20605.0,1030
+2026-07-13,South,Coffee,Convenience,0,93.4,30316.0,1213
+2026-07-13,South,Coffee,Hypermarket,0,94.7,12555.0,502
+2026-07-13,South,Coffee,Online,0,93.7,6523.0,261
+2026-07-13,South,Coffee,Traditional,0,87.5,15932.0,637
+2026-07-13,South,Energy Drinks,Convenience,0,89.3,24188.0,1613
+2026-07-13,South,Energy Drinks,Hypermarket,0,92.9,11703.0,780
+2026-07-13,South,Energy Drinks,Online,0,92.1,5682.0,379
+2026-07-13,South,Energy Drinks,Traditional,0,91.9,14767.0,984
+2026-07-13,South,Water,Convenience,0,92.8,16600.0,1660
+2026-07-13,South,Water,Hypermarket,0,92.6,8138.0,814
+2026-07-13,South,Water,Online,0,96.6,4084.0,408
+2026-07-13,South,Water,Traditional,0,92.4,10169.0,1017
+2026-07-20,Bangkok,RTD Tea,Convenience,0,91.9,86548.0,4327
+2026-07-20,Bangkok,RTD Tea,Hypermarket,1,90.2,46391.0,2320
+2026-07-20,Bangkok,RTD Tea,Online,0,91.3,19513.0,976
+2026-07-20,Bangkok,RTD Tea,Traditional,0,90.5,47235.0,2362
+2026-07-20,Bangkok,Coffee,Convenience,0,94.3,66310.0,2652
+2026-07-20,Bangkok,Coffee,Hypermarket,1,91.0,34783.0,1391
+2026-07-20,Bangkok,Coffee,Online,0,92.4,15073.0,603
+2026-07-20,Bangkok,Coffee,Traditional,0,92.5,36164.0,1447
+2026-07-20,Bangkok,Energy Drinks,Convenience,0,93.2,55835.0,3722
+2026-07-20,Bangkok,Energy Drinks,Hypermarket,0,89.3,24092.0,1606
+2026-07-20,Bangkok,Energy Drinks,Online,0,94.6,12562.0,837
+2026-07-20,Bangkok,Energy Drinks,Traditional,1,90.1,39430.0,2629
+2026-07-20,Bangkok,Water,Convenience,0,89.8,42913.0,4291
+2026-07-20,Bangkok,Water,Hypermarket,0,92.7,17814.0,1781
+2026-07-20,Bangkok,Water,Online,0,89.8,9883.0,988
+2026-07-20,Bangkok,Water,Traditional,0,90.3,24574.0,2457
+2026-07-20,Central,RTD Tea,Convenience,0,91.0,57094.0,2855
+2026-07-20,Central,RTD Tea,Hypermarket,0,92.5,24422.0,1221
+2026-07-20,Central,RTD Tea,Online,0,93.5,11629.0,581
+2026-07-20,Central,RTD Tea,Traditional,0,90.4,29535.0,1477
+2026-07-20,Central,Coffee,Convenience,0,90.5,40793.0,1632
+2026-07-20,Central,Coffee,Hypermarket,0,94.4,17480.0,699
+2026-07-20,Central,Coffee,Online,0,91.5,9232.0,369
+2026-07-20,Central,Coffee,Traditional,0,93.2,22797.0,912
+2026-07-20,Central,Energy Drinks,Convenience,0,92.1,36129.0,2409
+2026-07-20,Central,Energy Drinks,Hypermarket,0,91.2,14266.0,951
+2026-07-20,Central,Energy Drinks,Online,0,93.4,7855.0,524
+2026-07-20,Central,Energy Drinks,Traditional,0,91.2,18655.0,1244
+2026-07-20,Central,Water,Convenience,0,91.7,25578.0,2558
+2026-07-20,Central,Water,Hypermarket,0,91.5,11928.0,1193
+2026-07-20,Central,Water,Online,0,92.0,5347.0,535
+2026-07-20,Central,Water,Traditional,1,91.8,17325.0,1732
+2026-07-20,North,RTD Tea,Convenience,0,92.6,40615.0,2031
+2026-07-20,North,RTD Tea,Hypermarket,0,91.4,19120.0,956
+2026-07-20,North,RTD Tea,Online,1,89.7,11619.0,581
+2026-07-20,North,RTD Tea,Traditional,0,93.0,22899.0,1145
+2026-07-20,North,Coffee,Convenience,0,93.3,34780.0,1391
+2026-07-20,North,Coffee,Hypermarket,0,93.6,15037.0,601
+2026-07-20,North,Coffee,Online,0,93.3,7504.0,300
+2026-07-20,North,Coffee,Traditional,0,92.2,20237.0,809
+2026-07-20,North,Energy Drinks,Convenience,0,91.6,27575.0,1838
+2026-07-20,North,Energy Drinks,Hypermarket,1,92.4,14843.0,990
+2026-07-20,North,Energy Drinks,Online,0,92.4,5819.0,388
+2026-07-20,North,Energy Drinks,Traditional,1,92.2,20329.0,1355
+2026-07-20,North,Water,Convenience,0,92.6,20522.0,2052
+2026-07-20,North,Water,Hypermarket,0,90.8,9343.0,934
+2026-07-20,North,Water,Online,0,92.1,4662.0,466
+2026-07-20,North,Water,Traditional,0,91.5,11707.0,1171
+2026-07-20,South,RTD Tea,Convenience,0,91.3,34123.0,1706
+2026-07-20,South,RTD Tea,Hypermarket,0,94.3,16430.0,821
+2026-07-20,South,RTD Tea,Online,0,90.5,8629.0,431
+2026-07-20,South,RTD Tea,Traditional,1,93.2,25615.0,1281
+2026-07-20,South,Coffee,Convenience,0,93.5,29094.0,1164
+2026-07-20,South,Coffee,Hypermarket,0,92.7,12912.0,516
+2026-07-20,South,Coffee,Online,0,92.7,6357.0,254
+2026-07-20,South,Coffee,Traditional,0,91.0,15191.0,608
+2026-07-20,South,Energy Drinks,Convenience,0,91.3,24500.0,1633
+2026-07-20,South,Energy Drinks,Hypermarket,0,89.5,10938.0,729
+2026-07-20,South,Energy Drinks,Online,0,90.4,5331.0,355
+2026-07-20,South,Energy Drinks,Traditional,0,89.2,13687.0,912
+2026-07-20,South,Water,Convenience,0,91.8,17773.0,1777
+2026-07-20,South,Water,Hypermarket,0,91.8,7880.0,788
+2026-07-20,South,Water,Online,0,92.9,4020.0,402
+2026-07-20,South,Water,Traditional,0,92.2,10465.0,1046
+2026-07-27,Bangkok,RTD Tea,Convenience,0,90.5,86420.0,4321
+2026-07-27,Bangkok,RTD Tea,Hypermarket,1,90.5,44805.0,2240
+2026-07-27,Bangkok,RTD Tea,Online,1,91.4,23151.0,1158
+2026-07-27,Bangkok,RTD Tea,Traditional,0,92.2,43393.0,2170
+2026-07-27,Bangkok,Coffee,Convenience,0,93.4,68140.0,2726
+2026-07-27,Bangkok,Coffee,Hypermarket,0,92.5,30180.0,1207
+2026-07-27,Bangkok,Coffee,Online,0,91.6,15651.0,626
+2026-07-27,Bangkok,Coffee,Traditional,0,93.2,39280.0,1571
+2026-07-27,Bangkok,Energy Drinks,Convenience,0,90.7,57982.0,3865
+2026-07-27,Bangkok,Energy Drinks,Hypermarket,0,92.6,24801.0,1653
+2026-07-27,Bangkok,Energy Drinks,Online,0,92.8,11981.0,799
+2026-07-27,Bangkok,Energy Drinks,Traditional,0,93.1,29916.0,1994
+2026-07-27,Bangkok,Water,Convenience,0,91.4,40583.0,4058
+2026-07-27,Bangkok,Water,Hypermarket,0,93.5,19885.0,1989
+2026-07-27,Bangkok,Water,Online,0,93.5,9666.0,967
+2026-07-27,Bangkok,Water,Traditional,0,91.4,23749.0,2375
+2026-07-27,Central,RTD Tea,Convenience,0,91.8,51046.0,2552
+2026-07-27,Central,RTD Tea,Hypermarket,0,91.6,21966.0,1098
+2026-07-27,Central,RTD Tea,Online,0,92.0,11603.0,580
+2026-07-27,Central,RTD Tea,Traditional,0,93.1,28201.0,1410
+2026-07-27,Central,Coffee,Convenience,0,89.6,37506.0,1500
+2026-07-27,Central,Coffee,Hypermarket,0,94.3,16957.0,678
+2026-07-27,Central,Coffee,Online,0,94.2,8979.0,359
+2026-07-27,Central,Coffee,Traditional,0,94.8,23732.0,949
+2026-07-27,Central,Energy Drinks,Convenience,0,92.9,33652.0,2243
+2026-07-27,Central,Energy Drinks,Hypermarket,0,91.3,14604.0,974
+2026-07-27,Central,Energy Drinks,Online,0,95.5,7537.0,502
+2026-07-27,Central,Energy Drinks,Traditional,1,91.0,24210.0,1614
+2026-07-27,Central,Water,Convenience,0,91.4,24747.0,2475
+2026-07-27,Central,Water,Hypermarket,0,90.9,11695.0,1169
+2026-07-27,Central,Water,Online,0,93.6,6201.0,620
+2026-07-27,Central,Water,Traditional,0,91.9,13686.0,1369
+2026-07-27,North,RTD Tea,Convenience,0,88.8,41122.0,2056
+2026-07-27,North,RTD Tea,Hypermarket,1,92.5,24168.0,1208
+2026-07-27,North,RTD Tea,Online,0,90.0,9073.0,454
+2026-07-27,North,RTD Tea,Traditional,0,93.8,24953.0,1248
+2026-07-27,North,Coffee,Convenience,0,91.5,32767.0,1311
+2026-07-27,North,Coffee,Hypermarket,0,90.2,14703.0,588
+2026-07-27,North,Coffee,Online,0,92.6,6972.0,279
+2026-07-27,North,Coffee,Traditional,1,89.4,23726.0,949
+2026-07-27,North,Energy Drinks,Convenience,0,91.6,27261.0,1817
+2026-07-27,North,Energy Drinks,Hypermarket,0,90.5,11467.0,764
+2026-07-27,North,Energy Drinks,Online,0,92.4,6235.0,416
+2026-07-27,North,Energy Drinks,Traditional,0,91.9,15764.0,1051
+2026-07-27,North,Water,Convenience,0,93.8,21240.0,2124
+2026-07-27,North,Water,Hypermarket,1,91.7,11698.0,1170
+2026-07-27,North,Water,Online,0,88.9,4604.0,460
+2026-07-27,North,Water,Traditional,0,91.6,10656.0,1066
+2026-07-27,South,RTD Tea,Convenience,0,90.8,36111.0,1806
+2026-07-27,South,RTD Tea,Hypermarket,0,89.5,15908.0,795
+2026-07-27,South,RTD Tea,Online,0,90.6,7996.0,400
+2026-07-27,South,RTD Tea,Traditional,0,92.1,20135.0,1007
+2026-07-27,South,Coffee,Convenience,0,92.7,27443.0,1098
+2026-07-27,South,Coffee,Hypermarket,0,91.1,12732.0,509
+2026-07-27,South,Coffee,Online,0,90.8,6834.0,273
+2026-07-27,South,Coffee,Traditional,0,91.5,15867.0,635
+2026-07-27,South,Energy Drinks,Convenience,0,94.1,24760.0,1651
+2026-07-27,South,Energy Drinks,Hypermarket,0,87.4,10939.0,729
+2026-07-27,South,Energy Drinks,Online,0,95.0,5406.0,360
+2026-07-27,South,Energy Drinks,Traditional,0,92.9,13175.0,878
+2026-07-27,South,Water,Convenience,0,91.1,18992.0,1899
+2026-07-27,South,Water,Hypermarket,0,93.1,7760.0,776
+2026-07-27,South,Water,Online,0,90.3,4037.0,404
+2026-07-27,South,Water,Traditional,0,94.0,10305.0,1030
+2026-08-03,Bangkok,RTD Tea,Convenience,0,92.2,82374.0,4119
+2026-08-03,Bangkok,RTD Tea,Hypermarket,0,89.2,38169.0,1908
+2026-08-03,Bangkok,RTD Tea,Online,0,91.5,18347.0,917
+2026-08-03,Bangkok,RTD Tea,Traditional,0,94.4,46685.0,2334
+2026-08-03,Bangkok,Coffee,Convenience,0,91.3,61474.0,2459
+2026-08-03,Bangkok,Coffee,Hypermarket,0,92.2,28775.0,1151
+2026-08-03,Bangkok,Coffee,Online,0,93.2,14787.0,591
+2026-08-03,Bangkok,Coffee,Traditional,0,93.1,36608.0,1464
+2026-08-03,Bangkok,Energy Drinks,Convenience,0,92.8,51283.0,3419
+2026-08-03,Bangkok,Energy Drinks,Hypermarket,0,90.1,25300.0,1687
+2026-08-03,Bangkok,Energy Drinks,Online,0,93.7,12259.0,817
+2026-08-03,Bangkok,Energy Drinks,Traditional,0,93.7,30831.0,2055
+2026-08-03,Bangkok,Water,Convenience,0,92.2,42970.0,4297
+2026-08-03,Bangkok,Water,Hypermarket,0,92.4,17228.0,1723
+2026-08-03,Bangkok,Water,Online,0,92.2,9841.0,984
+2026-08-03,Bangkok,Water,Traditional,0,91.9,24053.0,2405
+2026-08-03,Central,RTD Tea,Convenience,0,92.0,51980.0,2599
+2026-08-03,Central,RTD Tea,Hypermarket,0,93.5,23349.0,1167
+2026-08-03,Central,RTD Tea,Online,0,90.4,11577.0,579
+2026-08-03,Central,RTD Tea,Traditional,0,91.1,27484.0,1374
+2026-08-03,Central,Coffee,Convenience,0,89.7,37272.0,1491
+2026-08-03,Central,Coffee,Hypermarket,0,91.0,17976.0,719
+2026-08-03,Central,Coffee,Online,0,92.6,9009.0,360
+2026-08-03,Central,Coffee,Traditional,0,91.4,23295.0,932
+2026-08-03,Central,Energy Drinks,Convenience,0,93.4,35402.0,2360
+2026-08-03,Central,Energy Drinks,Hypermarket,0,90.6,15116.0,1008
+2026-08-03,Central,Energy Drinks,Online,1,89.7,10111.0,674
+2026-08-03,Central,Energy Drinks,Traditional,0,91.2,19261.0,1284
+2026-08-03,Central,Water,Convenience,0,90.9,26356.0,2636
+2026-08-03,Central,Water,Hypermarket,0,90.0,11191.0,1119
+2026-08-03,Central,Water,Online,1,90.5,7538.0,754
+2026-08-03,Central,Water,Traditional,0,94.7,14866.0,1487
+2026-08-03,North,RTD Tea,Convenience,0,92.3,43289.0,2164
+2026-08-03,North,RTD Tea,Hypermarket,1,90.3,23070.0,1153
+2026-08-03,North,RTD Tea,Online,0,89.9,9391.0,470
+2026-08-03,North,RTD Tea,Traditional,0,91.9,22612.0,1131
+2026-08-03,North,Coffee,Convenience,0,93.7,33512.0,1340
+2026-08-03,North,Coffee,Hypermarket,0,94.4,13796.0,552
+2026-08-03,North,Coffee,Online,0,92.4,7622.0,305
+2026-08-03,North,Coffee,Traditional,0,93.7,18170.0,727
+2026-08-03,North,Energy Drinks,Convenience,0,92.6,29932.0,1995
+2026-08-03,North,Energy Drinks,Hypermarket,0,93.9,12480.0,832
+2026-08-03,North,Energy Drinks,Online,0,91.3,6236.0,416
+2026-08-03,North,Energy Drinks,Traditional,0,90.1,15752.0,1050
+2026-08-03,North,Water,Convenience,0,94.3,20453.0,2045
+2026-08-03,North,Water,Hypermarket,0,92.2,9345.0,934
+2026-08-03,North,Water,Online,0,91.6,4572.0,457
+2026-08-03,North,Water,Traditional,0,93.8,12073.0,1207
+2026-08-03,South,RTD Tea,Convenience,1,91.8,42209.0,2110
+2026-08-03,South,RTD Tea,Hypermarket,0,93.4,15827.0,791
+2026-08-03,South,RTD Tea,Online,0,94.0,8073.0,404
+2026-08-03,South,RTD Tea,Traditional,0,92.6,18716.0,936
+2026-08-03,South,Coffee,Convenience,0,91.5,29257.0,1170
+2026-08-03,South,Coffee,Hypermarket,0,91.5,12246.0,490
+2026-08-03,South,Coffee,Online,0,92.2,6615.0,265
+2026-08-03,South,Coffee,Traditional,0,92.4,16071.0,643
+2026-08-03,South,Energy Drinks,Convenience,0,92.3,25617.0,1708
+2026-08-03,South,Energy Drinks,Hypermarket,0,91.9,10858.0,724
+2026-08-03,South,Energy Drinks,Online,0,90.5,5436.0,362
+2026-08-03,South,Energy Drinks,Traditional,0,91.4,12385.0,826
+2026-08-03,South,Water,Convenience,0,90.3,18566.0,1857
+2026-08-03,South,Water,Hypermarket,0,94.8,8088.0,809
+2026-08-03,South,Water,Online,0,91.4,3846.0,385
+2026-08-03,South,Water,Traditional,0,94.4,9967.0,997
+2026-08-10,Bangkok,RTD Tea,Convenience,0,90.7,83077.0,4154
+2026-08-10,Bangkok,RTD Tea,Hypermarket,0,90.0,38267.0,1913
+2026-08-10,Bangkok,RTD Tea,Online,0,89.3,17194.0,860
+2026-08-10,Bangkok,RTD Tea,Traditional,0,93.6,44814.0,2241
+2026-08-10,Bangkok,Coffee,Convenience,0,93.2,65276.0,2611
+2026-08-10,Bangkok,Coffee,Hypermarket,0,91.6,30170.0,1207
+2026-08-10,Bangkok,Coffee,Online,0,94.6,14243.0,570
+2026-08-10,Bangkok,Coffee,Traditional,0,93.1,36742.0,1470
+2026-08-10,Bangkok,Energy Drinks,Convenience,0,92.4,51763.0,3451
+2026-08-10,Bangkok,Energy Drinks,Hypermarket,0,93.3,23478.0,1565
+2026-08-10,Bangkok,Energy Drinks,Online,0,91.5,13094.0,873
+2026-08-10,Bangkok,Energy Drinks,Traditional,0,90.3,29051.0,1937
+2026-08-10,Bangkok,Water,Convenience,0,92.3,41019.0,4102
+2026-08-10,Bangkok,Water,Hypermarket,0,92.4,18325.0,1833
+2026-08-10,Bangkok,Water,Online,0,91.9,9222.0,922
+2026-08-10,Bangkok,Water,Traditional,0,93.3,22292.0,2229
+2026-08-10,Central,RTD Tea,Convenience,0,90.9,51845.0,2592
+2026-08-10,Central,RTD Tea,Hypermarket,0,91.4,23193.0,1160
+2026-08-10,Central,RTD Tea,Online,0,90.4,12189.0,609
+2026-08-10,Central,RTD Tea,Traditional,0,91.7,29981.0,1499
+2026-08-10,Central,Coffee,Convenience,0,90.4,44920.0,1797
+2026-08-10,Central,Coffee,Hypermarket,0,91.7,17246.0,690
+2026-08-10,Central,Coffee,Online,0,90.1,9014.0,361
+2026-08-10,Central,Coffee,Traditional,0,92.4,22302.0,892
+2026-08-10,Central,Energy Drinks,Convenience,0,90.7,35484.0,2366
+2026-08-10,Central,Energy Drinks,Hypermarket,0,92.4,15202.0,1013
+2026-08-10,Central,Energy Drinks,Online,0,92.0,7354.0,490
+2026-08-10,Central,Energy Drinks,Traditional,0,92.7,18895.0,1260
+2026-08-10,Central,Water,Convenience,0,91.0,24908.0,2491
+2026-08-10,Central,Water,Hypermarket,1,92.3,14282.0,1428
+2026-08-10,Central,Water,Online,1,92.1,6726.0,673
+2026-08-10,Central,Water,Traditional,0,92.0,13288.0,1329
+2026-08-10,North,RTD Tea,Convenience,0,90.2,41999.0,2100
+2026-08-10,North,RTD Tea,Hypermarket,0,92.5,17851.0,893
+2026-08-10,North,RTD Tea,Online,0,89.7,9270.0,463
+2026-08-10,North,RTD Tea,Traditional,0,93.2,24416.0,1221
+2026-08-10,North,Coffee,Convenience,0,92.5,32257.0,1290
+2026-08-10,North,Coffee,Hypermarket,0,91.5,13891.0,556
+2026-08-10,North,Coffee,Online,0,89.2,7275.0,291
+2026-08-10,North,Coffee,Traditional,0,92.2,17311.0,692
+2026-08-10,North,Energy Drinks,Convenience,0,91.3,26113.0,1741
+2026-08-10,North,Energy Drinks,Hypermarket,0,91.4,11858.0,791
+2026-08-10,North,Energy Drinks,Online,0,90.4,6168.0,411
+2026-08-10,North,Energy Drinks,Traditional,0,92.6,15195.0,1013
+2026-08-10,North,Water,Convenience,0,90.5,19820.0,1982
+2026-08-10,North,Water,Hypermarket,0,92.3,9361.0,936
+2026-08-10,North,Water,Online,0,91.2,4560.0,456
+2026-08-10,North,Water,Traditional,0,88.7,10967.0,1097
+2026-08-10,South,RTD Tea,Convenience,0,89.7,33241.0,1662
+2026-08-10,South,RTD Tea,Hypermarket,0,90.8,14834.0,742
+2026-08-10,South,RTD Tea,Online,0,92.2,7849.0,392
+2026-08-10,South,RTD Tea,Traditional,0,90.8,21133.0,1057
+2026-08-10,South,Coffee,Convenience,0,90.0,28160.0,1126
+2026-08-10,South,Coffee,Hypermarket,0,94.1,11778.0,471
+2026-08-10,South,Coffee,Online,0,92.3,6432.0,257
+2026-08-10,South,Coffee,Traditional,0,92.5,17109.0,684
+2026-08-10,South,Energy Drinks,Convenience,0,92.2,24649.0,1643
+2026-08-10,South,Energy Drinks,Hypermarket,1,91.5,12995.0,866
+2026-08-10,South,Energy Drinks,Online,0,90.3,5178.0,345
+2026-08-10,South,Energy Drinks,Traditional,0,92.5,12396.0,826
+2026-08-10,South,Water,Convenience,0,94.5,18657.0,1866
+2026-08-10,South,Water,Hypermarket,0,91.1,8329.0,833
+2026-08-10,South,Water,Online,0,92.8,3856.0,386
+2026-08-10,South,Water,Traditional,0,90.7,9967.0,997
+2026-08-17,Bangkok,RTD Tea,Convenience,0,91.0,82696.0,4135
+2026-08-17,Bangkok,RTD Tea,Hypermarket,0,91.3,37166.0,1858
+2026-08-17,Bangkok,RTD Tea,Online,0,93.8,16277.0,814
+2026-08-17,Bangkok,RTD Tea,Traditional,0,92.7,42259.0,2113
+2026-08-17,Bangkok,Coffee,Convenience,0,93.2,61439.0,2458
+2026-08-17,Bangkok,Coffee,Hypermarket,0,92.8,28142.0,1126
+2026-08-17,Bangkok,Coffee,Online,0,90.6,14429.0,577
+2026-08-17,Bangkok,Coffee,Traditional,1,92.4,40658.0,1626
+2026-08-17,Bangkok,Energy Drinks,Convenience,0,92.0,52082.0,3472
+2026-08-17,Bangkok,Energy Drinks,Hypermarket,0,89.3,25813.0,1721
+2026-08-17,Bangkok,Energy Drinks,Online,0,94.3,11986.0,799
+2026-08-17,Bangkok,Energy Drinks,Traditional,0,92.1,30417.0,2028
+2026-08-17,Bangkok,Water,Convenience,0,93.5,39074.0,3907
+2026-08-17,Bangkok,Water,Hypermarket,0,93.0,17816.0,1782
+2026-08-17,Bangkok,Water,Online,0,90.5,9275.0,927
+2026-08-17,Bangkok,Water,Traditional,0,90.7,21310.0,2131
+2026-08-17,Central,RTD Tea,Convenience,0,89.6,50977.0,2549
+2026-08-17,Central,RTD Tea,Hypermarket,0,89.3,22625.0,1131
+2026-08-17,Central,RTD Tea,Online,0,94.1,12277.0,614
+2026-08-17,Central,RTD Tea,Traditional,0,93.4,29314.0,1466
+2026-08-17,Central,Coffee,Convenience,0,90.6,42677.0,1707
+2026-08-17,Central,Coffee,Hypermarket,0,91.9,17615.0,705
+2026-08-17,Central,Coffee,Online,0,91.0,9177.0,367
+2026-08-17,Central,Coffee,Traditional,0,91.4,21051.0,842
+2026-08-17,Central,Energy Drinks,Convenience,0,89.7,32907.0,2194
+2026-08-17,Central,Energy Drinks,Hypermarket,0,95.4,15233.0,1016
+2026-08-17,Central,Energy Drinks,Online,0,93.1,6832.0,455
+2026-08-17,Central,Energy Drinks,Traditional,0,94.2,19318.0,1288
+2026-08-17,Central,Water,Convenience,0,89.4,26190.0,2619
+2026-08-17,Central,Water,Hypermarket,0,91.0,11441.0,1144
+2026-08-17,Central,Water,Online,0,89.0,5810.0,581
+2026-08-17,Central,Water,Traditional,0,90.4,13322.0,1332
+2026-08-17,North,RTD Tea,Convenience,0,90.7,41531.0,2077
+2026-08-17,North,RTD Tea,Hypermarket,0,93.5,17732.0,887
+2026-08-17,North,RTD Tea,Online,0,89.0,8610.0,431
+2026-08-17,North,RTD Tea,Traditional,0,96.5,21388.0,1069
+2026-08-17,North,Coffee,Convenience,0,92.4,32691.0,1308
+2026-08-17,North,Coffee,Hypermarket,0,92.0,13344.0,534
+2026-08-17,North,Coffee,Online,0,93.3,7594.0,304
+2026-08-17,North,Coffee,Traditional,0,91.5,18145.0,726
+2026-08-17,North,Energy Drinks,Convenience,0,92.6,26207.0,1747
+2026-08-17,North,Energy Drinks,Hypermarket,0,93.4,11666.0,778
+2026-08-17,North,Energy Drinks,Online,0,92.7,6091.0,406
+2026-08-17,North,Energy Drinks,Traditional,0,92.1,14624.0,975
+2026-08-17,North,Water,Convenience,0,90.4,19498.0,1950
+2026-08-17,North,Water,Hypermarket,0,91.2,9406.0,941
+2026-08-17,North,Water,Online,1,91.9,5497.0,550
+2026-08-17,North,Water,Traditional,0,92.3,11091.0,1109
+2026-08-17,South,RTD Tea,Convenience,1,92.0,43491.0,2175
+2026-08-17,South,RTD Tea,Hypermarket,0,93.0,16850.0,842
+2026-08-17,South,RTD Tea,Online,0,93.1,7923.0,396
+2026-08-17,South,RTD Tea,Traditional,0,93.0,19762.0,988
+2026-08-17,South,Coffee,Convenience,0,91.9,27310.0,1092
+2026-08-17,South,Coffee,Hypermarket,0,93.0,13123.0,525
+2026-08-17,South,Coffee,Online,0,92.6,6585.0,263
+2026-08-17,South,Coffee,Traditional,0,91.4,14907.0,596
+2026-08-17,South,Energy Drinks,Convenience,0,92.3,23216.0,1548
+2026-08-17,South,Energy Drinks,Hypermarket,0,91.7,10929.0,729
+2026-08-17,South,Energy Drinks,Online,0,91.3,5390.0,359
+2026-08-17,South,Energy Drinks,Traditional,0,92.0,13453.0,897
+2026-08-17,South,Water,Convenience,0,90.7,17915.0,1791
+2026-08-17,South,Water,Hypermarket,0,91.6,7950.0,795
+2026-08-17,South,Water,Online,0,90.6,3838.0,384
+2026-08-17,South,Water,Traditional,0,93.6,10387.0,1039
+2026-08-24,Bangkok,RTD Tea,Convenience,0,93.6,83023.0,4151
+2026-08-24,Bangkok,RTD Tea,Hypermarket,0,92.7,37002.0,1850
+2026-08-24,Bangkok,RTD Tea,Online,0,90.4,18339.0,917
+2026-08-24,Bangkok,RTD Tea,Traditional,0,91.6,46819.0,2341
+2026-08-24,Bangkok,Coffee,Convenience,0,90.4,63093.0,2524
+2026-08-24,Bangkok,Coffee,Hypermarket,0,89.8,29334.0,1173
+2026-08-24,Bangkok,Coffee,Online,0,92.2,14370.0,575
+2026-08-24,Bangkok,Coffee,Traditional,0,92.0,34951.0,1398
+2026-08-24,Bangkok,Energy Drinks,Convenience,0,91.2,52622.0,3508
+2026-08-24,Bangkok,Energy Drinks,Hypermarket,0,93.6,24143.0,1610
+2026-08-24,Bangkok,Energy Drinks,Online,0,92.2,11879.0,792
+2026-08-24,Bangkok,Energy Drinks,Traditional,0,90.8,30369.0,2025
+2026-08-24,Bangkok,Water,Convenience,0,94.4,39095.0,3909
+2026-08-24,Bangkok,Water,Hypermarket,0,90.4,18894.0,1889
+2026-08-24,Bangkok,Water,Online,0,93.1,9468.0,947
+2026-08-24,Bangkok,Water,Traditional,1,93.0,25635.0,2563
+2026-08-24,Central,RTD Tea,Convenience,0,89.5,50732.0,2537
+2026-08-24,Central,RTD Tea,Hypermarket,0,90.8,23233.0,1162
+2026-08-24,Central,RTD Tea,Online,0,91.2,10971.0,549
+2026-08-24,Central,RTD Tea,Traditional,0,91.7,30344.0,1517
+2026-08-24,Central,Coffee,Convenience,0,92.6,39028.0,1561
+2026-08-24,Central,Coffee,Hypermarket,0,92.6,17567.0,703
+2026-08-24,Central,Coffee,Online,0,91.2,9287.0,371
+2026-08-24,Central,Coffee,Traditional,0,92.9,21743.0,870
+2026-08-24,Central,Energy Drinks,Convenience,0,92.6,34022.0,2268
+2026-08-24,Central,Energy Drinks,Hypermarket,1,91.4,18879.0,1259
+2026-08-24,Central,Energy Drinks,Online,0,92.5,7406.0,494
+2026-08-24,Central,Energy Drinks,Traditional,0,91.7,18224.0,1215
+2026-08-24,Central,Water,Convenience,0,92.6,24711.0,2471
+2026-08-24,Central,Water,Hypermarket,0,93.6,11263.0,1126
+2026-08-24,Central,Water,Online,0,90.9,5802.0,580
+2026-08-24,Central,Water,Traditional,0,90.8,13950.0,1395
+2026-08-24,North,RTD Tea,Convenience,0,92.4,41351.0,2068
+2026-08-24,North,RTD Tea,Hypermarket,0,91.6,17742.0,887
+2026-08-24,North,RTD Tea,Online,0,88.9,8877.0,444
+2026-08-24,North,RTD Tea,Traditional,0,94.0,23781.0,1189
+2026-08-24,North,Coffee,Convenience,0,93.2,31309.0,1252
+2026-08-24,North,Coffee,Hypermarket,0,91.7,14532.0,581
+2026-08-24,North,Coffee,Online,1,91.1,9031.0,361
+2026-08-24,North,Coffee,Traditional,0,91.9,19318.0,773
+2026-08-24,North,Energy Drinks,Convenience,0,90.2,25521.0,1701
+2026-08-24,North,Energy Drinks,Hypermarket,0,90.6,11883.0,792
+2026-08-24,North,Energy Drinks,Online,0,91.9,6203.0,414
+2026-08-24,North,Energy Drinks,Traditional,0,92.4,14938.0,996
+2026-08-24,North,Water,Convenience,0,92.2,20623.0,2062
+2026-08-24,North,Water,Hypermarket,0,92.7,8498.0,850
+2026-08-24,North,Water,Online,0,94.6,4514.0,451
+2026-08-24,North,Water,Traditional,0,94.0,11057.0,1106
+2026-08-24,South,RTD Tea,Convenience,0,91.7,36137.0,1807
+2026-08-24,South,RTD Tea,Hypermarket,0,93.8,16071.0,804
+2026-08-24,South,RTD Tea,Online,0,89.0,7497.0,375
+2026-08-24,South,RTD Tea,Traditional,0,93.0,18810.0,940
+2026-08-24,South,Coffee,Convenience,0,92.7,25828.0,1033
+2026-08-24,South,Coffee,Hypermarket,0,91.6,12542.0,502
+2026-08-24,South,Coffee,Online,0,88.6,6215.0,249
+2026-08-24,South,Coffee,Traditional,0,93.0,15461.0,618
+2026-08-24,South,Energy Drinks,Convenience,0,92.9,23038.0,1536
+2026-08-24,South,Energy Drinks,Hypermarket,0,93.8,10622.0,708
+2026-08-24,South,Energy Drinks,Online,0,91.1,5418.0,361
+2026-08-24,South,Energy Drinks,Traditional,0,90.5,13031.0,869
+2026-08-24,South,Water,Convenience,0,91.2,17708.0,1771
+2026-08-24,South,Water,Hypermarket,0,91.5,7882.0,788
+2026-08-24,South,Water,Online,0,92.1,4101.0,410
+2026-08-24,South,Water,Traditional,0,92.7,9600.0,960
+2026-08-31,Bangkok,RTD Tea,Convenience,0,91.8,75989.0,3799
+2026-08-31,Bangkok,RTD Tea,Hypermarket,0,93.4,34367.0,1718
+2026-08-31,Bangkok,RTD Tea,Online,0,89.9,18136.0,907
+2026-08-31,Bangkok,RTD Tea,Traditional,0,92.2,42742.0,2137
+2026-08-31,Bangkok,Coffee,Convenience,0,91.8,62389.0,2496
+2026-08-31,Bangkok,Coffee,Hypermarket,0,94.2,27572.0,1103
+2026-08-31,Bangkok,Coffee,Online,0,92.1,14100.0,564
+2026-08-31,Bangkok,Coffee,Traditional,0,88.8,34340.0,1374
+2026-08-31,Bangkok,Energy Drinks,Convenience,0,91.5,53009.0,3534
+2026-08-31,Bangkok,Energy Drinks,Hypermarket,0,90.4,22815.0,1521
+2026-08-31,Bangkok,Energy Drinks,Online,0,94.7,12500.0,833
+2026-08-31,Bangkok,Energy Drinks,Traditional,0,92.7,31686.0,2112
+2026-08-31,Bangkok,Water,Convenience,1,92.3,51151.0,5115
+2026-08-31,Bangkok,Water,Hypermarket,0,90.8,18070.0,1807
+2026-08-31,Bangkok,Water,Online,0,90.6,8801.0,880
+2026-08-31,Bangkok,Water,Traditional,0,91.8,22902.0,2290
+2026-08-31,Central,RTD Tea,Convenience,0,92.2,47335.0,2367
+2026-08-31,Central,RTD Tea,Hypermarket,0,92.5,20878.0,1044
+2026-08-31,Central,RTD Tea,Online,0,91.0,10785.0,539
+2026-08-31,Central,RTD Tea,Traditional,0,91.0,26910.0,1345
+2026-08-31,Central,Coffee,Convenience,0,92.1,44026.0,1761
+2026-08-31,Central,Coffee,Hypermarket,0,91.9,17473.0,699
+2026-08-31,Central,Coffee,Online,0,91.4,7955.0,318
+2026-08-31,Central,Coffee,Traditional,0,90.3,21998.0,880
+2026-08-31,Central,Energy Drinks,Convenience,0,92.0,31968.0,2131
+2026-08-31,Central,Energy Drinks,Hypermarket,1,93.2,19189.0,1279
+2026-08-31,Central,Energy Drinks,Online,0,92.7,7317.0,488
+2026-08-31,Central,Energy Drinks,Traditional,0,92.2,19023.0,1268
+2026-08-31,Central,Water,Convenience,0,91.8,25279.0,2528
+2026-08-31,Central,Water,Hypermarket,0,90.8,11901.0,1190
+2026-08-31,Central,Water,Online,1,93.1,7018.0,702
+2026-08-31,Central,Water,Traditional,0,88.7,15058.0,1506
+2026-08-31,North,RTD Tea,Convenience,0,90.1,40301.0,2015
+2026-08-31,North,RTD Tea,Hypermarket,0,92.7,16946.0,847
+2026-08-31,North,RTD Tea,Online,0,93.9,8412.0,421
+2026-08-31,North,RTD Tea,Traditional,0,91.5,24194.0,1210
+2026-08-31,North,Coffee,Convenience,0,93.9,30884.0,1235
+2026-08-31,North,Coffee,Hypermarket,0,93.5,14456.0,578
+2026-08-31,North,Coffee,Online,0,92.9,7233.0,289
+2026-08-31,North,Coffee,Traditional,0,92.3,17821.0,713
+2026-08-31,North,Energy Drinks,Convenience,1,91.1,32516.0,2168
+2026-08-31,North,Energy Drinks,Hypermarket,0,90.0,11858.0,791
+2026-08-31,North,Energy Drinks,Online,0,92.1,5919.0,395
+2026-08-31,North,Energy Drinks,Traditional,0,93.2,15991.0,1066
+2026-08-31,North,Water,Convenience,0,89.9,21059.0,2106
+2026-08-31,North,Water,Hypermarket,0,91.9,8697.0,870
+2026-08-31,North,Water,Online,0,94.0,4550.0,455
+2026-08-31,North,Water,Traditional,0,90.5,10952.0,1095
+2026-08-31,South,RTD Tea,Convenience,0,91.3,35893.0,1795
+2026-08-31,South,RTD Tea,Hypermarket,0,90.4,15587.0,779
+2026-08-31,South,RTD Tea,Online,0,90.8,7918.0,396
+2026-08-31,South,RTD Tea,Traditional,0,89.8,18684.0,934
+2026-08-31,South,Coffee,Convenience,0,92.4,28343.0,1134
+2026-08-31,South,Coffee,Hypermarket,0,91.4,12566.0,503
+2026-08-31,South,Coffee,Online,0,90.3,6171.0,247
+2026-08-31,South,Coffee,Traditional,0,90.4,16073.0,643
+2026-08-31,South,Energy Drinks,Convenience,0,90.7,23390.0,1559
+2026-08-31,South,Energy Drinks,Hypermarket,0,92.9,10667.0,711
+2026-08-31,South,Energy Drinks,Online,0,89.9,5408.0,361
+2026-08-31,South,Energy Drinks,Traditional,1,92.6,16453.0,1097
+2026-08-31,South,Water,Convenience,0,90.2,18295.0,1830
+2026-08-31,South,Water,Hypermarket,0,93.0,8209.0,821
+2026-08-31,South,Water,Online,0,92.5,3854.0,385
+2026-08-31,South,Water,Traditional,0,92.0,9337.0,934
+2026-09-07,Bangkok,RTD Tea,Convenience,0,92.9,82502.0,4125
+2026-09-07,Bangkok,RTD Tea,Hypermarket,0,89.8,38734.0,1937
+2026-09-07,Bangkok,RTD Tea,Online,0,92.5,17016.0,851
+2026-09-07,Bangkok,RTD Tea,Traditional,0,92.3,42663.0,2133
+2026-09-07,Bangkok,Coffee,Convenience,0,92.2,64180.0,2567
+2026-09-07,Bangkok,Coffee,Hypermarket,0,90.6,27212.0,1088
+2026-09-07,Bangkok,Coffee,Online,0,91.6,13883.0,555
+2026-09-07,Bangkok,Coffee,Traditional,0,92.3,37168.0,1487
+2026-09-07,Bangkok,Energy Drinks,Convenience,0,90.5,53194.0,3546
+2026-09-07,Bangkok,Energy Drinks,Hypermarket,0,91.1,23698.0,1580
+2026-09-07,Bangkok,Energy Drinks,Online,0,92.5,11946.0,796
+2026-09-07,Bangkok,Energy Drinks,Traditional,0,91.6,30664.0,2044
+2026-09-07,Bangkok,Water,Convenience,0,93.3,41272.0,4127
+2026-09-07,Bangkok,Water,Hypermarket,0,91.4,18390.0,1839
+2026-09-07,Bangkok,Water,Online,0,91.9,8221.0,822
+2026-09-07,Bangkok,Water,Traditional,0,90.9,21123.0,2112
+2026-09-07,Central,RTD Tea,Convenience,0,90.9,49173.0,2459
+2026-09-07,Central,RTD Tea,Hypermarket,1,90.9,29271.0,1464
+2026-09-07,Central,RTD Tea,Online,0,93.2,10872.0,544
+2026-09-07,Central,RTD Tea,Traditional,0,90.0,27203.0,1360
+2026-09-07,Central,Coffee,Convenience,1,91.5,48241.0,1930
+2026-09-07,Central,Coffee,Hypermarket,0,94.2,17464.0,699
+2026-09-07,Central,Coffee,Online,0,91.4,9654.0,386
+2026-09-07,Central,Coffee,Traditional,0,92.8,22553.0,902
+2026-09-07,Central,Energy Drinks,Convenience,0,91.7,33540.0,2236
+2026-09-07,Central,Energy Drinks,Hypermarket,0,90.7,14331.0,955
+2026-09-07,Central,Energy Drinks,Online,0,92.4,6780.0,452
+2026-09-07,Central,Energy Drinks,Traditional,0,93.8,18012.0,1201
+2026-09-07,Central,Water,Convenience,0,89.8,25765.0,2577
+2026-09-07,Central,Water,Hypermarket,0,90.1,10951.0,1095
+2026-09-07,Central,Water,Online,0,91.1,5269.0,527
+2026-09-07,Central,Water,Traditional,0,92.3,14764.0,1476
+2026-09-07,North,RTD Tea,Convenience,0,89.6,39425.0,1971
+2026-09-07,North,RTD Tea,Hypermarket,0,92.5,18498.0,925
+2026-09-07,North,RTD Tea,Online,0,90.7,8825.0,441
+2026-09-07,North,RTD Tea,Traditional,0,92.7,21811.0,1091
+2026-09-07,North,Coffee,Convenience,0,93.3,32782.0,1311
+2026-09-07,North,Coffee,Hypermarket,0,91.7,14942.0,598
+2026-09-07,North,Coffee,Online,0,91.2,6836.0,273
+2026-09-07,North,Coffee,Traditional,0,90.7,17183.0,687
+2026-09-07,North,Energy Drinks,Convenience,0,91.3,27304.0,1820
+2026-09-07,North,Energy Drinks,Hypermarket,0,92.0,12513.0,834
+2026-09-07,North,Energy Drinks,Online,1,92.2,7387.0,492
+2026-09-07,North,Energy Drinks,Traditional,0,92.8,14320.0,955
+2026-09-07,North,Water,Convenience,0,94.3,20864.0,2086
+2026-09-07,North,Water,Hypermarket,0,89.6,8719.0,872
+2026-09-07,North,Water,Online,0,93.2,4404.0,440
+2026-09-07,North,Water,Traditional,0,94.2,10798.0,1080
+2026-09-07,South,RTD Tea,Convenience,0,93.3,33109.0,1655
+2026-09-07,South,RTD Tea,Hypermarket,0,91.1,14948.0,747
+2026-09-07,South,RTD Tea,Online,0,89.7,7889.0,394
+2026-09-07,South,RTD Tea,Traditional,0,92.4,18597.0,930
+2026-09-07,South,Coffee,Convenience,0,91.6,25978.0,1039
+2026-09-07,South,Coffee,Hypermarket,0,92.6,12362.0,494
+2026-09-07,South,Coffee,Online,0,91.8,6305.0,252
+2026-09-07,South,Coffee,Traditional,0,90.7,15735.0,629
+2026-09-07,South,Energy Drinks,Convenience,0,92.1,24628.0,1642
+2026-09-07,South,Energy Drinks,Hypermarket,0,94.1,10346.0,690
+2026-09-07,South,Energy Drinks,Online,0,93.1,5388.0,359
+2026-09-07,South,Energy Drinks,Traditional,0,93.7,12923.0,862
+2026-09-07,South,Water,Convenience,0,91.3,17442.0,1744
+2026-09-07,South,Water,Hypermarket,1,91.2,9722.0,972
+2026-09-07,South,Water,Online,0,92.4,4231.0,423
+2026-09-07,South,Water,Traditional,0,90.3,9487.0,949
+2026-09-14,Bangkok,RTD Tea,Convenience,0,90.2,81303.0,4065
+2026-09-14,Bangkok,RTD Tea,Hypermarket,0,90.4,35001.0,1750
+2026-09-14,Bangkok,RTD Tea,Online,1,91.4,21799.0,1090
+2026-09-14,Bangkok,RTD Tea,Traditional,0,92.7,45013.0,2251
+2026-09-14,Bangkok,Coffee,Convenience,0,90.5,63547.0,2542
+2026-09-14,Bangkok,Coffee,Hypermarket,0,93.5,28905.0,1156
+2026-09-14,Bangkok,Coffee,Online,0,93.9,13359.0,534
+2026-09-14,Bangkok,Coffee,Traditional,0,92.3,33807.0,1352
+2026-09-14,Bangkok,Energy Drinks,Convenience,0,91.5,53013.0,3534
+2026-09-14,Bangkok,Energy Drinks,Hypermarket,0,92.8,22283.0,1486
+2026-09-14,Bangkok,Energy Drinks,Online,0,92.0,10923.0,728
+2026-09-14,Bangkok,Energy Drinks,Traditional,0,90.1,26579.0,1772
+2026-09-14,Bangkok,Water,Convenience,0,91.6,41215.0,4122
+2026-09-14,Bangkok,Water,Hypermarket,0,94.1,18691.0,1869
+2026-09-14,Bangkok,Water,Online,0,93.9,8966.0,897
+2026-09-14,Bangkok,Water,Traditional,0,92.9,22953.0,2295
+2026-09-14,Central,RTD Tea,Convenience,0,91.6,46668.0,2333
+2026-09-14,Central,RTD Tea,Hypermarket,0,92.5,20973.0,1049
+2026-09-14,Central,RTD Tea,Online,0,93.0,11007.0,550
+2026-09-14,Central,RTD Tea,Traditional,0,93.1,26025.0,1301
+2026-09-14,Central,Coffee,Convenience,0,92.7,40807.0,1632
+2026-09-14,Central,Coffee,Hypermarket,0,89.1,17457.0,698
+2026-09-14,Central,Coffee,Online,0,93.8,9335.0,373
+2026-09-14,Central,Coffee,Traditional,0,91.4,20967.0,839
+2026-09-14,Central,Energy Drinks,Convenience,1,90.0,43394.0,2893
+2026-09-14,Central,Energy Drinks,Hypermarket,0,92.7,13474.0,898
+2026-09-14,Central,Energy Drinks,Online,0,93.1,6957.0,464
+2026-09-14,Central,Energy Drinks,Traditional,0,91.8,19072.0,1271
+2026-09-14,Central,Water,Convenience,0,92.4,24439.0,2444
+2026-09-14,Central,Water,Hypermarket,0,91.8,11373.0,1137
+2026-09-14,Central,Water,Online,0,93.5,5156.0,516
+2026-09-14,Central,Water,Traditional,0,91.7,14434.0,1443
+2026-09-14,North,RTD Tea,Convenience,0,93.2,42147.0,2107
+2026-09-14,North,RTD Tea,Hypermarket,0,92.1,17567.0,878
+2026-09-14,North,RTD Tea,Online,0,89.6,8783.0,439
+2026-09-14,North,RTD Tea,Traditional,0,90.8,21937.0,1097
+2026-09-14,North,Coffee,Convenience,0,94.0,32060.0,1282
+2026-09-14,North,Coffee,Hypermarket,1,90.7,16693.0,668
+2026-09-14,North,Coffee,Online,0,89.5,7063.0,283
+2026-09-14,North,Coffee,Traditional,0,91.5,17677.0,707
+2026-09-14,North,Energy Drinks,Convenience,0,94.7,27190.0,1813
+2026-09-14,North,Energy Drinks,Hypermarket,0,93.4,11165.0,744
+2026-09-14,North,Energy Drinks,Online,0,90.1,5702.0,380
+2026-09-14,North,Energy Drinks,Traditional,0,91.1,14361.0,957
+2026-09-14,North,Water,Convenience,0,91.5,21029.0,2103
+2026-09-14,North,Water,Hypermarket,0,90.1,9044.0,904
+2026-09-14,North,Water,Online,0,91.4,4618.0,462
+2026-09-14,North,Water,Traditional,0,91.2,10740.0,1074
+2026-09-14,South,RTD Tea,Convenience,0,91.1,34995.0,1750
+2026-09-14,South,RTD Tea,Hypermarket,0,93.4,15123.0,756
+2026-09-14,South,RTD Tea,Online,0,93.0,7178.0,359
+2026-09-14,South,RTD Tea,Traditional,0,91.5,18483.0,924
+2026-09-14,South,Coffee,Convenience,1,92.4,32179.0,1287
+2026-09-14,South,Coffee,Hypermarket,0,91.0,12282.0,491
+2026-09-14,South,Coffee,Online,0,93.5,6046.0,242
+2026-09-14,South,Coffee,Traditional,0,91.4,14891.0,596
+2026-09-14,South,Energy Drinks,Convenience,0,93.6,23374.0,1558
+2026-09-14,South,Energy Drinks,Hypermarket,0,93.4,10015.0,668
+2026-09-14,South,Energy Drinks,Online,0,91.9,4971.0,331
+2026-09-14,South,Energy Drinks,Traditional,0,89.7,13210.0,881
+2026-09-14,South,Water,Convenience,0,92.5,18334.0,1833
+2026-09-14,South,Water,Hypermarket,1,91.0,9646.0,965
+2026-09-14,South,Water,Online,1,90.2,4617.0,462
+2026-09-14,South,Water,Traditional,1,92.7,11228.0,1123
+2026-09-21,Bangkok,RTD Tea,Convenience,0,92.6,79634.0,3982
+2026-09-21,Bangkok,RTD Tea,Hypermarket,0,93.4,33545.0,1677
+2026-09-21,Bangkok,RTD Tea,Online,0,94.2,16197.0,810
+2026-09-21,Bangkok,RTD Tea,Traditional,0,92.3,44432.0,2222
+2026-09-21,Bangkok,Coffee,Convenience,0,91.4,59290.0,2372
+2026-09-21,Bangkok,Coffee,Hypermarket,0,92.7,27155.0,1086
+2026-09-21,Bangkok,Coffee,Online,0,91.2,13938.0,558
+2026-09-21,Bangkok,Coffee,Traditional,0,91.7,34948.0,1398
+2026-09-21,Bangkok,Energy Drinks,Convenience,0,87.8,54114.0,3608
+2026-09-21,Bangkok,Energy Drinks,Hypermarket,0,89.8,22862.0,1524
+2026-09-21,Bangkok,Energy Drinks,Online,0,93.3,12039.0,803
+2026-09-21,Bangkok,Energy Drinks,Traditional,0,91.8,29825.0,1988
+2026-09-21,Bangkok,Water,Convenience,0,91.2,41491.0,4149
+2026-09-21,Bangkok,Water,Hypermarket,0,93.3,17336.0,1734
+2026-09-21,Bangkok,Water,Online,0,90.3,8940.0,894
+2026-09-21,Bangkok,Water,Traditional,0,90.4,22645.0,2265
+2026-09-21,Central,RTD Tea,Convenience,0,92.1,46356.0,2318
+2026-09-21,Central,RTD Tea,Hypermarket,0,92.7,21984.0,1099
+2026-09-21,Central,RTD Tea,Online,0,92.3,11615.0,581
+2026-09-21,Central,RTD Tea,Traditional,1,89.7,34039.0,1702
+2026-09-21,Central,Coffee,Convenience,0,92.7,38550.0,1542
+2026-09-21,Central,Coffee,Hypermarket,0,92.0,17839.0,714
+2026-09-21,Central,Coffee,Online,0,90.5,8939.0,358
+2026-09-21,Central,Coffee,Traditional,0,92.4,23452.0,938
+2026-09-21,Central,Energy Drinks,Convenience,0,92.2,32287.0,2152
+2026-09-21,Central,Energy Drinks,Hypermarket,0,91.7,13834.0,922
+2026-09-21,Central,Energy Drinks,Online,0,93.9,7305.0,487
+2026-09-21,Central,Energy Drinks,Traditional,0,92.0,18446.0,1230
+2026-09-21,Central,Water,Convenience,0,92.9,23588.0,2359
+2026-09-21,Central,Water,Hypermarket,0,90.4,11091.0,1109
+2026-09-21,Central,Water,Online,0,92.0,5861.0,586
+2026-09-21,Central,Water,Traditional,0,92.8,13782.0,1378
+2026-09-21,North,RTD Tea,Convenience,0,90.6,38185.0,1909
+2026-09-21,North,RTD Tea,Hypermarket,0,89.6,17023.0,851
+2026-09-21,North,RTD Tea,Online,0,91.0,8496.0,425
+2026-09-21,North,RTD Tea,Traditional,0,92.1,21693.0,1085
+2026-09-21,North,Coffee,Convenience,0,91.6,33636.0,1345
+2026-09-21,North,Coffee,Hypermarket,1,89.0,17502.0,700
+2026-09-21,North,Coffee,Online,0,92.1,6531.0,261
+2026-09-21,North,Coffee,Traditional,0,91.8,17393.0,696
+2026-09-21,North,Energy Drinks,Convenience,0,92.5,26341.0,1756
+2026-09-21,North,Energy Drinks,Hypermarket,0,91.2,11170.0,745
+2026-09-21,North,Energy Drinks,Online,0,90.5,5964.0,398
+2026-09-21,North,Energy Drinks,Traditional,0,91.7,14542.0,969
+2026-09-21,North,Water,Convenience,0,92.5,19780.0,1978
+2026-09-21,North,Water,Hypermarket,0,90.7,8783.0,878
+2026-09-21,North,Water,Online,0,92.1,4355.0,435
+2026-09-21,North,Water,Traditional,0,91.8,11600.0,1160
+2026-09-21,South,RTD Tea,Convenience,0,92.7,35278.0,1764
+2026-09-21,South,RTD Tea,Hypermarket,0,89.9,15891.0,795
+2026-09-21,South,RTD Tea,Online,0,92.7,7830.0,391
+2026-09-21,South,RTD Tea,Traditional,0,91.8,19462.0,973
+2026-09-21,South,Coffee,Convenience,0,92.3,26433.0,1057
+2026-09-21,South,Coffee,Hypermarket,0,92.7,12036.0,481
+2026-09-21,South,Coffee,Online,0,92.0,5557.0,222
+2026-09-21,South,Coffee,Traditional,0,92.9,15643.0,626
+2026-09-21,South,Energy Drinks,Convenience,0,90.2,22920.0,1528
+2026-09-21,South,Energy Drinks,Hypermarket,0,90.7,10334.0,689
+2026-09-21,South,Energy Drinks,Online,0,92.7,4930.0,329
+2026-09-21,South,Energy Drinks,Traditional,0,91.9,12514.0,834
+2026-09-21,South,Water,Convenience,0,94.2,18432.0,1843
+2026-09-21,South,Water,Hypermarket,0,93.5,8193.0,819
+2026-09-21,South,Water,Online,1,92.3,4974.0,497
+2026-09-21,South,Water,Traditional,0,91.2,9354.0,935
+2026-09-28,Bangkok,RTD Tea,Convenience,0,91.0,81644.0,4082
+2026-09-28,Bangkok,RTD Tea,Hypermarket,1,94.0,46059.0,2303
+2026-09-28,Bangkok,RTD Tea,Online,0,93.4,17334.0,867
+2026-09-28,Bangkok,RTD Tea,Traditional,0,92.6,43941.0,2197
+2026-09-28,Bangkok,Coffee,Convenience,0,91.1,63522.0,2541
+2026-09-28,Bangkok,Coffee,Hypermarket,0,91.7,28296.0,1132
+2026-09-28,Bangkok,Coffee,Online,0,92.7,13296.0,532
+2026-09-28,Bangkok,Coffee,Traditional,0,92.6,35804.0,1432
+2026-09-28,Bangkok,Energy Drinks,Convenience,0,96.2,52387.0,3492
+2026-09-28,Bangkok,Energy Drinks,Hypermarket,0,90.8,24773.0,1652
+2026-09-28,Bangkok,Energy Drinks,Online,0,93.3,11322.0,755
+2026-09-28,Bangkok,Energy Drinks,Traditional,0,91.4,30411.0,2027
+2026-09-28,Bangkok,Water,Convenience,0,90.7,40334.0,4033
+2026-09-28,Bangkok,Water,Hypermarket,0,90.6,18140.0,1814
+2026-09-28,Bangkok,Water,Online,0,93.0,8679.0,868
+2026-09-28,Bangkok,Water,Traditional,0,92.3,22564.0,2256
+2026-09-28,Central,RTD Tea,Convenience,0,91.7,51090.0,2555
+2026-09-28,Central,RTD Tea,Hypermarket,0,91.9,21394.0,1070
+2026-09-28,Central,RTD Tea,Online,0,91.1,11304.0,565
+2026-09-28,Central,RTD Tea,Traditional,0,92.4,29008.0,1450
+2026-09-28,Central,Coffee,Convenience,0,91.4,38695.0,1548
+2026-09-28,Central,Coffee,Hypermarket,0,90.2,18717.0,749
+2026-09-28,Central,Coffee,Online,0,92.4,8875.0,355
+2026-09-28,Central,Coffee,Traditional,0,95.3,22788.0,912
+2026-09-28,Central,Energy Drinks,Convenience,0,90.7,33702.0,2247
+2026-09-28,Central,Energy Drinks,Hypermarket,1,92.0,18519.0,1235
+2026-09-28,Central,Energy Drinks,Online,0,92.9,7805.0,520
+2026-09-28,Central,Energy Drinks,Traditional,0,92.3,17042.0,1136
+2026-09-28,Central,Water,Convenience,0,93.5,24638.0,2464
+2026-09-28,Central,Water,Hypermarket,0,92.9,10695.0,1070
+2026-09-28,Central,Water,Online,0,90.4,5325.0,532
+2026-09-28,Central,Water,Traditional,0,89.9,13793.0,1379
+2026-09-28,North,RTD Tea,Convenience,1,90.1,51384.0,2569
+2026-09-28,North,RTD Tea,Hypermarket,1,92.8,22247.0,1112
+2026-09-28,North,RTD Tea,Online,0,91.2,8262.0,413
+2026-09-28,North,RTD Tea,Traditional,0,90.9,23434.0,1172
+2026-09-28,North,Coffee,Convenience,1,90.1,40500.0,1620
+2026-09-28,North,Coffee,Hypermarket,0,91.5,14222.0,569
+2026-09-28,North,Coffee,Online,0,91.2,6918.0,277
+2026-09-28,North,Coffee,Traditional,0,90.6,17597.0,704
+2026-09-28,North,Energy Drinks,Convenience,0,91.0,25655.0,1710
+2026-09-28,North,Energy Drinks,Hypermarket,0,93.2,11920.0,795
+2026-09-28,North,Energy Drinks,Online,0,93.0,5925.0,395
+2026-09-28,North,Energy Drinks,Traditional,0,93.6,14220.0,948
+2026-09-28,North,Water,Convenience,0,91.2,19219.0,1922
+2026-09-28,North,Water,Hypermarket,0,93.3,8247.0,825
+2026-09-28,North,Water,Online,0,91.2,4605.0,461
+2026-09-28,North,Water,Traditional,0,91.8,11098.0,1110
+2026-09-28,South,RTD Tea,Convenience,0,92.0,34488.0,1724
+2026-09-28,South,RTD Tea,Hypermarket,0,92.7,14803.0,740
+2026-09-28,South,RTD Tea,Online,0,91.8,7587.0,379
+2026-09-28,South,RTD Tea,Traditional,0,90.2,19055.0,953
+2026-09-28,South,Coffee,Convenience,0,92.8,27048.0,1082
+2026-09-28,South,Coffee,Hypermarket,0,92.5,11505.0,460
+2026-09-28,South,Coffee,Online,0,91.0,6060.0,242
+2026-09-28,South,Coffee,Traditional,1,93.1,19646.0,786
+2026-09-28,South,Energy Drinks,Convenience,0,92.2,22771.0,1518
+2026-09-28,South,Energy Drinks,Hypermarket,0,92.9,10921.0,728
+2026-09-28,South,Energy Drinks,Online,0,91.2,5205.0,347
+2026-09-28,South,Energy Drinks,Traditional,0,92.0,12523.0,835
+2026-09-28,South,Water,Convenience,0,91.2,18072.0,1807
+2026-09-28,South,Water,Hypermarket,1,88.9,9662.0,966
+2026-09-28,South,Water,Online,0,94.8,3891.0,389
+2026-09-28,South,Water,Traditional,0,93.1,9378.0,938
+2026-10-05,Bangkok,RTD Tea,Convenience,0,92.0,76033.0,3802
+2026-10-05,Bangkok,RTD Tea,Hypermarket,0,90.1,37120.0,1856
+2026-10-05,Bangkok,RTD Tea,Online,0,90.6,16478.0,824
+2026-10-05,Bangkok,RTD Tea,Traditional,0,94.0,42113.0,2106
+2026-10-05,Bangkok,Coffee,Convenience,0,92.2,62447.0,2498
+2026-10-05,Bangkok,Coffee,Hypermarket,0,91.6,29482.0,1179
+2026-10-05,Bangkok,Coffee,Online,0,89.4,15087.0,603
+2026-10-05,Bangkok,Coffee,Traditional,0,90.5,34516.0,1381
+2026-10-05,Bangkok,Energy Drinks,Convenience,0,92.1,53807.0,3587
+2026-10-05,Bangkok,Energy Drinks,Hypermarket,0,91.2,22862.0,1524
+2026-10-05,Bangkok,Energy Drinks,Online,0,91.9,12774.0,852
+2026-10-05,Bangkok,Energy Drinks,Traditional,0,93.1,29512.0,1967
+2026-10-05,Bangkok,Water,Convenience,0,93.9,39953.0,3995
+2026-10-05,Bangkok,Water,Hypermarket,0,91.6,18347.0,1835
+2026-10-05,Bangkok,Water,Online,0,93.9,9064.0,906
+2026-10-05,Bangkok,Water,Traditional,0,93.9,23538.0,2354
+2026-10-05,Central,RTD Tea,Convenience,0,92.2,53144.0,2657
+2026-10-05,Central,RTD Tea,Hypermarket,0,90.7,21923.0,1096
+2026-10-05,Central,RTD Tea,Online,0,91.4,10428.0,521
+2026-10-05,Central,RTD Tea,Traditional,0,92.1,27720.0,1386
+2026-10-05,Central,Coffee,Convenience,0,91.2,39271.0,1571
+2026-10-05,Central,Coffee,Hypermarket,0,91.4,17418.0,697
+2026-10-05,Central,Coffee,Online,0,92.0,9182.0,367
+2026-10-05,Central,Coffee,Traditional,0,92.3,20693.0,828
+2026-10-05,Central,Energy Drinks,Convenience,0,91.0,34836.0,2322
+2026-10-05,Central,Energy Drinks,Hypermarket,0,92.7,15751.0,1050
+2026-10-05,Central,Energy Drinks,Online,0,93.0,7174.0,478
+2026-10-05,Central,Energy Drinks,Traditional,0,92.0,18165.0,1211
+2026-10-05,Central,Water,Convenience,1,91.6,29135.0,2914
+2026-10-05,Central,Water,Hypermarket,0,90.4,10767.0,1077
+2026-10-05,Central,Water,Online,0,89.7,5715.0,572
+2026-10-05,Central,Water,Traditional,0,91.6,13247.0,1325
+2026-10-05,North,RTD Tea,Convenience,1,89.4,52315.0,2616
+2026-10-05,North,RTD Tea,Hypermarket,1,91.0,21337.0,1067
+2026-10-05,North,RTD Tea,Online,0,94.1,8412.0,421
+2026-10-05,North,RTD Tea,Traditional,0,89.5,22658.0,1133
+2026-10-05,North,Coffee,Convenience,0,95.2,31338.0,1254
+2026-10-05,North,Coffee,Hypermarket,0,91.0,14444.0,578
+2026-10-05,North,Coffee,Online,0,93.1,7062.0,282
+2026-10-05,North,Coffee,Traditional,0,90.7,18190.0,728
+2026-10-05,North,Energy Drinks,Convenience,0,91.4,27045.0,1803
+2026-10-05,North,Energy Drinks,Hypermarket,0,91.1,11671.0,778
+2026-10-05,North,Energy Drinks,Online,0,91.8,5874.0,392
+2026-10-05,North,Energy Drinks,Traditional,0,90.9,13844.0,923
+2026-10-05,North,Water,Convenience,0,90.6,20369.0,2037
+2026-10-05,North,Water,Hypermarket,0,90.8,9058.0,906
+2026-10-05,North,Water,Online,0,90.9,4314.0,431
+2026-10-05,North,Water,Traditional,0,92.5,10696.0,1070
+2026-10-05,South,RTD Tea,Convenience,0,92.0,36273.0,1814
+2026-10-05,South,RTD Tea,Hypermarket,0,93.3,15720.0,786
+2026-10-05,South,RTD Tea,Online,0,93.5,8001.0,400
+2026-10-05,South,RTD Tea,Traditional,0,94.8,18487.0,924
+2026-10-05,South,Coffee,Convenience,0,91.5,28358.0,1134
+2026-10-05,South,Coffee,Hypermarket,0,91.9,12883.0,515
+2026-10-05,South,Coffee,Online,0,94.0,6781.0,271
+2026-10-05,South,Coffee,Traditional,0,88.3,15040.0,602
+2026-10-05,South,Energy Drinks,Convenience,0,92.1,23286.0,1552
+2026-10-05,South,Energy Drinks,Hypermarket,0,90.3,10206.0,680
+2026-10-05,South,Energy Drinks,Online,0,88.2,5348.0,357
+2026-10-05,South,Energy Drinks,Traditional,0,92.0,13035.0,869
+2026-10-05,South,Water,Convenience,0,91.9,18095.0,1810
+2026-10-05,South,Water,Hypermarket,0,92.7,7650.0,765
+2026-10-05,South,Water,Online,0,93.9,3945.0,394
+2026-10-05,South,Water,Traditional,0,88.8,9340.0,934
+2026-10-12,Bangkok,RTD Tea,Convenience,0,93.8,80271.0,4014
+2026-10-12,Bangkok,RTD Tea,Hypermarket,0,91.6,38996.0,1950
+2026-10-12,Bangkok,RTD Tea,Online,0,90.0,17618.0,881
+2026-10-12,Bangkok,RTD Tea,Traditional,0,89.5,44572.0,2229
+2026-10-12,Bangkok,Coffee,Convenience,0,94.3,63195.0,2528
+2026-10-12,Bangkok,Coffee,Hypermarket,0,92.3,29174.0,1167
+2026-10-12,Bangkok,Coffee,Online,0,89.3,15053.0,602
+2026-10-12,Bangkok,Coffee,Traditional,0,94.4,35375.0,1415
+2026-10-12,Bangkok,Energy Drinks,Convenience,0,91.1,54166.0,3611
+2026-10-12,Bangkok,Energy Drinks,Hypermarket,0,93.5,23184.0,1546
+2026-10-12,Bangkok,Energy Drinks,Online,0,91.0,11142.0,743
+2026-10-12,Bangkok,Energy Drinks,Traditional,0,94.1,30504.0,2034
+2026-10-12,Bangkok,Water,Convenience,0,93.3,40914.0,4091
+2026-10-12,Bangkok,Water,Hypermarket,0,88.3,18420.0,1842
+2026-10-12,Bangkok,Water,Online,0,92.7,8247.0,825
+2026-10-12,Bangkok,Water,Traditional,0,93.5,22840.0,2284
+2026-10-12,Central,RTD Tea,Convenience,0,91.6,50584.0,2529
+2026-10-12,Central,RTD Tea,Hypermarket,0,91.5,21374.0,1069
+2026-10-12,Central,RTD Tea,Online,0,91.4,11487.0,574
+2026-10-12,Central,RTD Tea,Traditional,0,90.8,29691.0,1485
+2026-10-12,Central,Coffee,Convenience,0,92.7,41129.0,1645
+2026-10-12,Central,Coffee,Hypermarket,0,88.7,18223.0,729
+2026-10-12,Central,Coffee,Online,0,94.1,7985.0,319
+2026-10-12,Central,Coffee,Traditional,0,91.9,21516.0,861
+2026-10-12,Central,Energy Drinks,Convenience,0,91.0,34832.0,2322
+2026-10-12,Central,Energy Drinks,Hypermarket,0,89.8,14173.0,945
+2026-10-12,Central,Energy Drinks,Online,1,92.1,9589.0,639
+2026-10-12,Central,Energy Drinks,Traditional,0,93.4,17286.0,1152
+2026-10-12,Central,Water,Convenience,0,91.5,25359.0,2536
+2026-10-12,Central,Water,Hypermarket,0,90.5,11255.0,1125
+2026-10-12,Central,Water,Online,0,91.8,5373.0,537
+2026-10-12,Central,Water,Traditional,0,94.9,13813.0,1381
+2026-10-12,North,RTD Tea,Convenience,0,93.8,41561.0,2078
+2026-10-12,North,RTD Tea,Hypermarket,0,93.4,18306.0,915
+2026-10-12,North,RTD Tea,Online,0,93.5,8656.0,433
+2026-10-12,North,RTD Tea,Traditional,1,91.2,28509.0,1425
+2026-10-12,North,Coffee,Convenience,0,92.6,30163.0,1207
+2026-10-12,North,Coffee,Hypermarket,0,91.5,13955.0,558
+2026-10-12,North,Coffee,Online,0,91.7,6948.0,278
+2026-10-12,North,Coffee,Traditional,0,93.7,17087.0,683
+2026-10-12,North,Energy Drinks,Convenience,0,90.8,27625.0,1842
+2026-10-12,North,Energy Drinks,Hypermarket,0,92.8,12362.0,824
+2026-10-12,North,Energy Drinks,Online,0,93.8,6049.0,403
+2026-10-12,North,Energy Drinks,Traditional,0,93.9,15459.0,1031
+2026-10-12,North,Water,Convenience,0,93.2,19985.0,1999
+2026-10-12,North,Water,Hypermarket,0,93.6,9306.0,931
+2026-10-12,North,Water,Online,0,93.4,4472.0,447
+2026-10-12,North,Water,Traditional,0,92.4,11562.0,1156
+2026-10-12,South,RTD Tea,Convenience,0,93.3,32962.0,1648
+2026-10-12,South,RTD Tea,Hypermarket,0,92.1,14807.0,740
+2026-10-12,South,RTD Tea,Online,0,90.0,8028.0,401
+2026-10-12,South,RTD Tea,Traditional,0,91.3,20090.0,1005
+2026-10-12,South,Coffee,Convenience,0,93.0,26137.0,1045
+2026-10-12,South,Coffee,Hypermarket,1,92.2,15797.0,632
+2026-10-12,South,Coffee,Online,0,93.7,6206.0,248
+2026-10-12,South,Coffee,Traditional,0,94.1,15459.0,618
+2026-10-12,South,Energy Drinks,Convenience,0,92.4,23748.0,1583
+2026-10-12,South,Energy Drinks,Hypermarket,0,93.2,10843.0,723
+2026-10-12,South,Energy Drinks,Online,0,93.2,5259.0,351
+2026-10-12,South,Energy Drinks,Traditional,0,92.6,13601.0,907
+2026-10-12,South,Water,Convenience,0,89.4,17595.0,1759
+2026-10-12,South,Water,Hypermarket,1,94.9,9681.0,968
+2026-10-12,South,Water,Online,0,91.1,3917.0,392
+2026-10-12,South,Water,Traditional,0,90.7,9674.0,967
+2026-10-19,Bangkok,RTD Tea,Convenience,0,94.0,76378.0,3819
+2026-10-19,Bangkok,RTD Tea,Hypermarket,0,91.0,33649.0,1682
+2026-10-19,Bangkok,RTD Tea,Online,0,89.0,18804.0,940
+2026-10-19,Bangkok,RTD Tea,Traditional,0,92.2,48419.0,2421
+2026-10-19,Bangkok,Coffee,Convenience,0,90.0,66631.0,2665
+2026-10-19,Bangkok,Coffee,Hypermarket,1,91.2,35163.0,1407
+2026-10-19,Bangkok,Coffee,Online,0,92.2,14907.0,596
+2026-10-19,Bangkok,Coffee,Traditional,0,92.3,36866.0,1475
+2026-10-19,Bangkok,Energy Drinks,Convenience,0,91.2,53995.0,3600
+2026-10-19,Bangkok,Energy Drinks,Hypermarket,0,91.1,23347.0,1556
+2026-10-19,Bangkok,Energy Drinks,Online,0,89.5,10935.0,729
+2026-10-19,Bangkok,Energy Drinks,Traditional,0,92.2,31058.0,2071
+2026-10-19,Bangkok,Water,Convenience,0,91.8,41060.0,4106
+2026-10-19,Bangkok,Water,Hypermarket,0,91.9,17752.0,1775
+2026-10-19,Bangkok,Water,Online,0,91.6,8724.0,872
+2026-10-19,Bangkok,Water,Traditional,0,92.7,22007.0,2201
+2026-10-19,Central,RTD Tea,Convenience,0,94.1,49376.0,2469
+2026-10-19,Central,RTD Tea,Hypermarket,0,93.4,23669.0,1183
+2026-10-19,Central,RTD Tea,Online,0,94.4,11124.0,556
+2026-10-19,Central,RTD Tea,Traditional,0,91.6,27366.0,1368
+2026-10-19,Central,Coffee,Convenience,0,88.6,40398.0,1616
+2026-10-19,Central,Coffee,Hypermarket,0,90.7,17560.0,702
+2026-10-19,Central,Coffee,Online,0,92.6,8668.0,347
+2026-10-19,Central,Coffee,Traditional,0,90.9,21872.0,875
+2026-10-19,Central,Energy Drinks,Convenience,1,91.7,42882.0,2859
+2026-10-19,Central,Energy Drinks,Hypermarket,0,91.0,14749.0,983
+2026-10-19,Central,Energy Drinks,Online,0,91.5,7401.0,493
+2026-10-19,Central,Energy Drinks,Traditional,0,91.0,18561.0,1237
+2026-10-19,Central,Water,Convenience,0,92.7,24824.0,2482
+2026-10-19,Central,Water,Hypermarket,0,91.2,10910.0,1091
+2026-10-19,Central,Water,Online,0,92.2,5513.0,551
+2026-10-19,Central,Water,Traditional,0,94.1,14384.0,1438
+2026-10-19,North,RTD Tea,Convenience,0,93.4,40527.0,2026
+2026-10-19,North,RTD Tea,Hypermarket,0,92.2,19627.0,981
+2026-10-19,North,RTD Tea,Online,1,93.6,10946.0,547
+2026-10-19,North,RTD Tea,Traditional,0,95.3,22600.0,1130
+2026-10-19,North,Coffee,Convenience,1,93.9,40588.0,1624
+2026-10-19,North,Coffee,Hypermarket,0,92.4,14351.0,574
+2026-10-19,North,Coffee,Online,0,95.9,7123.0,285
+2026-10-19,North,Coffee,Traditional,0,94.1,17267.0,691
+2026-10-19,North,Energy Drinks,Convenience,0,90.9,26699.0,1780
+2026-10-19,North,Energy Drinks,Hypermarket,0,92.8,11798.0,787
+2026-10-19,North,Energy Drinks,Online,0,91.6,5901.0,393
+2026-10-19,North,Energy Drinks,Traditional,0,93.4,15205.0,1014
+2026-10-19,North,Water,Convenience,0,90.3,20406.0,2041
+2026-10-19,North,Water,Hypermarket,0,92.3,8908.0,891
+2026-10-19,North,Water,Online,0,91.6,4345.0,434
+2026-10-19,North,Water,Traditional,0,91.0,11996.0,1200
+2026-10-19,South,RTD Tea,Convenience,0,91.7,36307.0,1815
+2026-10-19,South,RTD Tea,Hypermarket,0,93.6,14823.0,741
+2026-10-19,South,RTD Tea,Online,0,96.9,7767.0,388
+2026-10-19,South,RTD Tea,Traditional,0,92.3,20194.0,1010
+2026-10-19,South,Coffee,Convenience,0,92.5,27686.0,1107
+2026-10-19,South,Coffee,Hypermarket,0,92.3,12066.0,483
+2026-10-19,South,Coffee,Online,0,88.5,6391.0,256
+2026-10-19,South,Coffee,Traditional,0,91.5,16384.0,655
+2026-10-19,South,Energy Drinks,Convenience,0,92.9,23150.0,1543
+2026-10-19,South,Energy Drinks,Hypermarket,0,92.1,10170.0,678
+2026-10-19,South,Energy Drinks,Online,0,91.7,4919.0,328
+2026-10-19,South,Energy Drinks,Traditional,0,92.8,12411.0,827
+2026-10-19,South,Water,Convenience,0,93.1,18932.0,1893
+2026-10-19,South,Water,Hypermarket,0,93.0,7281.0,728
+2026-10-19,South,Water,Online,0,92.2,3951.0,395
+2026-10-19,South,Water,Traditional,0,91.9,9496.0,950
+2026-10-26,Bangkok,RTD Tea,Convenience,0,92.5,82087.0,4104
+2026-10-26,Bangkok,RTD Tea,Hypermarket,0,93.5,37346.0,1867
+2026-10-26,Bangkok,RTD Tea,Online,0,91.3,17748.0,887
+2026-10-26,Bangkok,RTD Tea,Traditional,0,93.5,45927.0,2296
+2026-10-26,Bangkok,Coffee,Convenience,0,92.2,66703.0,2668
+2026-10-26,Bangkok,Coffee,Hypermarket,1,91.6,36573.0,1463
+2026-10-26,Bangkok,Coffee,Online,0,94.1,14338.0,574
+2026-10-26,Bangkok,Coffee,Traditional,0,91.3,34072.0,1363
+2026-10-26,Bangkok,Energy Drinks,Convenience,0,88.2,54413.0,3628
+2026-10-26,Bangkok,Energy Drinks,Hypermarket,0,92.1,23610.0,1574
+2026-10-26,Bangkok,Energy Drinks,Online,0,92.0,12352.0,823
+2026-10-26,Bangkok,Energy Drinks,Traditional,0,93.1,30833.0,2056
+2026-10-26,Bangkok,Water,Convenience,0,92.4,40606.0,4061
+2026-10-26,Bangkok,Water,Hypermarket,0,93.6,16757.0,1676
+2026-10-26,Bangkok,Water,Online,1,93.0,10802.0,1080
+2026-10-26,Bangkok,Water,Traditional,0,91.0,22699.0,2270
+2026-10-26,Central,RTD Tea,Convenience,0,94.1,51192.0,2560
+2026-10-26,Central,RTD Tea,Hypermarket,0,92.4,22809.0,1140
+2026-10-26,Central,RTD Tea,Online,0,89.0,11320.0,566
+2026-10-26,Central,RTD Tea,Traditional,0,93.1,28379.0,1419
+2026-10-26,Central,Coffee,Convenience,0,93.3,40349.0,1614
+2026-10-26,Central,Coffee,Hypermarket,0,92.5,18483.0,739
+2026-10-26,Central,Coffee,Online,0,92.1,8427.0,337
+2026-10-26,Central,Coffee,Traditional,0,91.3,21465.0,859
+2026-10-26,Central,Energy Drinks,Convenience,0,90.8,33164.0,2211
+2026-10-26,Central,Energy Drinks,Hypermarket,0,93.2,15691.0,1046
+2026-10-26,Central,Energy Drinks,Online,0,90.8,7578.0,505
+2026-10-26,Central,Energy Drinks,Traditional,0,95.3,17599.0,1173
+2026-10-26,Central,Water,Convenience,0,92.7,24792.0,2479
+2026-10-26,Central,Water,Hypermarket,0,92.6,10826.0,1083
+2026-10-26,Central,Water,Online,0,92.0,5607.0,561
+2026-10-26,Central,Water,Traditional,0,93.4,14048.0,1405
+2026-10-26,North,RTD Tea,Convenience,0,91.1,37653.0,1883
+2026-10-26,North,RTD Tea,Hypermarket,0,93.5,18300.0,915
+2026-10-26,North,RTD Tea,Online,0,91.8,8320.0,416
+2026-10-26,North,RTD Tea,Traditional,0,93.5,21325.0,1066
+2026-10-26,North,Coffee,Convenience,0,92.3,32668.0,1307
+2026-10-26,North,Coffee,Hypermarket,0,91.5,13716.0,549
+2026-10-26,North,Coffee,Online,0,90.1,7105.0,284
+2026-10-26,North,Coffee,Traditional,0,91.1,15909.0,636
+2026-10-26,North,Energy Drinks,Convenience,0,90.7,26640.0,1776
+2026-10-26,North,Energy Drinks,Hypermarket,0,92.6,11216.0,748
+2026-10-26,North,Energy Drinks,Online,0,91.8,6159.0,411
+2026-10-26,North,Energy Drinks,Traditional,1,91.1,18428.0,1229
+2026-10-26,North,Water,Convenience,0,89.9,20304.0,2030
+2026-10-26,North,Water,Hypermarket,0,92.5,9147.0,915
+2026-10-26,North,Water,Online,0,92.4,4510.0,451
+2026-10-26,North,Water,Traditional,0,91.7,10450.0,1045
+2026-10-26,South,RTD Tea,Convenience,0,90.9,34796.0,1740
+2026-10-26,South,RTD Tea,Hypermarket,0,92.6,15897.0,795
+2026-10-26,South,RTD Tea,Online,0,88.6,7936.0,397
+2026-10-26,South,RTD Tea,Traditional,0,91.9,18545.0,927
+2026-10-26,South,Coffee,Convenience,0,93.7,28905.0,1156
+2026-10-26,South,Coffee,Hypermarket,0,92.9,12796.0,512
+2026-10-26,South,Coffee,Online,0,93.8,6214.0,249
+2026-10-26,South,Coffee,Traditional,0,92.2,15585.0,623
+2026-10-26,South,Energy Drinks,Convenience,0,93.1,22801.0,1520
+2026-10-26,South,Energy Drinks,Hypermarket,0,92.5,10181.0,679
+2026-10-26,South,Energy Drinks,Online,0,89.0,5362.0,357
+2026-10-26,South,Energy Drinks,Traditional,1,91.8,16550.0,1103
+2026-10-26,South,Water,Convenience,0,91.0,18908.0,1891
+2026-10-26,South,Water,Hypermarket,0,93.4,8351.0,835
+2026-10-26,South,Water,Online,0,92.1,3781.0,378
+2026-10-26,South,Water,Traditional,0,91.5,9348.0,935
+2026-11-02,Bangkok,RTD Tea,Convenience,0,93.3,77983.0,3899
+2026-11-02,Bangkok,RTD Tea,Hypermarket,0,92.3,39593.0,1980
+2026-11-02,Bangkok,RTD Tea,Online,0,91.2,17753.0,888
+2026-11-02,Bangkok,RTD Tea,Traditional,0,92.2,44924.0,2246
+2026-11-02,Bangkok,Coffee,Convenience,0,92.1,60313.0,2413
+2026-11-02,Bangkok,Coffee,Hypermarket,0,94.0,29652.0,1186
+2026-11-02,Bangkok,Coffee,Online,0,91.8,14108.0,564
+2026-11-02,Bangkok,Coffee,Traditional,0,89.6,36712.0,1468
+2026-11-02,Bangkok,Energy Drinks,Convenience,0,92.2,48617.0,3241
+2026-11-02,Bangkok,Energy Drinks,Hypermarket,0,93.9,21874.0,1458
+2026-11-02,Bangkok,Energy Drinks,Online,0,92.7,11623.0,775
+2026-11-02,Bangkok,Energy Drinks,Traditional,0,93.7,30191.0,2013
+2026-11-02,Bangkok,Water,Convenience,0,91.6,39128.0,3913
+2026-11-02,Bangkok,Water,Hypermarket,0,90.6,18553.0,1855
+2026-11-02,Bangkok,Water,Online,0,90.7,8470.0,847
+2026-11-02,Bangkok,Water,Traditional,0,89.5,21444.0,2144
+2026-11-02,Central,RTD Tea,Convenience,0,92.3,54672.0,2734
+2026-11-02,Central,RTD Tea,Hypermarket,0,92.9,23011.0,1151
+2026-11-02,Central,RTD Tea,Online,0,90.7,11069.0,553
+2026-11-02,Central,RTD Tea,Traditional,0,92.0,27834.0,1392
+2026-11-02,Central,Coffee,Convenience,0,90.7,38641.0,1546
+2026-11-02,Central,Coffee,Hypermarket,0,92.6,17524.0,701
+2026-11-02,Central,Coffee,Online,0,92.4,8638.0,346
+2026-11-02,Central,Coffee,Traditional,0,89.5,22755.0,910
+2026-11-02,Central,Energy Drinks,Convenience,0,92.5,34244.0,2283
+2026-11-02,Central,Energy Drinks,Hypermarket,0,94.9,15063.0,1004
+2026-11-02,Central,Energy Drinks,Online,0,90.5,7677.0,512
+2026-11-02,Central,Energy Drinks,Traditional,0,93.1,19283.0,1286
+2026-11-02,Central,Water,Convenience,0,89.9,24536.0,2454
+2026-11-02,Central,Water,Hypermarket,0,91.4,10624.0,1062
+2026-11-02,Central,Water,Online,0,91.8,5186.0,519
+2026-11-02,Central,Water,Traditional,0,93.1,13264.0,1326
+2026-11-02,North,RTD Tea,Convenience,0,93.0,39899.0,1995
+2026-11-02,North,RTD Tea,Hypermarket,0,92.3,18671.0,934
+2026-11-02,North,RTD Tea,Online,0,91.8,9142.0,457
+2026-11-02,North,RTD Tea,Traditional,0,92.3,22026.0,1101
+2026-11-02,North,Coffee,Convenience,0,91.4,31233.0,1249
+2026-11-02,North,Coffee,Hypermarket,0,92.2,14147.0,566
+2026-11-02,North,Coffee,Online,0,92.2,7524.0,301
+2026-11-02,North,Coffee,Traditional,0,91.1,18028.0,721
+2026-11-02,North,Energy Drinks,Convenience,0,91.8,26637.0,1776
+2026-11-02,North,Energy Drinks,Hypermarket,0,90.0,10816.0,721
+2026-11-02,North,Energy Drinks,Online,1,93.7,7208.0,481
+2026-11-02,North,Energy Drinks,Traditional,0,91.4,15098.0,1007
+2026-11-02,North,Water,Convenience,0,91.6,20078.0,2008
+2026-11-02,North,Water,Hypermarket,0,92.3,8914.0,891
+2026-11-02,North,Water,Online,0,92.9,4475.0,447
+2026-11-02,North,Water,Traditional,0,92.5,11021.0,1102
+2026-11-02,South,RTD Tea,Convenience,0,91.3,34699.0,1735
+2026-11-02,South,RTD Tea,Hypermarket,0,94.6,15384.0,769
+2026-11-02,South,RTD Tea,Online,0,92.4,8011.0,401
+2026-11-02,South,RTD Tea,Traditional,0,90.5,21066.0,1053
+2026-11-02,South,Coffee,Convenience,0,89.7,26016.0,1041
+2026-11-02,South,Coffee,Hypermarket,0,92.3,12675.0,507
+2026-11-02,South,Coffee,Online,0,89.6,6258.0,250
+2026-11-02,South,Coffee,Traditional,0,92.0,15215.0,609
+2026-11-02,South,Energy Drinks,Convenience,0,91.9,22490.0,1499
+2026-11-02,South,Energy Drinks,Hypermarket,0,90.1,10842.0,723
+2026-11-02,South,Energy Drinks,Online,0,90.5,5268.0,351
+2026-11-02,South,Energy Drinks,Traditional,0,88.8,12992.0,866
+2026-11-02,South,Water,Convenience,0,89.7,17519.0,1752
+2026-11-02,South,Water,Hypermarket,0,91.9,7104.0,710
+2026-11-02,South,Water,Online,0,91.2,3940.0,394
+2026-11-02,South,Water,Traditional,1,92.6,12796.0,1280
+2026-11-09,Bangkok,RTD Tea,Convenience,0,93.0,78022.0,3901
+2026-11-09,Bangkok,RTD Tea,Hypermarket,0,96.6,39256.0,1963
+2026-11-09,Bangkok,RTD Tea,Online,0,93.0,18727.0,936
+2026-11-09,Bangkok,RTD Tea,Traditional,0,94.8,44408.0,2220
+2026-11-09,Bangkok,Coffee,Convenience,0,95.2,58983.0,2359
+2026-11-09,Bangkok,Coffee,Hypermarket,1,89.4,34766.0,1391
+2026-11-09,Bangkok,Coffee,Online,0,91.4,14370.0,575
+2026-11-09,Bangkok,Coffee,Traditional,0,91.8,34016.0,1361
+2026-11-09,Bangkok,Energy Drinks,Convenience,0,89.9,55483.0,3699
+2026-11-09,Bangkok,Energy Drinks,Hypermarket,0,93.0,23646.0,1576
+2026-11-09,Bangkok,Energy Drinks,Online,0,93.7,12070.0,805
+2026-11-09,Bangkok,Energy Drinks,Traditional,0,92.7,26606.0,1774
+2026-11-09,Bangkok,Water,Convenience,0,91.4,38322.0,3832
+2026-11-09,Bangkok,Water,Hypermarket,0,91.5,19459.0,1946
+2026-11-09,Bangkok,Water,Online,0,94.8,9508.0,951
+2026-11-09,Bangkok,Water,Traditional,0,90.7,23715.0,2371
+2026-11-09,Central,RTD Tea,Convenience,0,92.2,50194.0,2510
+2026-11-09,Central,RTD Tea,Hypermarket,0,91.4,21678.0,1084
+2026-11-09,Central,RTD Tea,Online,0,91.5,12066.0,603
+2026-11-09,Central,RTD Tea,Traditional,0,91.9,28322.0,1416
+2026-11-09,Central,Coffee,Convenience,0,94.0,40650.0,1626
+2026-11-09,Central,Coffee,Hypermarket,0,91.4,18645.0,746
+2026-11-09,Central,Coffee,Online,0,91.0,8192.0,328
+2026-11-09,Central,Coffee,Traditional,0,91.8,22425.0,897
+2026-11-09,Central,Energy Drinks,Convenience,0,92.1,32018.0,2135
+2026-11-09,Central,Energy Drinks,Hypermarket,0,91.9,14331.0,955
+2026-11-09,Central,Energy Drinks,Online,0,90.1,7407.0,494
+2026-11-09,Central,Energy Drinks,Traditional,0,91.4,18446.0,1230
+2026-11-09,Central,Water,Convenience,0,94.0,25168.0,2517
+2026-11-09,Central,Water,Hypermarket,0,94.9,11432.0,1143
+2026-11-09,Central,Water,Online,0,92.9,5962.0,596
+2026-11-09,Central,Water,Traditional,0,93.0,14518.0,1452
+2026-11-09,North,RTD Tea,Convenience,0,91.0,40397.0,2020
+2026-11-09,North,RTD Tea,Hypermarket,0,92.0,18254.0,913
+2026-11-09,North,RTD Tea,Online,0,91.3,8431.0,422
+2026-11-09,North,RTD Tea,Traditional,0,92.8,21748.0,1087
+2026-11-09,North,Coffee,Convenience,0,92.6,32212.0,1288
+2026-11-09,North,Coffee,Hypermarket,0,90.2,13932.0,557
+2026-11-09,North,Coffee,Online,0,90.7,7039.0,282
+2026-11-09,North,Coffee,Traditional,0,91.2,18088.0,724
+2026-11-09,North,Energy Drinks,Convenience,0,87.7,27763.0,1851
+2026-11-09,North,Energy Drinks,Hypermarket,0,93.5,11730.0,782
+2026-11-09,North,Energy Drinks,Online,0,93.4,5507.0,367
+2026-11-09,North,Energy Drinks,Traditional,0,93.6,14624.0,975
+2026-11-09,North,Water,Convenience,1,93.4,25085.0,2509
+2026-11-09,North,Water,Hypermarket,0,90.9,8538.0,854
+2026-11-09,North,Water,Online,1,89.4,5861.0,586
+2026-11-09,North,Water,Traditional,0,92.0,10608.0,1061
+2026-11-09,South,RTD Tea,Convenience,0,93.5,37093.0,1855
+2026-11-09,South,RTD Tea,Hypermarket,0,91.8,15845.0,792
+2026-11-09,South,RTD Tea,Online,0,92.9,7763.0,388
+2026-11-09,South,RTD Tea,Traditional,0,92.4,20625.0,1031
+2026-11-09,South,Coffee,Convenience,0,93.0,27282.0,1091
+2026-11-09,South,Coffee,Hypermarket,0,90.0,12343.0,494
+2026-11-09,South,Coffee,Online,0,93.2,5930.0,237
+2026-11-09,South,Coffee,Traditional,0,91.8,16399.0,656
+2026-11-09,South,Energy Drinks,Convenience,1,88.2,29272.0,1951
+2026-11-09,South,Energy Drinks,Hypermarket,0,88.3,10842.0,723
+2026-11-09,South,Energy Drinks,Online,0,91.3,5306.0,354
+2026-11-09,South,Energy Drinks,Traditional,0,92.3,12807.0,854
+2026-11-09,South,Water,Convenience,0,93.0,20242.0,2024
+2026-11-09,South,Water,Hypermarket,0,92.8,7872.0,787
+2026-11-09,South,Water,Online,0,92.3,4184.0,418
+2026-11-09,South,Water,Traditional,0,93.3,9770.0,977
+2026-11-16,Bangkok,RTD Tea,Convenience,0,89.5,83637.0,4182
+2026-11-16,Bangkok,RTD Tea,Hypermarket,0,92.4,34695.0,1735
+2026-11-16,Bangkok,RTD Tea,Online,0,91.6,18231.0,912
+2026-11-16,Bangkok,RTD Tea,Traditional,0,90.4,46414.0,2321
+2026-11-16,Bangkok,Coffee,Convenience,0,91.1,62876.0,2515
+2026-11-16,Bangkok,Coffee,Hypermarket,0,95.7,29312.0,1172
+2026-11-16,Bangkok,Coffee,Online,0,93.5,15696.0,628
+2026-11-16,Bangkok,Coffee,Traditional,0,89.8,35810.0,1432
+2026-11-16,Bangkok,Energy Drinks,Convenience,1,91.4,64759.0,4317
+2026-11-16,Bangkok,Energy Drinks,Hypermarket,0,90.3,24535.0,1636
+2026-11-16,Bangkok,Energy Drinks,Online,0,92.1,12125.0,808
+2026-11-16,Bangkok,Energy Drinks,Traditional,0,89.4,29674.0,1978
+2026-11-16,Bangkok,Water,Convenience,0,92.7,40736.0,4074
+2026-11-16,Bangkok,Water,Hypermarket,0,91.2,17613.0,1761
+2026-11-16,Bangkok,Water,Online,0,90.1,8919.0,892
+2026-11-16,Bangkok,Water,Traditional,0,96.0,23332.0,2333
+2026-11-16,Central,RTD Tea,Convenience,0,91.9,50810.0,2540
+2026-11-16,Central,RTD Tea,Hypermarket,0,91.3,22674.0,1134
+2026-11-16,Central,RTD Tea,Online,0,93.2,11486.0,574
+2026-11-16,Central,RTD Tea,Traditional,0,92.3,27244.0,1362
+2026-11-16,Central,Coffee,Convenience,0,90.9,40315.0,1613
+2026-11-16,Central,Coffee,Hypermarket,0,93.6,17549.0,702
+2026-11-16,Central,Coffee,Online,0,93.1,9406.0,376
+2026-11-16,Central,Coffee,Traditional,0,92.4,23695.0,948
+2026-11-16,Central,Energy Drinks,Convenience,0,91.9,31193.0,2080
+2026-11-16,Central,Energy Drinks,Hypermarket,0,92.9,15203.0,1014
+2026-11-16,Central,Energy Drinks,Online,0,90.1,7533.0,502
+2026-11-16,Central,Energy Drinks,Traditional,0,93.6,17988.0,1199
+2026-11-16,Central,Water,Convenience,0,92.0,26744.0,2674
+2026-11-16,Central,Water,Hypermarket,0,94.3,11503.0,1150
+2026-11-16,Central,Water,Online,0,92.1,5338.0,534
+2026-11-16,Central,Water,Traditional,0,92.7,13385.0,1338
+2026-11-16,North,RTD Tea,Convenience,0,92.3,39284.0,1964
+2026-11-16,North,RTD Tea,Hypermarket,0,90.2,16814.0,841
+2026-11-16,North,RTD Tea,Online,0,94.2,8762.0,438
+2026-11-16,North,RTD Tea,Traditional,0,92.3,21826.0,1091
+2026-11-16,North,Coffee,Convenience,0,92.2,32913.0,1317
+2026-11-16,North,Coffee,Hypermarket,0,89.3,12782.0,511
+2026-11-16,North,Coffee,Online,0,91.6,7394.0,296
+2026-11-16,North,Coffee,Traditional,0,91.6,17771.0,711
+2026-11-16,North,Energy Drinks,Convenience,0,94.2,26331.0,1755
+2026-11-16,North,Energy Drinks,Hypermarket,0,91.6,11940.0,796
+2026-11-16,North,Energy Drinks,Online,0,90.8,5792.0,386
+2026-11-16,North,Energy Drinks,Traditional,0,91.9,14969.0,998
+2026-11-16,North,Water,Convenience,0,92.7,20121.0,2012
+2026-11-16,North,Water,Hypermarket,0,92.6,9617.0,962
+2026-11-16,North,Water,Online,0,93.2,4502.0,450
+2026-11-16,North,Water,Traditional,0,91.1,12644.0,1264
+2026-11-16,South,RTD Tea,Convenience,0,92.8,37692.0,1885
+2026-11-16,South,RTD Tea,Hypermarket,0,90.7,15635.0,782
+2026-11-16,South,RTD Tea,Online,0,90.0,7779.0,389
+2026-11-16,South,RTD Tea,Traditional,0,93.0,19887.0,994
+2026-11-16,South,Coffee,Convenience,0,89.5,29090.0,1164
+2026-11-16,South,Coffee,Hypermarket,0,90.3,12682.0,507
+2026-11-16,South,Coffee,Online,0,91.2,6040.0,242
+2026-11-16,South,Coffee,Traditional,0,90.5,16014.0,641
+2026-11-16,South,Energy Drinks,Convenience,0,92.4,23659.0,1577
+2026-11-16,South,Energy Drinks,Hypermarket,0,95.0,9803.0,654
+2026-11-16,South,Energy Drinks,Online,0,92.5,5311.0,354
+2026-11-16,South,Energy Drinks,Traditional,0,91.6,12612.0,841
+2026-11-16,South,Water,Convenience,0,91.8,16690.0,1669
+2026-11-16,South,Water,Hypermarket,0,93.6,6850.0,685
+2026-11-16,South,Water,Online,0,92.4,4006.0,401
+2026-11-16,South,Water,Traditional,0,92.6,10228.0,1023
+2026-11-23,Bangkok,RTD Tea,Convenience,0,94.6,82469.0,4123
+2026-11-23,Bangkok,RTD Tea,Hypermarket,0,89.5,36422.0,1821
+2026-11-23,Bangkok,RTD Tea,Online,0,94.0,20020.0,1001
+2026-11-23,Bangkok,RTD Tea,Traditional,0,90.0,45564.0,2278
+2026-11-23,Bangkok,Coffee,Convenience,0,92.3,68069.0,2723
+2026-11-23,Bangkok,Coffee,Hypermarket,0,88.0,30576.0,1223
+2026-11-23,Bangkok,Coffee,Online,0,91.1,15317.0,613
+2026-11-23,Bangkok,Coffee,Traditional,0,89.9,34315.0,1373
+2026-11-23,Bangkok,Energy Drinks,Convenience,0,93.3,58231.0,3882
+2026-11-23,Bangkok,Energy Drinks,Hypermarket,1,91.3,32500.0,2167
+2026-11-23,Bangkok,Energy Drinks,Online,0,94.2,12322.0,821
+2026-11-23,Bangkok,Energy Drinks,Traditional,0,91.6,30880.0,2059
+2026-11-23,Bangkok,Water,Convenience,0,90.9,40976.0,4098
+2026-11-23,Bangkok,Water,Hypermarket,1,92.4,22967.0,2297
+2026-11-23,Bangkok,Water,Online,0,91.7,9072.0,907
+2026-11-23,Bangkok,Water,Traditional,0,92.0,22344.0,2234
+2026-11-23,Central,RTD Tea,Convenience,0,93.0,51085.0,2554
+2026-11-23,Central,RTD Tea,Hypermarket,0,91.6,23039.0,1152
+2026-11-23,Central,RTD Tea,Online,0,92.6,10695.0,535
+2026-11-23,Central,RTD Tea,Traditional,0,88.0,29527.0,1476
+2026-11-23,Central,Coffee,Convenience,0,93.9,41003.0,1640
+2026-11-23,Central,Coffee,Hypermarket,0,91.9,18032.0,721
+2026-11-23,Central,Coffee,Online,0,90.8,8845.0,354
+2026-11-23,Central,Coffee,Traditional,0,94.5,22224.0,889
+2026-11-23,Central,Energy Drinks,Convenience,0,92.4,33268.0,2218
+2026-11-23,Central,Energy Drinks,Hypermarket,0,90.8,14381.0,959
+2026-11-23,Central,Energy Drinks,Online,0,91.8,7574.0,505
+2026-11-23,Central,Energy Drinks,Traditional,0,92.7,18361.0,1224
+2026-11-23,Central,Water,Convenience,0,89.5,25811.0,2581
+2026-11-23,Central,Water,Hypermarket,0,90.8,10713.0,1071
+2026-11-23,Central,Water,Online,0,91.0,5900.0,590
+2026-11-23,Central,Water,Traditional,0,92.0,14302.0,1430
+2026-11-23,North,RTD Tea,Convenience,0,92.5,39656.0,1983
+2026-11-23,North,RTD Tea,Hypermarket,1,92.8,23069.0,1153
+2026-11-23,North,RTD Tea,Online,0,91.7,9110.0,456
+2026-11-23,North,RTD Tea,Traditional,0,89.8,23912.0,1196
+2026-11-23,North,Coffee,Convenience,1,92.3,38321.0,1533
+2026-11-23,North,Coffee,Hypermarket,0,90.7,16209.0,648
+2026-11-23,North,Coffee,Online,0,90.5,7519.0,301
+2026-11-23,North,Coffee,Traditional,0,88.8,18300.0,732
+2026-11-23,North,Energy Drinks,Convenience,0,90.1,28208.0,1881
+2026-11-23,North,Energy Drinks,Hypermarket,0,90.5,12034.0,802
+2026-11-23,North,Energy Drinks,Online,0,89.9,6646.0,443
+2026-11-23,North,Energy Drinks,Traditional,0,90.8,15774.0,1052
+2026-11-23,North,Water,Convenience,0,93.9,20376.0,2038
+2026-11-23,North,Water,Hypermarket,0,92.1,9214.0,921
+2026-11-23,North,Water,Online,0,91.8,4882.0,488
+2026-11-23,North,Water,Traditional,0,91.6,11193.0,1119
+2026-11-23,South,RTD Tea,Convenience,0,92.8,36615.0,1831
+2026-11-23,South,RTD Tea,Hypermarket,0,90.0,16183.0,809
+2026-11-23,South,RTD Tea,Online,0,91.5,8061.0,403
+2026-11-23,South,RTD Tea,Traditional,0,92.4,20137.0,1007
+2026-11-23,South,Coffee,Convenience,0,91.8,30288.0,1212
+2026-11-23,South,Coffee,Hypermarket,0,92.8,12567.0,503
+2026-11-23,South,Coffee,Online,0,90.6,6240.0,250
+2026-11-23,South,Coffee,Traditional,0,93.2,15407.0,616
+2026-11-23,South,Energy Drinks,Convenience,0,91.8,23368.0,1558
+2026-11-23,South,Energy Drinks,Hypermarket,0,90.6,10014.0,668
+2026-11-23,South,Energy Drinks,Online,0,89.2,5454.0,364
+2026-11-23,South,Energy Drinks,Traditional,0,91.9,13244.0,883
+2026-11-23,South,Water,Convenience,0,88.7,17943.0,1794
+2026-11-23,South,Water,Hypermarket,0,90.6,7988.0,799
+2026-11-23,South,Water,Online,0,90.9,4046.0,405
+2026-11-23,South,Water,Traditional,0,92.5,10266.0,1027
+2026-11-30,Bangkok,RTD Tea,Convenience,0,93.3,84524.0,4226
+2026-11-30,Bangkok,RTD Tea,Hypermarket,0,90.5,38500.0,1925
+2026-11-30,Bangkok,RTD Tea,Online,0,91.0,19267.0,963
+2026-11-30,Bangkok,RTD Tea,Traditional,0,93.9,43528.0,2176
+2026-11-30,Bangkok,Coffee,Convenience,0,91.2,65093.0,2604
+2026-11-30,Bangkok,Coffee,Hypermarket,0,93.4,29486.0,1179
+2026-11-30,Bangkok,Coffee,Online,0,90.0,14121.0,565
+2026-11-30,Bangkok,Coffee,Traditional,0,91.8,36077.0,1443
+2026-11-30,Bangkok,Energy Drinks,Convenience,0,92.0,55924.0,3728
+2026-11-30,Bangkok,Energy Drinks,Hypermarket,0,92.5,25484.0,1699
+2026-11-30,Bangkok,Energy Drinks,Online,0,92.1,12145.0,810
+2026-11-30,Bangkok,Energy Drinks,Traditional,0,91.9,30024.0,2002
+2026-11-30,Bangkok,Water,Convenience,0,93.4,40671.0,4067
+2026-11-30,Bangkok,Water,Hypermarket,0,92.9,19184.0,1918
+2026-11-30,Bangkok,Water,Online,0,92.2,8936.0,894
+2026-11-30,Bangkok,Water,Traditional,0,93.6,23828.0,2383
+2026-11-30,Central,RTD Tea,Convenience,0,91.6,48658.0,2433
+2026-11-30,Central,RTD Tea,Hypermarket,0,92.7,24059.0,1203
+2026-11-30,Central,RTD Tea,Online,0,92.5,11986.0,599
+2026-11-30,Central,RTD Tea,Traditional,0,93.8,29865.0,1493
+2026-11-30,Central,Coffee,Convenience,0,93.0,41889.0,1676
+2026-11-30,Central,Coffee,Hypermarket,0,91.0,18755.0,750
+2026-11-30,Central,Coffee,Online,0,90.9,8736.0,349
+2026-11-30,Central,Coffee,Traditional,0,92.2,23415.0,937
+2026-11-30,Central,Energy Drinks,Convenience,0,90.9,35128.0,2342
+2026-11-30,Central,Energy Drinks,Hypermarket,0,91.5,15239.0,1016
+2026-11-30,Central,Energy Drinks,Online,0,93.2,8292.0,553
+2026-11-30,Central,Energy Drinks,Traditional,0,93.1,19943.0,1330
+2026-11-30,Central,Water,Convenience,1,91.5,31186.0,3119
+2026-11-30,Central,Water,Hypermarket,0,92.3,11854.0,1185
+2026-11-30,Central,Water,Online,0,93.3,5826.0,583
+2026-11-30,Central,Water,Traditional,0,94.1,15119.0,1512
+2026-11-30,North,RTD Tea,Convenience,0,94.6,42384.0,2119
+2026-11-30,North,RTD Tea,Hypermarket,0,94.8,16699.0,835
+2026-11-30,North,RTD Tea,Online,0,93.1,9162.0,458
+2026-11-30,North,RTD Tea,Traditional,0,94.2,23567.0,1178
+2026-11-30,North,Coffee,Convenience,0,91.1,34044.0,1362
+2026-11-30,North,Coffee,Hypermarket,0,89.1,14792.0,592
+2026-11-30,North,Coffee,Online,0,89.5,7278.0,291
+2026-11-30,North,Coffee,Traditional,0,91.3,19468.0,779
+2026-11-30,North,Energy Drinks,Convenience,1,93.2,35511.0,2367
+2026-11-30,North,Energy Drinks,Hypermarket,0,93.5,11778.0,785
+2026-11-30,North,Energy Drinks,Online,0,93.3,5995.0,400
+2026-11-30,North,Energy Drinks,Traditional,1,93.8,20434.0,1362
+2026-11-30,North,Water,Convenience,0,90.9,21300.0,2130
+2026-11-30,North,Water,Hypermarket,0,91.1,9472.0,947
+2026-11-30,North,Water,Online,0,92.2,5159.0,516
+2026-11-30,North,Water,Traditional,0,93.2,12033.0,1203
+2026-11-30,South,RTD Tea,Convenience,0,93.7,35430.0,1772
+2026-11-30,South,RTD Tea,Hypermarket,1,92.2,19803.0,990
+2026-11-30,South,RTD Tea,Online,0,92.4,8083.0,404
+2026-11-30,South,RTD Tea,Traditional,0,93.3,18992.0,950
+2026-11-30,South,Coffee,Convenience,0,92.1,29170.0,1167
+2026-11-30,South,Coffee,Hypermarket,0,94.5,11961.0,478
+2026-11-30,South,Coffee,Online,0,93.0,6262.0,250
+2026-11-30,South,Coffee,Traditional,0,88.8,15761.0,630
+2026-11-30,South,Energy Drinks,Convenience,0,93.1,24032.0,1602
+2026-11-30,South,Energy Drinks,Hypermarket,0,92.7,10518.0,701
+2026-11-30,South,Energy Drinks,Online,0,94.9,5222.0,348
+2026-11-30,South,Energy Drinks,Traditional,0,92.2,14281.0,952
+2026-11-30,South,Water,Convenience,0,92.8,18466.0,1847
+2026-11-30,South,Water,Hypermarket,0,92.5,7859.0,786
+2026-11-30,South,Water,Online,0,91.5,4172.0,417
+2026-11-30,South,Water,Traditional,1,92.3,11970.0,1197
+2026-12-07,Bangkok,RTD Tea,Convenience,0,91.9,81129.0,4056
+2026-12-07,Bangkok,RTD Tea,Hypermarket,0,92.7,38611.0,1931
+2026-12-07,Bangkok,RTD Tea,Online,0,91.5,19426.0,971
+2026-12-07,Bangkok,RTD Tea,Traditional,0,92.6,46886.0,2344
+2026-12-07,Bangkok,Coffee,Convenience,0,92.2,63775.0,2551
+2026-12-07,Bangkok,Coffee,Hypermarket,0,90.3,28112.0,1124
+2026-12-07,Bangkok,Coffee,Online,0,91.0,13570.0,543
+2026-12-07,Bangkok,Coffee,Traditional,0,90.9,31882.0,1275
+2026-12-07,Bangkok,Energy Drinks,Convenience,0,93.4,56841.0,3789
+2026-12-07,Bangkok,Energy Drinks,Hypermarket,0,91.9,25504.0,1700
+2026-12-07,Bangkok,Energy Drinks,Online,0,92.3,13208.0,881
+2026-12-07,Bangkok,Energy Drinks,Traditional,0,92.3,28733.0,1916
+2026-12-07,Bangkok,Water,Convenience,0,90.2,43335.0,4333
+2026-12-07,Bangkok,Water,Hypermarket,0,92.6,17955.0,1795
+2026-12-07,Bangkok,Water,Online,0,90.3,9396.0,940
+2026-12-07,Bangkok,Water,Traditional,0,92.4,22562.0,2256
+2026-12-07,Central,RTD Tea,Convenience,0,93.5,54365.0,2718
+2026-12-07,Central,RTD Tea,Hypermarket,0,92.4,21410.0,1070
+2026-12-07,Central,RTD Tea,Online,0,92.2,11470.0,573
+2026-12-07,Central,RTD Tea,Traditional,0,92.8,27843.0,1392
+2026-12-07,Central,Coffee,Convenience,0,91.7,38736.0,1549
+2026-12-07,Central,Coffee,Hypermarket,0,94.3,19411.0,776
+2026-12-07,Central,Coffee,Online,0,90.8,9590.0,384
+2026-12-07,Central,Coffee,Traditional,0,93.3,24581.0,983
+2026-12-07,Central,Energy Drinks,Convenience,0,93.6,36344.0,2423
+2026-12-07,Central,Energy Drinks,Hypermarket,0,89.7,15135.0,1009
+2026-12-07,Central,Energy Drinks,Online,0,92.7,7719.0,515
+2026-12-07,Central,Energy Drinks,Traditional,0,91.9,19540.0,1303
+2026-12-07,Central,Water,Convenience,0,92.8,26231.0,2623
+2026-12-07,Central,Water,Hypermarket,0,91.4,12052.0,1205
+2026-12-07,Central,Water,Online,0,94.5,5837.0,584
+2026-12-07,Central,Water,Traditional,0,90.9,14406.0,1441
+2026-12-07,North,RTD Tea,Convenience,0,92.1,41028.0,2051
+2026-12-07,North,RTD Tea,Hypermarket,0,92.1,18809.0,940
+2026-12-07,North,RTD Tea,Online,0,93.9,9232.0,462
+2026-12-07,North,RTD Tea,Traditional,0,91.9,21660.0,1083
+2026-12-07,North,Coffee,Convenience,0,93.6,34049.0,1362
+2026-12-07,North,Coffee,Hypermarket,0,91.1,14749.0,590
+2026-12-07,North,Coffee,Online,0,92.8,7298.0,292
+2026-12-07,North,Coffee,Traditional,0,90.5,19238.0,770
+2026-12-07,North,Energy Drinks,Convenience,0,93.6,26955.0,1797
+2026-12-07,North,Energy Drinks,Hypermarket,0,91.4,12056.0,804
+2026-12-07,North,Energy Drinks,Online,0,92.8,6332.0,422
+2026-12-07,North,Energy Drinks,Traditional,0,93.3,13950.0,930
+2026-12-07,North,Water,Convenience,0,89.1,20713.0,2071
+2026-12-07,North,Water,Hypermarket,0,90.1,8910.0,891
+2026-12-07,North,Water,Online,1,91.7,6211.0,621
+2026-12-07,North,Water,Traditional,0,92.9,12499.0,1250
+2026-12-07,South,RTD Tea,Convenience,0,92.1,35359.0,1768
+2026-12-07,South,RTD Tea,Hypermarket,0,93.6,17251.0,863
+2026-12-07,South,RTD Tea,Online,0,91.0,7931.0,397
+2026-12-07,South,RTD Tea,Traditional,0,92.3,21558.0,1078
+2026-12-07,South,Coffee,Convenience,0,88.8,30770.0,1231
+2026-12-07,South,Coffee,Hypermarket,0,92.6,12304.0,492
+2026-12-07,South,Coffee,Online,0,93.3,6521.0,261
+2026-12-07,South,Coffee,Traditional,0,92.2,16557.0,662
+2026-12-07,South,Energy Drinks,Convenience,0,93.7,23903.0,1594
+2026-12-07,South,Energy Drinks,Hypermarket,0,91.7,10811.0,721
+2026-12-07,South,Energy Drinks,Online,0,91.2,5597.0,373
+2026-12-07,South,Energy Drinks,Traditional,0,92.6,13643.0,910
+2026-12-07,South,Water,Convenience,0,90.3,19573.0,1957
+2026-12-07,South,Water,Hypermarket,0,92.8,8384.0,838
+2026-12-07,South,Water,Online,0,93.2,4131.0,413
+2026-12-07,South,Water,Traditional,1,89.6,12898.0,1290
+2026-12-14,Bangkok,RTD Tea,Convenience,0,91.6,93138.0,4657
+2026-12-14,Bangkok,RTD Tea,Hypermarket,0,92.2,39602.0,1980
+2026-12-14,Bangkok,RTD Tea,Online,0,94.0,17934.0,897
+2026-12-14,Bangkok,RTD Tea,Traditional,0,93.0,46667.0,2333
+2026-12-14,Bangkok,Coffee,Convenience,0,92.5,67825.0,2713
+2026-12-14,Bangkok,Coffee,Hypermarket,0,91.7,30055.0,1202
+2026-12-14,Bangkok,Coffee,Online,0,92.1,14669.0,587
+2026-12-14,Bangkok,Coffee,Traditional,0,90.0,35171.0,1407
+2026-12-14,Bangkok,Energy Drinks,Convenience,0,92.5,54507.0,3634
+2026-12-14,Bangkok,Energy Drinks,Hypermarket,0,90.6,27243.0,1816
+2026-12-14,Bangkok,Energy Drinks,Online,0,94.7,12184.0,812
+2026-12-14,Bangkok,Energy Drinks,Traditional,0,91.7,31017.0,2068
+2026-12-14,Bangkok,Water,Convenience,0,93.4,42029.0,4203
+2026-12-14,Bangkok,Water,Hypermarket,0,95.2,19956.0,1996
+2026-12-14,Bangkok,Water,Online,0,91.7,9560.0,956
+2026-12-14,Bangkok,Water,Traditional,0,93.9,22715.0,2271
+2026-12-14,Central,RTD Tea,Convenience,0,91.0,55923.0,2796
+2026-12-14,Central,RTD Tea,Hypermarket,0,92.0,24133.0,1207
+2026-12-14,Central,RTD Tea,Online,0,91.7,11373.0,569
+2026-12-14,Central,RTD Tea,Traditional,0,92.9,29288.0,1464
+2026-12-14,Central,Coffee,Convenience,0,92.5,39097.0,1564
+2026-12-14,Central,Coffee,Hypermarket,1,92.0,25132.0,1005
+2026-12-14,Central,Coffee,Online,0,91.8,9515.0,381
+2026-12-14,Central,Coffee,Traditional,1,90.0,29365.0,1175
+2026-12-14,Central,Energy Drinks,Convenience,0,94.2,38830.0,2589
+2026-12-14,Central,Energy Drinks,Hypermarket,0,90.7,15223.0,1015
+2026-12-14,Central,Energy Drinks,Online,0,91.1,7893.0,526
+2026-12-14,Central,Energy Drinks,Traditional,0,90.2,18482.0,1232
+2026-12-14,Central,Water,Convenience,0,93.8,27987.0,2799
+2026-12-14,Central,Water,Hypermarket,0,89.7,11875.0,1188
+2026-12-14,Central,Water,Online,0,93.7,5953.0,595
+2026-12-14,Central,Water,Traditional,0,92.6,14442.0,1444
+2026-12-14,North,RTD Tea,Convenience,0,92.1,40647.0,2032
+2026-12-14,North,RTD Tea,Hypermarket,0,89.8,18916.0,946
+2026-12-14,North,RTD Tea,Online,0,90.2,9876.0,494
+2026-12-14,North,RTD Tea,Traditional,0,92.7,22539.0,1127
+2026-12-14,North,Coffee,Convenience,0,91.6,31952.0,1278
+2026-12-14,North,Coffee,Hypermarket,0,91.8,14858.0,594
+2026-12-14,North,Coffee,Online,0,90.3,8041.0,322
+2026-12-14,North,Coffee,Traditional,0,93.5,18221.0,729
+2026-12-14,North,Energy Drinks,Convenience,0,91.6,30408.0,2027
+2026-12-14,North,Energy Drinks,Hypermarket,0,90.8,12374.0,825
+2026-12-14,North,Energy Drinks,Online,0,93.6,6262.0,417
+2026-12-14,North,Energy Drinks,Traditional,0,92.4,15268.0,1018
+2026-12-14,North,Water,Convenience,0,91.2,20904.0,2090
+2026-12-14,North,Water,Hypermarket,0,90.7,9726.0,973
+2026-12-14,North,Water,Online,1,93.3,6117.0,612
+2026-12-14,North,Water,Traditional,0,93.1,12149.0,1215
+2026-12-14,South,RTD Tea,Convenience,0,93.0,35880.0,1794
+2026-12-14,South,RTD Tea,Hypermarket,0,93.5,17036.0,852
+2026-12-14,South,RTD Tea,Online,0,92.8,7922.0,396
+2026-12-14,South,RTD Tea,Traditional,0,91.3,21003.0,1050
+2026-12-14,South,Coffee,Convenience,0,93.5,29014.0,1161
+2026-12-14,South,Coffee,Hypermarket,0,89.3,12935.0,517
+2026-12-14,South,Coffee,Online,0,92.9,6924.0,277
+2026-12-14,South,Coffee,Traditional,0,90.2,16571.0,663
+2026-12-14,South,Energy Drinks,Convenience,0,92.6,25133.0,1676
+2026-12-14,South,Energy Drinks,Hypermarket,0,93.0,11752.0,783
+2026-12-14,South,Energy Drinks,Online,1,90.3,6762.0,451
+2026-12-14,South,Energy Drinks,Traditional,0,90.9,13640.0,909
+2026-12-14,South,Water,Convenience,0,91.1,19125.0,1912
+2026-12-14,South,Water,Hypermarket,1,90.5,10042.0,1004
+2026-12-14,South,Water,Online,0,95.3,4178.0,418
+2026-12-14,South,Water,Traditional,0,92.9,9448.0,945
+2026-12-21,Bangkok,RTD Tea,Convenience,0,92.7,82959.0,4148
+2026-12-21,Bangkok,RTD Tea,Hypermarket,0,90.1,36525.0,1826
+2026-12-21,Bangkok,RTD Tea,Online,0,94.8,13946.0,697
+2026-12-21,Bangkok,RTD Tea,Traditional,0,91.2,49931.0,2497
+2026-12-21,Bangkok,Coffee,Convenience,1,93.1,91832.0,3673
+2026-12-21,Bangkok,Coffee,Hypermarket,0,92.0,29594.0,1184
+2026-12-21,Bangkok,Coffee,Online,0,91.8,15565.0,623
+2026-12-21,Bangkok,Coffee,Traditional,0,91.3,37289.0,1492
+2026-12-21,Bangkok,Energy Drinks,Convenience,0,94.3,53023.0,3535
+2026-12-21,Bangkok,Energy Drinks,Hypermarket,0,91.6,25927.0,1728
+2026-12-21,Bangkok,Energy Drinks,Online,0,90.3,12401.0,827
+2026-12-21,Bangkok,Energy Drinks,Traditional,0,90.2,32007.0,2134
+2026-12-21,Bangkok,Water,Convenience,0,91.2,44297.0,4430
+2026-12-21,Bangkok,Water,Hypermarket,0,93.7,19120.0,1912
+2026-12-21,Bangkok,Water,Online,0,91.6,9642.0,964
+2026-12-21,Bangkok,Water,Traditional,0,92.2,22690.0,2269
+2026-12-21,Central,RTD Tea,Convenience,0,93.8,54161.0,2708
+2026-12-21,Central,RTD Tea,Hypermarket,0,93.3,22551.0,1128
+2026-12-21,Central,RTD Tea,Online,0,93.5,10090.0,505
+2026-12-21,Central,RTD Tea,Traditional,0,93.1,28081.0,1404
+2026-12-21,Central,Coffee,Convenience,0,92.2,42390.0,1696
+2026-12-21,Central,Coffee,Hypermarket,0,92.5,18707.0,748
+2026-12-21,Central,Coffee,Online,0,92.9,9266.0,371
+2026-12-21,Central,Coffee,Traditional,0,92.5,22952.0,918
+2026-12-21,Central,Energy Drinks,Convenience,0,92.3,37211.0,2481
+2026-12-21,Central,Energy Drinks,Hypermarket,0,91.4,16328.0,1089
+2026-12-21,Central,Energy Drinks,Online,0,90.8,7832.0,522
+2026-12-21,Central,Energy Drinks,Traditional,0,91.8,20873.0,1392
+2026-12-21,Central,Water,Convenience,0,91.0,28148.0,2815
+2026-12-21,Central,Water,Hypermarket,0,89.9,11850.0,1185
+2026-12-21,Central,Water,Online,0,93.5,6130.0,613
+2026-12-21,Central,Water,Traditional,0,90.6,14173.0,1417
+2026-12-21,North,RTD Tea,Convenience,0,93.5,40751.0,2038
+2026-12-21,North,RTD Tea,Hypermarket,0,93.0,18680.0,934
+2026-12-21,North,RTD Tea,Online,0,92.1,8135.0,407
+2026-12-21,North,RTD Tea,Traditional,0,94.5,24656.0,1233
+2026-12-21,North,Coffee,Convenience,0,90.0,34423.0,1377
+2026-12-21,North,Coffee,Hypermarket,0,92.2,15043.0,602
+2026-12-21,North,Coffee,Online,0,94.2,7029.0,281
+2026-12-21,North,Coffee,Traditional,0,92.6,18976.0,759
+2026-12-21,North,Energy Drinks,Convenience,0,58.0,18977.0,1265
+2026-12-21,North,Energy Drinks,Hypermarket,0,58.0,7894.0,526
+2026-12-21,North,Energy Drinks,Online,0,58.0,3594.0,240
+2026-12-21,North,Energy Drinks,Traditional,0,58.0,9471.0,631
+2026-12-21,North,Water,Convenience,0,93.3,22280.0,2228
+2026-12-21,North,Water,Hypermarket,0,93.0,9631.0,963
+2026-12-21,North,Water,Online,0,88.8,4811.0,481
+2026-12-21,North,Water,Traditional,0,91.3,12486.0,1249
+2026-12-21,South,RTD Tea,Convenience,0,94.2,40947.0,2047
+2026-12-21,South,RTD Tea,Hypermarket,0,93.2,17241.0,862
+2026-12-21,South,RTD Tea,Online,0,90.6,6530.0,327
+2026-12-21,South,RTD Tea,Traditional,0,90.2,21619.0,1081
+2026-12-21,South,Coffee,Convenience,0,90.3,29473.0,1179
+2026-12-21,South,Coffee,Hypermarket,0,90.9,12963.0,519
+2026-12-21,South,Coffee,Online,0,92.8,6456.0,258
+2026-12-21,South,Coffee,Traditional,0,92.5,15846.0,634
+2026-12-21,South,Energy Drinks,Convenience,0,94.2,24382.0,1625
+2026-12-21,South,Energy Drinks,Hypermarket,0,93.7,12087.0,806
+2026-12-21,South,Energy Drinks,Online,0,88.4,5340.0,356
+2026-12-21,South,Energy Drinks,Traditional,0,91.8,14565.0,971
+2026-12-21,South,Water,Convenience,0,91.4,19062.0,1906
+2026-12-21,South,Water,Hypermarket,0,91.0,8534.0,853
+2026-12-21,South,Water,Online,0,90.3,4313.0,431
+2026-12-21,South,Water,Traditional,0,87.6,9631.0,963
