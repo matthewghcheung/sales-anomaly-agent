@@ -32,12 +32,24 @@ def get_overview() -> dict:
             "by_category": tab[["category", "latest_thb", "change_thb", "change_pct"]].to_dict("records")}
 
 
-def find_anomalies(min_abs_z: float = 3.0, top_n: int = 6) -> list[dict]:
-    """Category x region x channel cells whose latest week is unusually far from baseline."""
-    tab = _compare(SALES, ["category", "region", "channel"])
-    tab = tab[tab["z_score"].abs() >= min_abs_z]
-    tab = tab.reindex(tab["change_thb"].abs().sort_values(ascending=False).index).head(top_n)
-    return tab[["category", "region", "channel", "change_thb", "change_pct", "z_score"]].to_dict("records")
+def find_anomalies(min_abs_z: float = 3.0, top_n: int = 8) -> list[dict]:
+    """Unusual changes vs. baseline at three levels: single cells (category x region x channel),
+    and roll-ups across all regions (category x channel) and all channels (category x region).
+    Roll-ups catch changes spread thinly across many cells."""
+    levels = {"cell": ["category", "region", "channel"],
+              "category x channel, all regions": ["category", "channel"],
+              "category x region, all channels": ["category", "region"]}
+    found = []
+    for level, by in levels.items():
+        tab = _compare(SALES, by)
+        tab = tab[tab["z_score"].abs() >= min_abs_z]
+        for row in tab.to_dict("records"):
+            row.setdefault("region", "All")
+            row.setdefault("channel", "All")
+            found.append({"level": level, **{k: row[k] for k in
+                          ["category", "region", "channel", "change_thb", "change_pct", "z_score"]}})
+    found.sort(key=lambda r: abs(r["change_thb"]), reverse=True)
+    return found[:top_n]
 
 
 def drill_down(category: str, by: str, region: str | None = None, channel: str | None = None) -> list[dict]:
@@ -82,7 +94,7 @@ TOOL_SPECS = [
     {"name": "find_anomalies", "description": find_anomalies.__doc__,
      "input_schema": {"type": "object", "properties": {
          "min_abs_z": {"type": "number", "description": "Minimum absolute z-score, default 3"},
-         "top_n": {"type": "integer", "description": "How many to return, default 6"}}}},
+         "top_n": {"type": "integer", "description": "How many to return, default 8"}}}},
     {"name": "drill_down", "description": drill_down.__doc__,
      "input_schema": {"type": "object", "required": ["category", "by"], "properties": {
          "category": {"type": "string"}, "by": {"type": "string", "enum": ["region", "channel"]},
